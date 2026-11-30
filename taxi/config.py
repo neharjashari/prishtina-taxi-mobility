@@ -103,6 +103,10 @@ COMPASS_LABELS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
 TRIP_RULES = ("stop_gap", "di2")
 TRIP_RULE = "di2"
 DI2_BRIDGE_S = 60
+STATIONARY_MAX_M = 100
+TRIP_MAX_AVG_KMH = 85
+TRIP_LONG_DISTANCE_M = 100_000
+TRIP_LONG_DURATION_S = 3 * 60 * 60
 DI2_BRIDGE_COMPARE_S = [0, 10, 20, 30, 45, 60, 90, 120, 180, 300]
 # Di3 (passenger) is unusable for a vehicle when it is true for more than this share of
 # its observed ignition-off time: a passenger cannot sit in a switched-off taxi that long.
@@ -137,6 +141,9 @@ DRIFT_MAX_DT_S = 400
 # the rule found wrong, or "flag" (count only). Proposed values, pending the validation
 # of the rules (REVIEW_MIN_PRECISION) and team agreement.
 OUTLIER_ACTIONS = {"O01": "drop", "O02": "set_na", "O03": "set_na", "O04": "set_na"}
+# The motorway speed limit in Kosovo. Points at or above it are possible (speeding), so
+# they stay; explore-points describes how many, when, and where. Not a removal threshold.
+SPEED_FAST_KMH = 130
 # Validation of the rules: a review sample per rule, labelled by every reviewer on a
 # shared calibration set and by one reviewer each on the rest.
 REVIEW_N_PER_RULE = 50
@@ -150,6 +157,9 @@ REVIEWERS = ["nehar", "ora", "ereza"]
 REVIEW_MIN_PRECISION = 0.9
 # Modified z-score cutoff (Iglewicz and Hoaglin).
 ROBUST_Z_MAX = 3.5
+LOF_K = 20
+IFOREST_TREES = 200
+LOF_MAX_N = 20_000
 # False discovery rate for families of tests (Benjamini-Hochberg).
 FDR_Q = 0.05
 
@@ -165,6 +175,9 @@ WEATHER_CSV = EXTERNAL_DIR / "weather_prishtina.csv"
 # Labels of the outlier review, one CSV per reviewer, written by hand (committed). Like
 # the other external inputs, not switched by --dev.
 OUTLIER_LABELS_DIR = EXTERNAL_DIR / "outlier_review_labels"
+# The plots reviewers label from, one folder per reviewer. Under reports/dev/, which git
+# ignores, so they never leave the reviewer's machine; not switched by --dev.
+REVIEW_PLOTS_DIR = ROOT / "reports" / "dev" / "review_plots"
 # Pins the input bytes. It describes data/raw/, so it is not switched by --dev.
 RAW_INVENTORY_CSV = ROOT / "reports" / "tables" / "raw_inventory.csv"
 
@@ -218,7 +231,7 @@ def sample_csv() -> Path:
 
 
 def export_dir() -> Path:
-    return data_dir() / "export" / "phase-1"
+    return data_dir() / "export" / "phase-2"
 
 
 def tables_dir() -> Path:

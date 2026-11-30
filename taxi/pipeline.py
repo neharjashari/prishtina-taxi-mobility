@@ -121,6 +121,11 @@ FIGURES = [
 ]
 EXPORT_FILES = [
     "points",
+    "outliers/point_flags.parquet",
+    "tables/outlier_rules_points.csv",
+    "tables/outliers_aggregates.csv",
+    "tables/outliers_trips.csv",
+    "tables/outliers_multivariate.csv",
     "trips.parquet",
     "trips.csv",
     "vehicle_day.csv",
@@ -161,7 +166,7 @@ def stage_function(name: str) -> Callable[[bool], None] | None:
 
 
 def run(stage: str | None, dev: bool) -> None:
-    """Run one stage, or every stage in order.
+    """Run one stage, or every stage in order (Phase I and Phase II).
 
     A full run rewrites cleaning_log.csv and run_log.csv from scratch, so both describe one run.
     """
