@@ -5,17 +5,22 @@ ne rendin qe ato i supozojne: O01 heq pikat, pastaj hapat rillogariten me clean.
 O02 dhe O04 vendosin NA ne dist_m dhe implied_speed_kmh te hapit (dt_s mbetet); O03 vendos
 NA ne speed_kmh dhe M2 e mbush perseri si ne fazen e pare. Cdo rregull shenohet ne
 cleaning_log.csv, edhe kur nuk prek asnje rresht.
+
+Cfare ndryshon heqja (T17 screen_impact.csv, F16): te njejtat masa, me funksionet e
+aggregate.py, mbi points_clean (para) dhe mbi points_screened (pas), per automjet dhe per
+gjithe floten, bashke me rreshtat qe preku secili rregull.
 """
 
 import numpy as np
 import pandas as pd
 
-from taxi import PipelineError, clean, config, io, missing, outliers
+from taxi import PipelineError, aggregate, clean, config, figures, io, missing, outliers
 from taxi.ingest import INTERIM_DICTIONARY
 
 STAGE = "screen"
 SCREENED_DATASET = "processed/points_screened"
 STEP_COLUMNS = ["dist_m", "implied_speed_kmh"]
+HIST_BINS = np.logspace(-1, 5, 121)
 NOTES = {
     "O01": "spike: the position jumps away and back",
     "O02": f"step faster than JUMP_KMH ({config.JUMP_KMH} km/h): dist_m and "
@@ -48,20 +53,42 @@ def run(dev: bool) -> None:
         io.points_path("screened", stale).unlink()
 
     flags = io.read_table(outliers.FLAGS_TABLE)
+    rows, days, cells = [], {"before": [], "after": []}, {"before": [], "after": []}
+    hist = {"before": 0, "after": 0}
     for v in ids:
-        df = screen_vehicle(v, flags[flags["vehicle_id"] == v])
+        before = io.read_points("clean", [v])
+        df = screen_vehicle(before, flags[flags["vehicle_id"] == v])
         io.write_points(df, "screened")
+        for when, part in (("before", before), ("after", df)):
+            s = aggregate.steps(part)
+            vd = aggregate.vehicle_day(part, s)
+            days[when].append(vd)
+            cells[when].append(
+                aggregate.cell_hour_part(part, s)[["t_speed", "d_speed"]]
+            )
+            hist[when] = (
+                hist[when]
+                + np.histogram(part["implied_speed_kmh"].dropna(), HIST_BINS)[0]
+            )
+            rows.append({"vehicle_id": v, "when": when, **vehicle_measures(part, vd)})
 
-    rows = (
+    dictionary = (
         [{**r, "owner": "ingest"} for r in INTERIM_DICTIONARY]
         + [{**r, "owner": "clean"} for r in clean.CLEAN_DICTIONARY]
         + SCREENED_DICTIONARY
     )
-    io.write_dictionary(SCREENED_DATASET, rows, df, owner=STAGE)
+    io.write_dictionary(SCREENED_DATASET, dictionary, df, owner=STAGE)
+
+    days = {when: pd.concat(parts, ignore_index=True) for when, parts in days.items()}
+    impact = impact_table(rows, cells)
+    io.write_report_table(impact, "screen_impact")
+    figure_before_after(hist, days)
+    fleet = impact[impact["vehicle_id"] == "all"].set_index("measure")
+    print(fleet[["before", "after", "change"]].to_string())
 
 
-def screen_vehicle(vehicle_id: int, flags: pd.DataFrame) -> pd.DataFrame:
-    df = io.read_points("clean", [vehicle_id])
+def screen_vehicle(df: pd.DataFrame, flags: pd.DataFrame) -> pd.DataFrame:
+    vehicle_id = int(df["vehicle_id"].iloc[0])
     df = df.sort_values(["ts_utc", "source_row"], kind="stable").reset_index(drop=True)
     rows_in = len(df)
     dropped = 0
@@ -126,3 +153,104 @@ def screen_vehicle(vehicle_id: int, flags: pd.DataFrame) -> pd.DataFrame:
             f"Vehicle {vehicle_id}: {len(df):,} kept + {dropped:,} dropped != {rows_in:,} rows in"
         )
     return df
+
+
+def vehicle_measures(df: pd.DataFrame, days: pd.DataFrame) -> dict:
+    return {
+        "points": len(df),
+        "km": days["km"].sum(),
+        "observed_h": days["observed_h"].sum(),
+        "moving_h": days["moving_h"].sum(),
+        "max_implied_speed_kmh": df["implied_speed_kmh"].max(),
+        f"vehicle_days_above_{config.DAY_HIGH_KM}_km": (
+            days["km"] > config.DAY_HIGH_KM
+        ).sum(),
+    }
+
+
+def cell_hour_counts(parts: list[pd.DataFrame]) -> dict:
+    sums = pd.concat(parts).groupby(level=[0, 1, 2]).sum()
+    cell_speed = aggregate.speed(sums["d_speed"], sums["t_speed"])
+    return {
+        f"cell_hours_above_{config.JUMP_KMH}_kmh": (cell_speed > config.JUMP_KMH).sum(),
+        f"cell_hours_above_{config.CELL_FAST_KMH}_kmh": (
+            cell_speed > config.CELL_FAST_KMH
+        ).sum(),
+        "max_cell_hour_speed_kmh": cell_speed.max(),
+    }
+
+
+def impact_table(rows: list[dict], cells: dict) -> pd.DataFrame:
+    long = pd.DataFrame(rows).melt(["vehicle_id", "when"], var_name="measure")
+    per_vehicle = long.pivot_table(
+        index=["vehicle_id", "measure"], columns="when", values="value", sort=False
+    ).reset_index()
+
+    fleet = per_vehicle.groupby("measure", sort=False)[["before", "after"]].sum()
+    fleet.loc["max_implied_speed_kmh"] = per_vehicle.loc[
+        per_vehicle["measure"] == "max_implied_speed_kmh", ["before", "after"]
+    ].max()
+    counts = {when: cell_hour_counts(parts) for when, parts in cells.items()}
+    fleet = (
+        pd.concat([fleet, pd.DataFrame(counts)]).rename_axis("measure").reset_index()
+    )
+
+    log = io.read_log()
+    log = log[log["stage"] == STAGE]
+    rules = pd.DataFrame(
+        {
+            "vehicle_id": log["vehicle_id"].astype(int),
+            "measure": log["rule_id"] + " rows " + log["action"],
+            "before": 0,
+            "after": log["rows_affected"],
+        }
+    )
+    rule_fleet = rules.groupby("measure", as_index=False, sort=False)[
+        ["before", "after"]
+    ].sum()
+
+    out = pd.concat(
+        [
+            pd.concat([rule_fleet, fleet]).assign(vehicle_id="all"),
+            pd.concat([rules, per_vehicle]).astype({"vehicle_id": str}),
+        ],
+        ignore_index=True,
+    )
+    out["change"] = out["after"] - out["before"]
+    return out[["vehicle_id", "measure", "before", "after", "change"]].round(3)
+
+
+def figure_before_after(hist: dict, days: dict) -> None:
+    fig, (ax1, ax2) = figures.subplots(11, 4.5, ncols=2)
+    for i, when in enumerate(["before", "after"]):
+        label = "points_clean (before)" if when == "before" else "screened (after)"
+        ax1.stairs(hist[when], HIST_BINS, color=figures.SERIES[i], label=label)
+    ax1.axvline(config.JUMP_KMH, color=figures.INK_MUTED, linestyle="--", linewidth=0.8)
+    ax1.set_xscale("log")
+    ax1.set_yscale("log")
+    ax1.set_xlabel("Implied speed of the step (km/h, log scale)")
+    ax1.set_ylabel("Steps (log scale)")
+    ax1.set_title(f"Implied speed (dashed: JUMP_KMH, {config.JUMP_KMH} km/h)")
+    ax1.legend()
+
+    keys = ["vehicle_id", "date_local"]
+    both = days["before"][[*keys, "km"]].merge(
+        days["after"][[*keys, "km"]], on=keys, suffixes=("_before", "_after")
+    )
+    ax2.scatter(
+        both["km_before"], both["km_after"], s=6, color=figures.SERIES[0], alpha=0.6
+    )
+    top = both[["km_before", "km_after"]].to_numpy().max() * 1.05
+    ax2.plot([0, top], [0, top], color=figures.INK_MUTED, linewidth=0.8, linestyle="--")
+    ax2.set_xlim(0, top)
+    ax2.set_ylim(0, top)
+    ax2.set_xlabel("km per vehicle-day, before (km)")
+    ax2.set_ylabel("km per vehicle-day, after (km)")
+    ax2.set_title(f"Daily km ({len(both):,} vehicle-days; dashed: no change)")
+    fig.suptitle(
+        "F16. Before and after removing the errors",
+        x=0.01,
+        ha="left",
+        fontweight="bold",
+    )
+    figures.save_figure(fig, "f16_screen_before_after")
