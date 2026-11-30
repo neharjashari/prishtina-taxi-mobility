@@ -162,6 +162,18 @@ IFOREST_TREES = 200
 LOF_MAX_N = 20_000
 # False discovery rate for families of tests (Benjamini-Hochberg).
 FDR_Q = 0.05
+# Aggregate outliers. Proposed values, pending team agreement.
+# A cell-hour average speed is read only with at least this much moving time.
+MIN_SUPPORT_MOVING_MIN = 5
+# A cell-hour faster than this on average is a candidate: no city traffic averages it.
+CELL_FAST_KMH = 120
+# Vehicle-days observed for less than this are low coverage.
+MIN_OBSERVED_H = 1
+# Vehicle-days with more kilometres than this are counted before and after screening.
+DAY_HIGH_KM = 600
+# A step of a parked device that reports once an hour: ignition off and speed 0 at both
+# ends, under DRIFT_MIN_M, and a duration in this range (the timer gives 3,500-3,507 s).
+PARKED_REPORT_S = (3440, 3560)
 
 # --- Paths ----------------------------------------------------------------------------
 
