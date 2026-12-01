@@ -15,7 +15,7 @@ exactly as the clean stage computes them. A step rule flags the point the step s
 
 The detect stage changes no data. It writes the flags (data/processed/outliers/
 point_flags.parquet), T13 (flags per rule and vehicle), T14 (distribution-based detectors
-against the rules), the review sample and, once reviewers have labelled it, the validation
+against the rules), the review sample and, once the team has labelled it, the validation
 of each rule (T15), and figures F13 and F14. Example tracks are drawn in metres relative to
 the flagged point, without a base map, so no figure shows where a vehicle was.
 """
@@ -27,7 +27,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from scipy.stats import norm
-from sklearn.metrics import cohen_kappa_score
 
 from taxi import PipelineError, clean, config, figures, geo, io, stats
 
@@ -467,9 +466,10 @@ def draw_review_sample(
 ) -> pd.DataFrame:
     """Per rule: flagged items and near-misses at random, at most REVIEW_MAX_PER_VEHICLE each.
 
-    Rules are interleaved, so the first REVIEW_CALIBRATION_N items (labelled by every
-    reviewer) cover every rule; the rest go round-robin to the reviewers. The label files
-    show neither the kind (flagged or near-miss) nor the score, so labels are blind.
+    Per rule, REVIEW_N_PER_RULE flagged items and REVIEW_NEAR_N near-misses are drawn and
+    shuffled together, and the first REVIEW_ITEMS_PER_RULE of them are reviewed. Rules are
+    interleaved, so items 1-4 are one of each rule, and so on. The label file shows neither
+    the kind (flagged or near-miss) nor the score, so labels are blind.
     """
     parts = []
     for rule in RULES:
@@ -488,93 +488,70 @@ def draw_review_sample(
         drop=True
     )
     sample["item"] = np.arange(1, len(sample) + 1)
-    calibration = sample["item"] <= config.REVIEW_CALIBRATION_N
-    reviewers = config.REVIEWERS
-    sample["reviewer"] = "all"
-    sample.loc[~calibration, "reviewer"] = [
-        reviewers[i % len(reviewers)] for i in range(int((~calibration).sum()))
-    ]
-    return sample[
-        ["item", "vehicle_id", "source_row", "rule_id", "kind", "score", "reviewer"]
+    return review_items(sample)[
+        ["item", "vehicle_id", "source_row", "rule_id", "kind", "score"]
     ]
 
 
-def label_path(reviewer: str) -> Path:
-    return config.OUTLIER_LABELS_DIR / f"{reviewer}.csv"
+def review_items(sample: pd.DataFrame) -> pd.DataFrame:
+    """The first REVIEW_ITEMS_PER_RULE items of each rule, in item order."""
+    sample = sample.sort_values("item")
+    return sample[sample.groupby("rule_id").cumcount() < config.REVIEW_ITEMS_PER_RULE]
 
 
-def start_labels(reviewer: str) -> Path:
-    """Create a reviewer's label file: their items and the calibration items, labels empty.
+def start_labels() -> Path:
+    """Create the team's label file: one row per review item, labels empty.
 
     Labels are then written by hand: error, real, or unsure, with an optional note. The
     file never shows the score or whether an item was flagged. Never overwrites a file.
     """
-    if reviewer not in config.REVIEWERS:
-        raise ValueError(
-            f"reviewer must be one of {config.REVIEWERS}, got {reviewer!r}"
-        )
-    path = label_path(reviewer)
+    path = config.OUTLIER_LABELS_CSV
     if path.exists():
         raise FileExistsError(
             f"{path} exists; it holds labels, so it is never overwritten"
         )
-    sample = io.read_report_table("outlier_review_sample")
-    mine = sample[sample["reviewer"].isin([reviewer, "all"])]
+    sample = review_items(io.read_report_table("outlier_review_sample"))
     path.parent.mkdir(parents=True, exist_ok=True)
-    mine[["item", "vehicle_id", "source_row", "rule_id"]].assign(
+    sample[["item", "vehicle_id", "source_row", "rule_id"]].assign(
         label="", note=""
     ).to_csv(path, index=False, encoding="utf-8")
     return path
 
 
 def read_labels() -> pd.DataFrame:
-    """Every reviewer's labelled rows; rows still without a label are left out."""
-    parts = []
-    for path in sorted(config.OUTLIER_LABELS_DIR.glob("*.csv")):
-        df = pd.read_csv(
-            path,
-            dtype={
-                "item": "int64",
-                "vehicle_id": "int64",
-                "source_row": "int64",
-                "rule_id": str,
-            },
-            keep_default_na=False,
-        )
-        parts.append(df.assign(reviewer=path.stem))
-    columns = ["item", "vehicle_id", "source_row", "rule_id", "reviewer", "label"]
-    if not parts:
+    """The team's labelled rows; rows still without a label are left out."""
+    columns = ["item", "vehicle_id", "source_row", "rule_id", "label"]
+    path = config.OUTLIER_LABELS_CSV
+    if not path.exists():
         return pd.DataFrame(columns=columns)
-    labels = pd.concat(parts, ignore_index=True)
+    labels = pd.read_csv(
+        path,
+        dtype={
+            "item": "int64",
+            "vehicle_id": "int64",
+            "source_row": "int64",
+            "rule_id": str,
+        },
+        keep_default_na=False,
+    )
     labels["label"] = labels["label"].str.strip().str.lower()
     labels = labels[labels["label"] != ""]
     unknown = sorted(set(labels["label"]) - LABELS)
     if unknown:
         raise PipelineError(
-            f"Unknown labels {unknown} in {config.OUTLIER_LABELS_DIR}: use {sorted(LABELS)}."
+            f"Unknown labels {unknown} in {path}: use {sorted(LABELS)}."
         )
     return labels[columns]
-
-
-def _consensus(labels: pd.Series) -> str:
-    counts = labels.value_counts()
-    if len(counts) == 1 or counts.iloc[0] > counts.iloc[1]:
-        return counts.index[0]
-    return "unsure"
 
 
 def validation_table(sample: pd.DataFrame, labels: pd.DataFrame) -> pd.DataFrame:
     """T15: per rule the precision of the flagged items and the errors among the near-misses.
 
-    An item's label is the majority of its reviewers' labels (a tie counts as unsure).
-    Precision = errors / (errors + real), with its Wilson 95% interval. Agreement between
-    reviewers (Cohen's kappa per pair, on the calibration items) is in the row "all".
+    Precision = errors / (errors + real), with its Wilson 95% interval; items labelled
+    unsure count in neither.
     """
     keys = ["item", "vehicle_id", "source_row", "rule_id"]
-    merged = labels.merge(sample[[*keys, "kind"]], on=keys, how="inner")
-    items = merged.groupby(["item", "rule_id", "kind"], as_index=False)["label"].agg(
-        _consensus
-    )
+    items = labels.merge(sample[[*keys, "kind"]], on=keys, how="inner")
     rows = []
     for rule in [*RULES, "all"]:
         sel = items if rule == "all" else items[items["rule_id"] == rule]
@@ -615,31 +592,7 @@ def validation_table(sample: pd.DataFrame, labels: pd.DataFrame) -> pd.DataFrame
                 "decision": decision,
             }
         )
-    table = pd.DataFrame(rows)
-
-    calibration = sample.loc[sample["reviewer"] == "all", "item"]
-    wide = merged[merged["item"].isin(calibration)].pivot_table(
-        index="item", columns="reviewer", values="label", aggfunc="first"
-    )
-    kappas = {}
-    names = list(wide.columns)
-    for i, a in enumerate(names):
-        for b in names[i + 1 :]:
-            both = wide[[a, b]].dropna()
-            if len(both) >= 2:
-                with np.errstate(divide="ignore", invalid="ignore"):
-                    kappas[f"{a}-{b}"] = cohen_kappa_score(both[a], both[b])
-    table["calibration_items"] = pd.NA
-    table["kappa_pairs"] = ""
-    table["kappa_mean"] = np.nan
-    last = table.index[-1]
-    table.loc[last, "calibration_items"] = int(wide.notna().all(axis=1).sum())
-    table.loc[last, "kappa_pairs"] = "; ".join(
-        f"{k} {v:.2f}" for k, v in kappas.items()
-    )
-    if kappas:
-        table.loc[last, "kappa_mean"] = float(np.nanmean(list(kappas.values())))
-    return table
+    return pd.DataFrame(rows)
 
 
 def write_validation(sample: pd.DataFrame) -> None:
@@ -649,7 +602,7 @@ def write_validation(sample: pd.DataFrame) -> None:
     if labels.empty:
         path.unlink(missing_ok=True)
         print(
-            f"No review labels in {config.OUTLIER_LABELS_DIR}: outlier_validation not written."
+            f"No review labels in {config.OUTLIER_LABELS_CSV}: outlier_validation not written."
         )
         return
     keys = ["item", "vehicle_id", "source_row", "rule_id"]
@@ -827,7 +780,7 @@ def draw_context(
 def review_plot(
     vehicle_id: int, source_row: int, rule_id: str, window: int = 10
 ) -> plt.Figure:
-    """The plot reviewers label from. Not saved: review plots stay on the reviewer's machine."""
+    """The plot the team labels from. Not saved: review plots never leave the machine."""
     fig, (ax_track, ax_speed) = figures.subplots(10, 4.2, ncols=2)
     frame, idx = context(vehicle_id, source_row, rule_id)
     draw_context(ax_track, ax_speed, frame, idx, rule_id, window)
@@ -837,24 +790,19 @@ def review_plot(
     return fig
 
 
-def render_review(reviewer: str) -> Path:
-    """Draw every review plot of a reviewer: their items and the calibration items.
+def render_review() -> Path:
+    """Draw the plot of every review item.
 
-    One PNG per item in REVIEW_PLOTS_DIR/<reviewer>/, named by item number and rule only,
-    so the file shows neither the score nor whether the item was flagged. The folder is
-    under reports/dev/, which git ignores: review plots stay on the reviewer's machine.
-    Reads the full clean points, so `clean` must have run on all vehicles on this machine.
+    One PNG per item in REVIEW_PLOTS_DIR, named by item number and rule only, so the file
+    shows neither the score nor whether the item was flagged. The folder is under
+    reports/dev/, which git ignores, so review plots never leave the machine they were
+    drawn on. Reads the full clean points, so `clean` must have run on all vehicles here.
     """
-    if reviewer not in config.REVIEWERS:
-        raise ValueError(
-            f"reviewer must be one of {config.REVIEWERS}, got {reviewer!r}"
-        )
-    sample = io.read_report_table("outlier_review_sample")
-    mine = sample[sample["reviewer"].isin([reviewer, "all"])]
-    out = config.REVIEW_PLOTS_DIR / reviewer
+    sample = review_items(io.read_report_table("outlier_review_sample"))
+    out = config.REVIEW_PLOTS_DIR
     out.mkdir(parents=True, exist_ok=True)
     figures.apply_style()
-    for vehicle_id, items in mine.groupby("vehicle_id"):
+    for vehicle_id, items in sample.groupby("vehicle_id"):
         points = read_vehicle(int(vehicle_id))
         kept = without_spikes(points)[0]
         for item in items.itertuples():
