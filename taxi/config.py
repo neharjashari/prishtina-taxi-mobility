@@ -163,7 +163,7 @@ IFOREST_TREES = 200
 LOF_MAX_N = 20_000
 # False discovery rate for families of tests (Benjamini-Hochberg).
 FDR_Q = 0.05
-# Aggregate outliers. Proposed values, pending team agreement.
+# Aggregate outliers (rules O10-O13). Agreed by the team on 2026-12-01.
 # A cell-hour average speed is read only with at least this much moving time.
 MIN_SUPPORT_MOVING_MIN = 5
 # A cell-hour faster than this on average is a candidate: no city traffic averages it.
