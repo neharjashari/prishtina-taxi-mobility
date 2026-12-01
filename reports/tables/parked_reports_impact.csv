@@ -1,0 +1,8 @@
+measure,current,if_counted,change,rule
+gaps,5969.0,1972.0,-3997.0,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+observed_h,149559.125,153447.1766871935,3888.0516871935106,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+"di1_share (fleet, time-weighted)",0.4473336338996887,0.4359990816995176,-0.0113345522001711,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+moving_share (fleet),0.28191930055618286,0.2747760263761759,-0.0071432741800069866,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+vehicle-days that change,0.0,411.0,411.0,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+vehicle-days under MIN_OBSERVED_H (1 h),40.0,11.0,-29.0,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"
+median observed_h of the days that change,12.634444236755371,21.98055511050754,9.34611087375217,"gap step of 3440-3560 s, di1 false and speed 0 at both ends, under 100 m"

@@ -1,0 +1,13 @@
+dataset,row_type,rule,value,count,median_duration_s,median_distance_m,median_speed_kmh,review_status
+before_screening,class,trip_class,ride,162371,472.0,2386.18701171875,18.834156036376953,descriptive
+before_screening,class,trip_class,stationary,17552,5.0,0.22239015996456146,0.0560721792280674,descriptive
+before_screening,rule,too_fast,Review every remaining trip; trace errors to source points.,357,,,,review_required
+before_screening,rule,over_100_km,Long trips are retained and described.,81,,,,descriptive
+before_screening,rule,over_3_hours,Inspect the longest meter-on episodes.,5,,,,descriptive
+before_screening,model_inclusion,ride_only_model,stationary trips omitted from model tables,17552,,,,descriptive
+after_screening,class,trip_class,stationary,17552,5.0,0.22239015996456146,0.0560721792280674,descriptive
+after_screening,class,trip_class,ride,162371,472.0,2386.18701171875,18.834156036376953,descriptive
+after_screening,rule,too_fast,Review every remaining trip; trace errors to source points.,357,,,,review_required
+after_screening,rule,over_100_km,Long trips are retained and described.,81,,,,descriptive
+after_screening,rule,over_3_hours,Inspect the longest meter-on episodes.,5,,,,descriptive
+after_screening,model_inclusion,ride_only_model,stationary trips omitted from model tables,17552,,,,descriptive
