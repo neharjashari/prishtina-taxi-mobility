@@ -123,7 +123,8 @@ PCA_VARIANCE_TARGET = 0.90
 # --- Outliers (Phase II) --------------------------------------------------------------
 
 # Point and step rules O01-O04. Each threshold is a physical bound, not a share of the
-# data. Proposed values, pending team agreement.
+# data. Agreed by the team on 2026-12-01, as used for the review of the rules: the review
+# sample depends on them, so a change needs a new review.
 # O01, O02: no taxi moves faster than this; the fleet's highest reported speed is 186 km/h.
 JUMP_KMH = 200
 # O01: a spike returns. The neighbours of the point are closer to each other than this
