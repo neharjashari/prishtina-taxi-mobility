@@ -138,9 +138,10 @@ ACCEL_MAX_MS2 = 8.0
 DRIFT_MIN_M = 100
 DRIFT_MAX_DT_S = 400
 # What the screen stage does with each point rule: "drop" the point, "set_na" the values
-# the rule found wrong, or "flag" (count only). Proposed values, pending the validation
-# of the rules (REVIEW_MIN_PRECISION) and team agreement.
-OUTLIER_ACTIONS = {"O01": "drop", "O02": "set_na", "O03": "set_na", "O04": "set_na"}
+# the rule found wrong, or "flag" (count only). Set by the team from the review of the
+# rules (outlier_validation.csv): only O03 reaches REVIEW_MIN_PRECISION, so only O03
+# changes data; the detections of O01, O02 and O04 stay as flags in point_flags.
+OUTLIER_ACTIONS = {"O01": "flag", "O02": "flag", "O03": "set_na", "O04": "flag"}
 # The motorway speed limit in Kosovo. Points at or above it are possible (speeding), so
 # they stay; explore-points describes how many, when, and where. Not a removal threshold.
 SPEED_FAST_KMH = 130

@@ -1,14 +1,16 @@
-"""Heqja e gabimeve: points_clean ne points_screened.
+"""Removal of errors: points_clean to points_screened.
 
-Per cdo automjet zbatohen rregullat O01-O04 qe i gjen faza detect (point_flags.parquet),
-ne rendin qe ato i supozojne: O01 heq pikat, pastaj hapat rillogariten me clean.add_steps;
-O02 dhe O04 vendosin NA ne dist_m dhe implied_speed_kmh te hapit (dt_s mbetet); O03 vendos
-NA ne speed_kmh dhe M2 e mbush perseri si ne fazen e pare. Cdo rregull shenohet ne
-cleaning_log.csv, edhe kur nuk prek asnje rresht.
+For each vehicle, the rules O01-O04 found by the detect stage (point_flags.parquet) are
+applied with the action config.OUTLIER_ACTIONS gives them, in the order they assume: O01,
+then the steps are recomputed with clean.add_steps, then O02, O04 and O03. "drop" removes
+the points; "set_na" blanks what the rule found wrong (O02 and O04: dist_m and
+implied_speed_kmh of the step, dt_s stays; O03: speed_kmh, which M2 fills again as in the
+clean stage); "flag" changes nothing, and the detections stay in point_flags. Every rule
+is logged in cleaning_log.csv, also when it affects no row.
 
-Cfare ndryshon heqja (T17 screen_impact.csv, F16): te njejtat masa, me funksionet e
-aggregate.py, mbi points_clean (para) dhe mbi points_screened (pas), per automjet dhe per
-gjithe floten, bashke me rreshtat qe preku secili rregull.
+What the removal changes (T17 screen_impact.csv, F16): the same measures, with the
+functions of aggregate.py, on points_clean (before) and on points_screened (after), per
+vehicle and for the whole fleet, together with the rows each rule affected.
 """
 
 import numpy as np
@@ -35,10 +37,12 @@ SCREENED_DICTIONARY = [
     {
         "column": "outlier_rule",
         "attribute_type": "nominal",
-        "values": "O02, O03, O04, or several joined with a comma; NA",
-        "description": "The outlier rules that changed this row. O02 and O04 set dist_m and "
-        "implied_speed_kmh of the step that starts here to NA (dt_s is kept); O03 sets "
-        "speed_kmh to NA, and M2 may fill it again (speed_imputed). Points of O01 are dropped.",
+        "values": "rule ids (O02, O03, O04), several joined with a comma; NA",
+        "description": "The outlier rules that changed this row: those whose action in "
+        "config.OUTLIER_ACTIONS is set_na, which blanks what the rule found wrong (O02, O04: "
+        "dist_m and implied_speed_kmh of the step that starts here, dt_s is kept; O03: "
+        "speed_kmh, which M2 may fill again, speed_imputed). Rules whose action is flag change "
+        "nothing; their detections are in outliers/point_flags.",
         "source": "outliers/point_flags",
         "owner": STAGE,
     },
