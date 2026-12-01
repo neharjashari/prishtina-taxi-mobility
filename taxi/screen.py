@@ -4,9 +4,14 @@ For each vehicle, the rules O01-O04 found by the detect stage (point_flags.parqu
 applied with the action config.OUTLIER_ACTIONS gives them, in the order they assume: O01,
 then the steps are recomputed with clean.add_steps, then O02, O04 and O03. "drop" removes
 the points; "set_na" blanks what the rule found wrong (O02 and O04: dist_m and
-implied_speed_kmh of the step, dt_s stays; O03: speed_kmh, which M2 fills again as in the
-clean stage); "flag" changes nothing, and the detections stay in point_flags. Every rule
-is logged in cleaning_log.csv, also when it affects no row.
+implied_speed_kmh of the step, dt_s stays; O03: speed_kmh); "flag" changes nothing, and the
+detections stay in point_flags. Every rule is logged in cleaning_log.csv, also when it
+affects no row.
+
+A speed blanked by O03 stays NA: M2 is not applied again. Its estimate, the implied speed of
+the step that starts at the point, is unreliable exactly there, because the step after a
+wrong speed is usually the wrong one too (in the full run, 565 of 605 such refills were
+more than 20 km/h from the neighbours' speeds, 354 of them above SPEED_MAX_KMH).
 
 What the removal changes (T17 screen_impact.csv, F16): the same measures, with the
 functions of aggregate.py, on points_clean (before) and on points_screened (after), per
@@ -16,7 +21,7 @@ vehicle and for the whole fleet, together with the rows each rule affected.
 import numpy as np
 import pandas as pd
 
-from taxi import PipelineError, aggregate, clean, config, figures, io, missing, outliers
+from taxi import PipelineError, aggregate, clean, config, figures, io, outliers
 from taxi.ingest import INTERIM_DICTIONARY
 
 STAGE = "screen"
@@ -41,8 +46,8 @@ SCREENED_DICTIONARY = [
         "description": "The outlier rules that changed this row: those whose action in "
         "config.OUTLIER_ACTIONS is set_na, which blanks what the rule found wrong (O02, O04: "
         "dist_m and implied_speed_kmh of the step that starts here, dt_s is kept; O03: "
-        "speed_kmh, which M2 may fill again, speed_imputed). Rules whose action is flag change "
-        "nothing; their detections are in outliers/point_flags.",
+        "speed_kmh, which stays NA). Rules whose action is flag change nothing; their "
+        "detections are in outliers/point_flags.",
         "source": "outliers/point_flags",
         "owner": STAGE,
     },
@@ -125,26 +130,6 @@ def screen_vehicle(df: pd.DataFrame, flags: pd.DataFrame) -> pd.DataFrame:
     apply("O02", STEP_COLUMNS)
     apply("O04", STEP_COLUMNS)
     apply("O03", ["speed_kmh"])
-
-    missing_speed = df["speed_kmh"].isna()
-    estimate = missing.speed_estimate(df, config.IMPUTE_METHOD)
-    filled = (
-        missing_speed
-        & missing.impute_eligible(df, config.IMPUTE_MAX_DT_S)
-        & estimate.notna()
-    )
-    df["speed_kmh"] = df["speed_kmh"].mask(filled, estimate)
-    df["speed_imputed"] = df["speed_imputed"] | filled
-    io.log_step(
-        STAGE,
-        "M2",
-        "impute",
-        vehicle_id,
-        len(df),
-        int(filled.sum()),
-        f"{int(missing_speed.sum()):,} speeds missing after O03, "
-        f"{int(filled.sum()):,} filled with {config.IMPUTE_METHOD}",
-    )
 
     changed = flags[
         flags["rule_id"].map(config.OUTLIER_ACTIONS) == "set_na"
