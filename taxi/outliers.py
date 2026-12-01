@@ -824,22 +824,30 @@ def render_review() -> Path:
 
 
 def figure_examples(sample: pd.DataFrame) -> None:
-    """F14: the first flagged item of each rule in the review sample, in context."""
+    """F14: per rule, the first flagged item of the review sample that the team labelled
+    error, in context; the first flagged item when no label matches (as in a dev run)."""
+    keys = ["item", "vehicle_id", "source_row", "rule_id"]
+    labels = read_labels()
+    errors = labels.loc[labels["label"] == "error", keys]
     fig, axes = figures.subplots(16, 7, nrows=2, ncols=len(RULES))
     for j, rule in enumerate(RULES):
         ax_track, ax_speed = axes[0, j], axes[1, j]
-        items = sample[(sample["rule_id"] == rule) & (sample["kind"] == "flagged")]
+        items = sample[
+            (sample["rule_id"] == rule) & (sample["kind"] == "flagged")
+        ].sort_values("item")
         if items.empty:
             ax_track.set_title(f"{rule} {RULE_NAMES[rule]}: no detections")
             ax_track.axis("off")
             ax_speed.axis("off")
             continue
-        item = items.iloc[0]
+        labelled = items.merge(errors, on=keys)
+        item = (labelled if not labelled.empty else items).iloc[0]
         frame, idx = context(int(item["vehicle_id"]), int(item["source_row"]), rule)
         draw_context(ax_track, ax_speed, frame, idx, rule)
         unit = {"O01": "km/h", "O02": "km/h", "O03": "m/s²", "O04": "m"}[rule]
+        state = "labelled error" if not labelled.empty else "not reviewed"
         ax_track.set_title(
-            f"{rule} {RULE_NAMES[rule]} (score {item['score']:,.1f} {unit})"
+            f"{rule} {RULE_NAMES[rule]}\nscore {item['score']:,.1f} {unit}, {state}"
         )
     fig.suptitle(
         "F14. One flagged example per rule, 10 points either side, relative position and time",
