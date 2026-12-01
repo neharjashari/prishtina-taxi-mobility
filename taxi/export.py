@@ -17,7 +17,11 @@ CONTENTS = [
         "processed/points",
         "final points: one Parquet file per vehicle, screened points with features, stop_id, and trip_id",
     ),
-    ("outliers/point_flags.parquet", "processed/outliers/point_flags", "point-level flags used to trace flagged trips and vehicle-days"),
+    (
+        "outliers/point_flags.parquet",
+        "processed/outliers/point_flags",
+        "point-level flags used to trace flagged trips and vehicle-days",
+    ),
     ("trips.parquet", "processed/trips", "one row per trip, including trip_class"),
     ("trips.csv", "processed/trips", "the same trips as CSV"),
     (
@@ -163,7 +167,12 @@ def build(src: dict[str, list[Path]], dictionary: pd.DataFrame) -> Path:
     out = _clean_export_dir()
     for path in src["points/"]:
         shutil.copy2(path, out / "points" / path.name)
-    datasets = ["outliers/point_flags.parquet", "trips.parquet", "model/trips_model.parquet", "model/vehicle_day_model.parquet"]
+    datasets = [
+        "outliers/point_flags.parquet",
+        "trips.parquet",
+        "model/trips_model.parquet",
+        "model/vehicle_day_model.parquet",
+    ]
     for target in datasets:
         shutil.copy2(src[target][0], out / target)
     for target in ("trips.csv", "vehicle_day.csv", "cell_hour.csv", "fleet_hour.csv"):
@@ -238,7 +247,9 @@ def readme(table: pd.DataFrame, total_bytes: int, dev: bool) -> str:
         rel = f"tables/{name}"
         part = table[table["file"] == rel]
         if not part.empty:
-            lines.append(f"| `{rel}` | generated analysis table | {int(part['rows'].iloc[0]):,} | {int(part['columns'].iloc[0])} | {part['bytes'].iloc[0] / 1e6:,.1f} |")
+            lines.append(
+                f"| `{rel}` | generated analysis table | {int(part['rows'].iloc[0]):,} | {int(part['columns'].iloc[0])} | {part['bytes'].iloc[0] / 1e6:,.1f} |"
+            )
     d = table[table["file"] == "data_dictionary.csv"]
     lines.append(
         f"| `data_dictionary.csv` | one row per column of every dataset above | "
