@@ -1,24 +1,25 @@
-"""Eksplorimi i agregateve: vlerat e jashtezakonshme, statistikat permbledhese, kubi OLAP
-dhe krahasimi i diteve te punes me fundjaven.
+"""Exploration of the aggregates: outliers, summary statistics, the OLAP cube, and the
+comparison of weekdays with weekends.
 
-Rregullat e agregateve (vetem shenjojne, nuk heqin asgje):
-- O10 cell_hour: shpejtesia mesatare mbi CELL_FAST_KMH; klasa low_support kur levizja
-  zgjat me pak se MIN_SUPPORT_MOVING_MIN minuta;
-- O11 vehicle_day: me pak se MIN_OBSERVED_H ore te vezhguara (low_support);
-- O12 vehicle_day: brenda secilit automjet, z-score robust dhe gardhet e Tukey per km,
-  moving_h (ne shkalle log) dhe di2_share;
-- O13 fleet_hour: mbetja nga mediana e se njejtes ore te javes, me z-score robust.
+Aggregate rules (flags only, they remove nothing):
+- O10 cell_hour: average speed above CELL_FAST_KMH; class low_support when the movement
+  lasts less than MIN_SUPPORT_MOVING_MIN minutes;
+- O11 vehicle_day: fewer than MIN_OBSERVED_H observed hours (low_support);
+- O12 vehicle_day: within each vehicle, robust z-score and Tukey fences for km, moving_h
+  (on a log scale), and di2_share;
+- O13 fleet_hour: the residual from the median of the same hour of the week, with a
+  robust z-score.
 
-Daljet:
-- T18 outliers_aggregates.csv: rreshtat e shenjuar me metoden, vleren, piken dhe klasen;
-- T19 summary_aggregates.csv: stats.summarize sipas grupeve, me dhe pa rreshtat e T18;
-  municipality_activity.csv: komunat sipas kohes se vezhguar;
-- T19 olap_cube.csv: komuna x pjesa e dites x lloji i dites me GROUP BY CUBE;
-- T20 group_tests.csv: ditet e punes kundrejt fundjaves, me automjetin si njesi;
-  holiday_wednesdays.csv: Kurban Bajrami mes te merkurave;
-- parked_reports_impact.csv: cfare ndryshon nese raportet nje here ne ore te automjeteve
-  te parkuara numerohen si kohe e vezhguar;
-- F17 dhe F18.
+Outputs:
+- T18 outliers_aggregates.csv: the flagged rows with their method, value, score, and class;
+- T19 summary_aggregates.csv: stats.summarize by group, with and without the T18 rows;
+  municipality_activity.csv: municipalities by observed time;
+- T19 olap_cube.csv: municipality x time of day x day type with GROUP BY CUBE;
+- T20 group_tests.csv: weekdays against weekends, with the vehicle as the unit;
+  holiday_wednesdays.csv: Kurban Bajram among the Wednesdays;
+- parked_reports_impact.csv: what changes if the hourly reports of parked vehicles count
+  as observed time;
+- F17 and F18.
 """
 
 import duckdb
