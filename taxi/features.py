@@ -1,4 +1,4 @@
-"""Point-level feature creation from screened points when available, otherwise cleaned points."""
+"""Point-level feature creation: the screened points plus the feature columns, as the final points."""
 
 import numpy as np
 import pandas as pd
@@ -6,7 +6,7 @@ import pandas as pd
 from taxi import PipelineError, config, geo, io, transform
 
 STAGE = "features"
-CLEAN_DATASET = "processed/points_clean"
+SCREENED_DATASET = "processed/points_screened"
 FINAL_DATASET = "processed/points"
 
 QUESTIONS = {
@@ -384,21 +384,20 @@ def add_features(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def run(dev: bool) -> None:
-    """Add point features to screened points when available, otherwise cleaned points."""
-    source = "screened" if io.vehicle_ids("screened") else "clean"
-    ids = io.vehicle_ids(source)
+    """Add point features to the screened points; the final points keep outlier_rule."""
+    ids = io.vehicle_ids("screened")
     if not ids:
-        raise PipelineError("No point data: run clean (and screen when available) first.")
+        raise PipelineError("No screened points: run the screen stage first.")
     for stale in sorted(set(io.vehicle_ids("final")) - set(ids)):
         io.points_path("final", stale).unlink()
 
-    clean_rows = dataset_dictionary(CLEAN_DATASET)
-    clean_columns = [r["column"] for r in clean_rows]
+    point_rows = dataset_dictionary(SCREENED_DATASET)
+    point_columns = [r["column"] for r in point_rows]
     rows_total = 0
     for v in ids:
-        df = io.read_points(source, [v])
+        df = io.read_points("screened", [v])
         rows_in = len(df)
-        out = add_features(df)[clean_columns + FEATURE_COLUMNS]
+        out = add_features(df)[point_columns + FEATURE_COLUMNS]
         if len(out) != rows_in:
             raise PipelineError(
                 f"Vehicle {v}: features changed the row count ({rows_in:,} -> {len(out):,})."
@@ -407,7 +406,7 @@ def run(dev: bool) -> None:
         rows_total += rows_in
 
     io.write_dictionary(
-        FINAL_DATASET, clean_rows + FEATURE_DICTIONARY, out, owner=STAGE
+        FINAL_DATASET, point_rows + FEATURE_DICTIONARY, out, owner=STAGE
     )
     write_catalog(FINAL_DATASET, FEATURE_CATALOG, owner=STAGE)
     print(

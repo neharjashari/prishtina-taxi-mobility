@@ -138,21 +138,22 @@ ACCEL_MAX_MS2 = 8.0
 DRIFT_MIN_M = 100
 DRIFT_MAX_DT_S = 400
 # What the screen stage does with each point rule: "drop" the point, "set_na" the values
-# the rule found wrong, or "flag" (count only). Proposed values, pending the validation
-# of the rules (REVIEW_MIN_PRECISION) and team agreement.
-OUTLIER_ACTIONS = {"O01": "drop", "O02": "set_na", "O03": "set_na", "O04": "set_na"}
+# the rule found wrong, or "flag" (count only). Set by the team from the review of the
+# rules (outlier_validation.csv): only O03 reaches REVIEW_MIN_PRECISION, so only O03
+# changes data; the detections of O01, O02 and O04 stay as flags in point_flags.
+OUTLIER_ACTIONS = {"O01": "flag", "O02": "flag", "O03": "set_na", "O04": "flag"}
 # The motorway speed limit in Kosovo. Points at or above it are possible (speeding), so
 # they stay; explore-points describes how many, when, and where. Not a removal threshold.
 SPEED_FAST_KMH = 130
-# Validation of the rules: a review sample per rule, labelled by every reviewer on a
-# shared calibration set and by one reviewer each on the rest.
+# Validation of the rules: per rule, REVIEW_N_PER_RULE flagged items and REVIEW_NEAR_N
+# near-misses are drawn and shuffled, and the team labels the first
+# REVIEW_ITEMS_PER_RULE of them (112 items in all).
 REVIEW_N_PER_RULE = 50
 # Near-misses: items just below a rule's threshold, between this factor of it and it.
 REVIEW_NEAR_N = 20
 REVIEW_NEAR_FACTOR = 0.75
 REVIEW_MAX_PER_VEHICLE = 5
-REVIEW_CALIBRATION_N = 30
-REVIEWERS = ["nehar", "ora", "ereza"]
+REVIEW_ITEMS_PER_RULE = 28
 # A rule removes data only when at least this share of its reviewed detections are errors.
 REVIEW_MIN_PRECISION = 0.9
 # Modified z-score cutoff (Iglewicz and Hoaglin).
@@ -184,11 +185,11 @@ EXTERNAL_DIR = ROOT / "data" / "external"
 KOSOVO_ADMIN_DIR = EXTERNAL_DIR / "kosovo_admin"
 CALENDAR_CSV = EXTERNAL_DIR / "calendar_2023.csv"
 WEATHER_CSV = EXTERNAL_DIR / "weather_prishtina.csv"
-# Labels of the outlier review, one CSV per reviewer, written by hand (committed). Like
-# the other external inputs, not switched by --dev.
-OUTLIER_LABELS_DIR = EXTERNAL_DIR / "outlier_review_labels"
-# The plots reviewers label from, one folder per reviewer. Under reports/dev/, which git
-# ignores, so they never leave the reviewer's machine; not switched by --dev.
+# Labels of the team's outlier review, written by hand (committed). Like the other
+# external inputs, not switched by --dev.
+OUTLIER_LABELS_CSV = EXTERNAL_DIR / "outlier_review_labels" / "team.csv"
+# The plots the team labels from. Under reports/dev/, which git ignores, so they never
+# leave the machine they were drawn on; not switched by --dev.
 REVIEW_PLOTS_DIR = ROOT / "reports" / "dev" / "review_plots"
 # Pins the input bytes. It describes data/raw/, so it is not switched by --dev.
 RAW_INVENTORY_CSV = ROOT / "reports" / "tables" / "raw_inventory.csv"

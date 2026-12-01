@@ -111,20 +111,20 @@ Lint and format: `ruff check . && ruff format .`
 ### Reviewing the outlier rules
 
 A rule may remove data only if most of what it flags are errors, so every rule is checked
-by people first. `detect` draws a review sample
-(`reports/tables/outlier_review_sample.csv`): flagged items and items just below each
-rule's threshold, mixed so a reviewer cannot tell them apart. Each reviewer, once:
+by the team first. `detect` draws a review sample
+(`reports/tables/outlier_review_sample.csv`): 28 items per rule, flagged items and items
+just below the rule's threshold, mixed so the labels are blind. Once:
 
 ```python
 from taxi import outliers
-outliers.start_labels("<reviewer>")   # data/external/outlier_review_labels/<reviewer>.csv
-outliers.render_review("<reviewer>")  # one plot per item in reports/dev/review_plots/<reviewer>/
+outliers.start_labels()   # data/external/outlier_review_labels/team.csv
+outliers.render_review()  # one plot per item in reports/dev/review_plots/
 ```
 
 Fill the `label` column with `error`, `real`, or `unsure` (and an optional `note`), judging
 from the plot only. The plots show positions in metres relative to the item and times in
-seconds relative to it, with no map, and stay on the reviewer's machine (`reports/dev/`
-is not in git). The next `detect` run measures each rule's precision in
+seconds relative to it, with no map, and never leave the machine they were drawn on
+(`reports/dev/` is not in git). The next `detect` run measures each rule's precision in
 `reports/tables/outlier_validation.csv`.
 
 ## Layout
@@ -134,7 +134,7 @@ is not in git). The next `detect` run measures each rule's precision in
 | `taxi/` | the pipeline: `config.py` (paths, thresholds, seed), `io.py`, `pipeline.py`, one module per stage |
 | `notebooks/` | one narrative notebook per part of the work |
 | `data/raw/` | the Kaggle CSVs, untouched (not in git) |
-| `data/external/` | boundaries (not in git), `calendar_2023.csv`, and the reviewers' labels in `outlier_review_labels/` |
+| `data/external/` | boundaries (not in git), `calendar_2023.csv`, and the team's review labels in `outlier_review_labels/team.csv` |
 | `data/interim/`, `data/processed/`, `data/export/` | pipeline outputs (not in git) |
 | `data/sample/points_sample.csv` | small stratified sample for reviewers |
 | `reports/tables/`, `reports/figures/` | tables and figures used in the report |

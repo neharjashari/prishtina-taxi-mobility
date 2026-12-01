@@ -1,0 +1,113 @@
+item,vehicle_id,source_row,rule_id,label,note
+1,54,182751,O01,unsure,no spike: on a straight track; paired points 1 s apart need 800+ km/h so the timing is wrong
+2,61,50063,O02,real,short step on a smooth track; about 150 km/h is GPS noise
+3,51,302344,O03,error,0 km/h between 45 and 42 km/h while the positions keep moving
+4,63,184684,O04,error,after an hour parked the position jumps 90 m and creeps back at 1 km/h
+5,97,347332,O01,unsure,alternates between two tracks about 800 m apart; cannot tell which is real
+6,38,129529,O02,error,190 m in about 1 s from a point reporting 0 km/h while driving
+7,7,497997,O03,error,0 km/h between 50 and 55 km/h on a smooth track
+8,44,49632,O04,error,isolated point 87 m off the parked spot; next fix back within seconds
+9,106,204902,O01,unsure,alternates between two places about 750 m apart; cannot tell which is real
+10,21,55303,O02,real,short step on a straight track at 80 km/h; about 150 km/h is noise
+11,54,192617,O03,error,0 km/h between 36 and 39 km/h on a smooth track
+12,34,84025,O04,real,stays at the new spot after a 100 s gap and drives on from it; low confidence
+13,28,6688,O01,unsure,two moving tracks about 400 m apart; cannot tell which is real
+14,21,148389,O02,real,short step on a smooth track at 95 km/h; about 200 km/h is noise
+15,57,154090,O03,unsure,car had nearly stopped so 0 km/h fits; the next point 1 s later is 8 m away
+16,100,71440,O04,error,parked; one point 125 m off the spot and the next fix is back
+17,35,238410,O01,real,flagged point is on a steady 100 km/h track; the stuck point 2.3 km away is the error
+18,61,235046,O02,real,straight track at 93 km/h; 1-2 s steps alternate 45 and 185 km/h from rounding
+19,38,10467,O03,error,0 km/h between 50 and 60 km/h on a smooth track
+20,60,4477,O04,error,after parking the fixes scatter 140-310 m around the spot and return
+21,46,338852,O01,unsure,zig-zag between two lines 50-100 m apart at 10-20 km/h; not clearly off the path
+22,34,160285,O02,error,stopped 3 min then 95 m in 1 s; the drive continues from the new spot
+23,34,50240,O03,unsure,stopped 5 min so 0 km/h fits; 1 s later the car is 30 m away at 27 km/h
+24,61,128881,O04,error,single fix 100 m off the parked cluster then back
+25,81,403197,O01,unsure,two tracks going different ways and both moving; cannot tell which is real
+26,62,296227,O02,error,stopped 30 s then 170 m in about 1 s; the drive continues from the new spot
+27,68,22184,O03,error,0 km/h between 38 and 45 km/h; 120 m covered in the 11 s around it so the car never stopped
+28,53,151984,O04,error,after about 26 h parked the fixes scatter 100-400 m around the spot at 0 km/h
+29,28,6693,O01,unsure,two moving tracks about 300 m apart; cannot tell which is real
+30,59,110936,O02,error,stopped 50 s then about 300 m in about 3 s; the drive continues from there
+31,37,438485,O03,error,18 km/h between 63 and 63 km/h; positions say 60-75 km/h
+32,95,111616,O04,error,parked an hour; one fix 215 m off then the fixes creep back to the spot
+33,112,130993,O01,unsure,two clusters about 1.6 km apart both moving; cannot tell which is real
+34,34,187074,O02,error,stopped about 4 min then 250 m in about 1 s; the drive continues
+35,97,213619,O03,error,120 km/h with a standstill 3 s before and 22 km/h 2 s after; over 10 m/s2 both ways
+36,34,178071,O04,real,128 s gap then 383 m further along the same line and drives on that way
+37,9,112336,O01,error,stuck point at 0 km/h hundreds of metres ahead while neighbours approach at 55-70 km/h
+38,56,107338,O02,error,stopped 30 s then about 280 m in 3 s; the drive continues from the new spot
+39,22,137578,O03,unsure,car had stopped just before so 0 km/h fits; then 160 m in about 1 s
+40,34,2654,O04,real,stopped; after a 125 s gap 84 m further along the same road and drives on the same way
+41,63,203697,O01,real,star around one stuck point at 0 km/h (the error); flagged point reports 45 km/h; low confidence
+42,70,399723,O02,real,straight at 120 km/h; short steps of 240 and 87 km/h average out
+43,67,200746,O03,real,30 then 13 then 41 km/h: hard braking and pulling away; step speeds match the dip
+44,65,362189,O04,error,"holds a new spot 120 m away for an hour; parked timer never breaks and speed stays 0, so the fix moved, not the car"
+45,101,283712,O01,unsure,two streams on the same road about 100 s apart in time; cannot tell which clock is right
+46,56,465999,O02,error,stale record while driving at 60-70 km/h: 0 km/h and a 380 km/h step after a too slow one
+47,57,54580,O03,error,0 km/h between 60 and 72 km/h; 200 m covered in the 12 s around it
+48,101,42257,O04,error,isolated fix 350 m from the parked cluster; next fix back in the cluster
+49,35,238409,O01,error,flagged point is the stuck hub at 0 km/h; the spokes form a real 100 km/h track
+50,34,150195,O02,error,stopped 85 s then 170 m in about 1 s; the drive continues from the new spot
+51,34,163578,O03,unsure,stopped 145 s at this spot so 0 km/h fits; the next record 1 s later is 270 m away
+52,34,192065,O04,unsure,parked then 76 m in 30 s; then slow real movement over the same ground; order unclear
+53,97,347341,O01,unsure,"two moving streams of the same path, one about 600 m ahead; time shift"
+54,25,156873,O02,error,stopped 20 s then 295 m in about 3 s; the drive continues from the new spot
+55,100,443231,O03,error,0 km/h between 78 and 80 km/h; 230 m covered in the 11 s around it
+56,56,163934,O04,real,after a 235 s gap 112 m further along the road in its direction and drives on; low confidence
+57,97,347325,O01,unsure,two time-shifted streams of the same path
+58,37,300749,O02,error,stopped 20 s then 226 m in about 1 s; continues from the new spot
+59,118,367773,O03,error,0 km/h between 46 and 45 km/h; 139 m covered in the 11 s around it
+60,97,211630,O04,error,steady 16 min parked then a jump of 81 m and a wander of 85 m over 25 min at 0 km/h
+61,35,238392,O01,unsure,two moving tracks about 3 km apart at different speeds; cannot tell which is this taxi
+62,20,84370,O02,error,stopped 28 s then 223 m in about 3 s; the drive continues from the new spot
+63,26,77367,O03,error,0 km/h between 57 and 50 km/h; 147 m covered in the 11 s around it
+64,97,451128,O04,error,stable 86 m shift held 25 min; parked timer never breaks and speed stays 0
+65,81,407157,O01,unsure,zig-zag between two lines 50-100 m apart at 4-25 km/h
+66,34,249897,O02,error,stopped 90 s then 88 m in about 1 s; the drive continues from the new spot
+67,7,402637,O03,error,14 km/h between 77 and 66 km/h; positions give about 74 km/h and the dip would need 14 m/s2
+68,16,10004,O04,error,"two stable shifts of 85 m and 172 m, each held 20-40 min; parked timer never breaks and speed stays 0"
+69,28,6692,O01,unsure,two moving clusters 300-500 m apart
+70,65,245385,O02,real,straight at 100 km/h; a short step of about 200 km/h is rounding noise
+71,56,420363,O03,error,0 km/h between 51 and 48 km/h; 159 m covered in the 11 s around it
+72,97,399866,O04,error,"fixes scatter 50-120 m apart during a park, all at 0 km/h"
+73,81,407151,O01,unsure,alternates for a minute between two groups 150-400 m apart at 5-45 km/h; flagged point is in the group the track continues from
+74,31,587926,O02,error,"stale record on an 80 km/h drive: 16 km/h, a too slow step in and a 200 km/h step out that average the drive speed"
+75,49,439310,O03,error,0 km/h between 70 and 63 km/h; positions keep a steady 70 km/h through it
+76,21,113978,O04,error,"parked; one fix 86 m west after 6 min, back within about 3 s"
+77,62,16746,O01,error,single fix 3.8 km from all others; steps in and out at about 1800 and 4000 km/h
+78,60,100854,O02,error,manoeuvring at 0-5 km/h then 92 m in about 1 s; slow driving continues from the new spot
+79,2,141694,O03,error,"0 km/h between 63 and 65 km/h; smooth track, positions never stop"
+80,58,103520,O04,error,parked an hour; fix moves 134 m away then jumps back at 115 km/h implied while reporting 5 km/h
+81,32,57192,O01,error,parked; as the car pulls out one fix 1.4 km away; step back at about 1700 km/h
+82,31,207347,O02,error,standing at 0 km/h then the position runs 2 km in a few seconds while reporting 0-1.5 km/h and holds; GPS reacquiring
+83,9,263176,O03,error,0 km/h between 48 and 60 km/h; had been driving at about 50 km/h for 50 s and positions do not stop
+84,68,343734,O04,unsure,"parked an hour; first report after wake-up is 103 m away, then creeps at 0-2.5 km/h; a short drive during GPS fix cannot be ruled out"
+85,54,182748,O01,unsure,"two streams on the same straight road 1-2 km apart, alternating, both at the reported 80-90 km/h"
+86,35,3078,O02,real,straight at a steady 125 km/h; short steps of about 250 and 65 km/h average out
+87,34,157413,O03,unsure,parked here 4 min so 0 km/h fits; the step that follows reads about 300 km/h
+88,53,207675,O04,error,parked an hour; after wake-up fixes wander 30-90 m from the spot at 1 km/h or less
+89,61,217876,O01,error,parked; at wake-up one fix 2.3 km away with steps of 550-4000 km/h
+90,35,307990,O02,real,straight at 140 km/h; the flagged step reads about 145 km/h like its neighbours
+91,68,198180,O03,error,0 km/h between 48 and 42 km/h; driving above 40 km/h for 30 s and positions do not stop
+92,60,14,O04,unsure,parked; fix moves 135 m then 700 m further over a 13 min gap and holds 47 min; a re-park in the gap cannot be ruled out
+93,81,403202,O01,unsure,"two interleaved tracks 100-500 m apart, both moving at 10-50 km/h"
+94,42,114201,O02,real,smooth curve at 100 km/h; steps of 150 and 75 km/h average out
+95,35,53658,O03,unsure,stood here 15 s so 0 km/h fits; the next record 1 s later reports 45 km/h with a 450 km/h step
+96,16,3842,O04,error,stable 192 m shift held an hour; parked timer never breaks and speed stays 0
+97,28,6685,O01,unsure,"alternates between two groups 250-400 m apart, both moving at 5-30 km/h"
+98,81,382606,O02,error,"stale record on a 43 km/h drive: 0 km/h, a near-zero step in and 145 m in 1 s out; 47 km/h over the 11 s"
+99,4,314024,O03,error,"0 km/h between 66 and 55 km/h; smooth track, positions do not stop"
+100,34,53041,O04,real,stops while creeping in traffic; after a 185 s gap 163 m further in the same direction and drives on at 12-25 km/h
+101,63,203695,O01,real,star around a stuck point at 0 km/h 400 m away (the error); flagged point reports 17 km/h on the moving track; low confidence
+102,70,126750,O02,real,straight at a steady 130 km/h; short steps of about 250 and 65 km/h average out
+103,49,153048,O03,error,0 km/h between 47 and 38 km/h; driving at 40-50 km/h for a minute and positions do not stop
+104,53,200470,O04,error,"parked at 0 km/h; fix leaves 183 m, holds one timer interval, comes back; every report 0 km/h"
+105,106,187966,O01,unsure,"two groups 1.3-1.5 km apart alternate for the whole window, both spread over hundreds of metres at 3-45 km/h"
+106,49,416363,O02,error,"stale record on a 65 km/h drive: 0 km/h, a 20 km/h step in and about 400 km/h out"
+107,24,131924,O03,error,23 km/h between 77 and 77 km/h 1 s apart; positions hold about 77 km/h; dip would need 15 m/s2
+108,97,8632,O04,error,parked; fix moves 101 m then 40 m more and holds 20 min; timer regular and speed stays 0
+109,81,407153,O01,unsure,"two streams on the same road 150-350 m apart, alternating, both moving at 4-20 km/h"
+110,108,259704,O02,error,"stale record on a 70-78 km/h drive: 0 km/h, a 50 km/h step in and about 300 km/h out"
+111,44,213092,O03,error,12 km/h between 45 and 40 km/h; steps around it read 37 and 55 km/h so positions never slow
+112,28,184982,O04,real,manoeuvring at up to 5 km/h; after a 2 min gap 75 m away and moves on at 4-12 km/h; low confidence
