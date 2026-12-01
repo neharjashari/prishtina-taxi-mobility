@@ -132,7 +132,8 @@ seconds relative to it, with no map, and never leave the machine they were drawn
 | Path | Content |
 |---|---|
 | `taxi/` | the pipeline: `config.py` (paths, thresholds, seed), `io.py`, `pipeline.py`, one module per stage |
-| `notebooks/` | one narrative notebook per part of the work |
+| `notebooks/` | one narrative notebook per part of the work, executed on the outputs of the last full run |
+| `notebooks/archived-phase-1/` | notebooks 01-03 as submitted for Phase I (tag `phase-1`), with the outputs of that run; kept as they are, never re-executed |
 | `data/raw/` | the Kaggle CSVs, untouched (not in git) |
 | `data/external/` | boundaries (not in git), `calendar_2023.csv`, and the team's review labels in `outlier_review_labels/team.csv` |
 | `data/interim/`, `data/processed/`, `data/export/` | pipeline outputs (not in git) |
