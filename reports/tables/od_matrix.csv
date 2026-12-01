@@ -1,0 +1,47 @@
+matrix,origin,destination,count
+origin_destination,Fushe Kosovo,Fushe Kosovo,319
+origin_destination,Fushe Kosovo,GraCanica,36
+origin_destination,Fushe Kosovo,Lipjan,97
+origin_destination,Fushe Kosovo,Obiliq,11
+origin_destination,Fushe Kosovo,Prishtine,525
+origin_destination,Fushe Kosovo,other,36
+origin_destination,GraCanica,Fushe Kosovo,69
+origin_destination,GraCanica,GraCanica,392
+origin_destination,GraCanica,Lipjan,75
+origin_destination,GraCanica,Obiliq,11
+origin_destination,GraCanica,Prishtine,2210
+origin_destination,GraCanica,other,71
+origin_destination,Lipjan,Fushe Kosovo,79
+origin_destination,Lipjan,GraCanica,52
+origin_destination,Lipjan,Lipjan,77
+origin_destination,Lipjan,Obiliq,5
+origin_destination,Lipjan,Prishtine,976
+origin_destination,Lipjan,other,96
+origin_destination,Obiliq,Fushe Kosovo,16
+origin_destination,Obiliq,GraCanica,10
+origin_destination,Obiliq,Lipjan,7
+origin_destination,Obiliq,Obiliq,81
+origin_destination,Obiliq,Prishtine,564
+origin_destination,Obiliq,other,16
+origin_destination,Prishtine,Fushe Kosovo,2165
+origin_destination,Prishtine,GraCanica,2924
+origin_destination,Prishtine,Lipjan,1469
+origin_destination,Prishtine,Obiliq,748
+origin_destination,Prishtine,Prishtine,147712
+origin_destination,Prishtine,other,713
+origin_destination,other,Fushe Kosovo,12
+origin_destination,other,GraCanica,14
+origin_destination,other,Lipjan,20
+origin_destination,other,Obiliq,5
+origin_destination,other,Prishtine,184
+origin_destination,other,other,574
+time_day_type,night,False,12456
+time_day_type,night,True,4215
+time_day_type,morning,False,30380
+time_day_type,morning,True,5180
+time_day_type,midday,False,38208
+time_day_type,midday,True,9264
+time_day_type,afternoon,False,26975
+time_day_type,afternoon,True,7664
+time_day_type,evening,False,21012
+time_day_type,evening,True,7017

@@ -6,9 +6,12 @@ Aggregate rules (flags only, they remove nothing):
   lasts less than MIN_SUPPORT_MOVING_MIN minutes;
 - O11 vehicle_day: fewer than MIN_OBSERVED_H observed hours (low_support);
 - O12 vehicle_day: within each vehicle, robust z-score and Tukey fences for km, moving_h
-  (on a log scale), and di2_share;
+  (on a log scale), and di2_share. Class error when the day is no longer flagged by the same
+  method once the steps of the point rules O01, O02 and O04 are left out of km and moving_h
+  (the flag comes from error points, which stay flagged in the points); otherwise real. A
+  di2_share flag is real: those steps are checked for km and moving_h only;
 - O13 fleet_hour: the residual from the median of the same hour of the week, with a
-  robust z-score.
+  robust z-score. Class real on an official holiday; otherwise unreviewed.
 
 Outputs:
 - T18 outliers_aggregates.csv: the flagged rows with their method, value, score, and class;
@@ -27,9 +30,14 @@ import numpy as np
 import pandas as pd
 from scipy import stats as sps
 
-from taxi import PipelineError, config, figures, io, stats
+from taxi import PipelineError, config, figures, io, outliers, stats
 
 DAY_TYPES = ["working day", "weekend", "holiday"]
+# Point rules whose steps an O12 day is checked without (the steps they flag stay in the
+# points because their action is flag).
+ERROR_STEP_RULES = ["O01", "O02", "O04"]
+# The O12 variables those steps add to, with their units; a di2_share flag is class real.
+ERROR_STEP_UNITS = {"km": "km", "moving_h": "h"}
 DAY_VARIABLES = [
     "km",
     "observed_h",
@@ -130,7 +138,45 @@ def cell_hour_outliers(ch: pd.DataFrame) -> pd.DataFrame:
     )
 
 
-def vehicle_day_outliers(vd: pd.DataFrame) -> pd.DataFrame:
+def flagged_step_sums(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
+    """km and moving_h per vehicle-day of the steps of ERROR_STEP_RULES.
+
+    A step belongs to a rule when it starts at a row the rule flags (O02 and O04 flag the
+    step, O01 the point) or ends at an O01 point; km and moving_h are summed as in
+    aggregate.steps.
+    """
+    flags = io.table_path(outliers.FLAGS_TABLE).as_posix()
+    rules = ", ".join(f"'{r}'" for r in ERROR_STEP_RULES)
+    out = con.execute(
+        f"""WITH f AS (
+                SELECT DISTINCT vehicle_id, source_row, rule_id
+                FROM read_parquet('{flags}') WHERE rule_id IN ({rules})
+            ),
+            st AS (
+                SELECT vehicle_id, date_local, source_row, dist_m, dt_s, speed_kmh, observed,
+                       lead(source_row) OVER (
+                           PARTITION BY vehicle_id ORDER BY ts_utc, source_row
+                       ) AS next_row
+                FROM s
+            )
+            SELECT vehicle_id, date_local,
+                   sum(CASE WHEN observed AND dist_m IS NOT NULL THEN dist_m ELSE 0 END)
+                       / 1000 AS km,
+                   sum(CASE WHEN observed AND speed_kmh >= {config.V_MOVE_KMH}
+                            THEN dt_s ELSE 0 END) / 3600 AS moving_h
+            FROM st
+            WHERE EXISTS (SELECT 1 FROM f WHERE f.vehicle_id = st.vehicle_id
+                                            AND f.source_row = st.source_row)
+               OR EXISTS (SELECT 1 FROM f WHERE f.vehicle_id = st.vehicle_id
+                                            AND f.source_row = st.next_row
+                                            AND f.rule_id = 'O01')
+            GROUP BY ALL"""
+    ).df()
+    out["date_local"] = pd.to_datetime(out["date_local"]).dt.date
+    return out
+
+
+def vehicle_day_outliers(vd: pd.DataFrame, flagged: pd.DataFrame) -> pd.DataFrame:
     low = vd[vd["observed_h"] < config.MIN_OBSERVED_H]
     parts = [
         pd.DataFrame(
@@ -148,18 +194,28 @@ def vehicle_day_outliers(vd: pd.DataFrame) -> pd.DataFrame:
             }
         )
     ]
-    covered = vd[vd["observed_h"] >= config.MIN_OBSERVED_H]
+    covered = vd[vd["observed_h"] >= config.MIN_OBSERVED_H].copy()
+    keys = ["vehicle_id", "date_local"]
+    error_steps = (
+        covered[keys]
+        .merge(flagged, on=keys, how="left")
+        .fillna({"km": 0.0, "moving_h": 0.0})
+    )
     for var, log_scale in DAY_OUTLIER_VARIABLES.items():
+        without = covered[var].to_numpy(dtype="float64")
+        error_part = np.zeros(len(covered))
+        if var in ERROR_STEP_UNITS:
+            error_part = error_steps[var].to_numpy()
+            without = np.clip(without - error_part, 0, None)
+        covered["without"] = without
+        covered["error_part"] = error_part
         for v, days in covered.groupby("vehicle_id"):
-            x = np.log1p(days[var]) if log_scale else days[var]
-            z = stats.robust_z(x)
-            lo, hi = stats.tukey_fences(x)
-            for method, score, hit in (
-                ("robust_z", z, np.abs(z) > config.ROBUST_Z_MAX),
-                ("tukey", x, (x < lo) | (x > hi)),
-            ):
-                hit = np.asarray(hit) & np.isfinite(np.asarray(score, dtype=float))
+            hits = day_hits(days[var], log_scale)
+            hits_without = day_hits(days["without"], log_scale)
+            for method, (x, score, hit) in hits.items():
+                hit = hit & np.isfinite(np.asarray(score, dtype=float))
                 rows = days[hit]
+                real = hits_without[method][2][hit]
                 parts.append(
                     pd.DataFrame(
                         {
@@ -174,12 +230,36 @@ def vehicle_day_outliers(vd: pd.DataFrame) -> pd.DataFrame:
                             "direction": np.where(
                                 np.asarray(x)[hit] > np.nanmedian(x), "high", "low"
                             ),
-                            "class": "unreviewed",
-                            "note": f"within vehicle{', log1p scale' if log_scale else ''}",
+                            "class": np.where(real, "real", "error"),
+                            "note": [
+                                day_note(var, log_scale, ok, part)
+                                for ok, part in zip(real, rows["error_part"])
+                            ],
                         }
                     )
                 )
     return pd.concat(parts, ignore_index=True)
+
+
+def day_note(var: str, log_scale: bool, still_flagged: bool, error_part: float) -> str:
+    note = "within vehicle" + (", log1p scale" if log_scale else "")
+    if var not in ERROR_STEP_UNITS:
+        return f"{note}; the error steps are checked for km and moving_h only"
+    state = "still flagged" if still_flagged else "not flagged"
+    rules = ", ".join(ERROR_STEP_RULES)
+    unit = ERROR_STEP_UNITS[var]
+    return f"{note}; {state} without the steps of {rules} ({error_part:.2f} {unit} on them)"
+
+
+def day_hits(values: pd.Series, log_scale: bool) -> dict:
+    """Per O12 method: the values on its scale, the score, and which days it flags."""
+    x = np.log1p(values) if log_scale else values
+    z = stats.robust_z(x)
+    lo, hi = stats.tukey_fences(x)
+    return {
+        "robust_z": (x, z, np.asarray(np.abs(z) > config.ROBUST_Z_MAX)),
+        "tukey": (x, x, np.asarray((x < lo) | (x > hi))),
+    }
 
 
 def fleet_hour_outliers(fh: pd.DataFrame) -> pd.DataFrame:
@@ -193,6 +273,7 @@ def fleet_hour_outliers(fh: pd.DataFrame) -> pd.DataFrame:
         run_id = (hit != np.roll(hit, 1)).cumsum()
         run_hours = pd.Series(hit).groupby(run_id).transform("sum").to_numpy()
         rows = fh[hit]
+        holiday = rows["is_holiday"].eq(True).to_numpy()
         parts.append(
             pd.DataFrame(
                 {
@@ -205,10 +286,11 @@ def fleet_hour_outliers(fh: pd.DataFrame) -> pd.DataFrame:
                     "value": rows[var],
                     "score": z[hit],
                     "direction": np.where(z[hit] > 0, "high", "low"),
-                    "class": "unreviewed",
+                    "class": np.where(holiday, "real", "unreviewed"),
                     "note": [
                         f"expected {e:g}, run of {n} flagged hours"
-                        for e, n in zip(expected[hit], run_hours[hit])
+                        + ("; official holiday" if h else "")
+                        for e, n, h in zip(expected[hit], run_hours[hit], holiday)
                     ],
                 }
             )
@@ -631,11 +713,15 @@ def figure_groups(vd: pd.DataFrame, fh: pd.DataFrame) -> None:
 
 def run(dev: bool) -> None:
     vd, ch, fh = read_tables()
+    con = connect()
     t18 = pd.concat(
-        [cell_hour_outliers(ch), vehicle_day_outliers(vd), fleet_hour_outliers(fh)],
+        [
+            cell_hour_outliers(ch),
+            vehicle_day_outliers(vd, flagged_step_sums(con)),
+            fleet_hour_outliers(fh),
+        ],
         ignore_index=True,
     ).reindex(columns=T18_COLUMNS)
-    con = connect()
     tables = {
         "outliers_aggregates": t18,
         "summary_aggregates": summary_table(vd, ch, fh, t18),

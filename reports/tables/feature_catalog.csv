@@ -17,6 +17,7 @@ heading_sin,processed/points,sin(radians(heading_deg)),,interval,Q4: direction o
 heading_cos,processed/points,cos(radians(heading_deg)),,interval,Q4: direction of travel as a circle (359 next to 1 degree),features
 stop_id,processed/points,"stay point: points within 100 m of the first point for at least 300 s, not across a gap",,nominal,"Q3 (standing time), Q4 (trip origins and destinations are stops)",trips
 trip_id,processed/points,"run of trip steps under TRIP_RULE, at least 2 points and a positive duration",,nominal,Q4: links every point to its trip,trips
+trip_class,processed/trips,stationary when distance_m < 100; otherwise ride,,nominal,separate metered waiting episodes from rides,trips
 duration_s,processed/trips,end_ts - start_ts (sum of dt_s over the trip's steps),s,ratio,Q4: typical trip duration,trips
 distance_m,processed/trips,sum of dist_m over the trip's steps,m,ratio,Q4: typical trip distance,trips
 straight_m,processed/trips,"haversine(first point, last point)",m,ratio,Q4: how far the destination is from the origin,trips
