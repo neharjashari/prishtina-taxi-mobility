@@ -284,7 +284,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 1,376783,2023-08-31 08:37:11+00:00,2023-08-31 10:37:11+02:00,True,21.159085,42.682657,9.0,247.0,True,True,False,10.0,40.674896,14.642962,False,False,False,True,Prishtine,1026_9451,2023-08-31,10,False,False,,False
 1,378442,2023-08-31 14:40:54+00:00,2023-08-31 16:40:54+02:00,True,21.135772,42.606105,9.0,309.0,True,False,True,2.0,7.3051567,13.149282,False,False,False,True,GraCanica,1022_9434,2023-08-31,16,False,False,,False
 1,378568,2023-08-31 14:58:35+00:00,2023-08-31 16:58:35+02:00,True,21.149022,42.659207,14.0,51.0,True,False,True,10.0,12.52196,4.5079055,False,False,False,True,Prishtine,1024_9445,2023-08-31,16,False,False,,False
-1,379183,2023-08-31 17:07:34+00:00,2023-08-31 19:07:34+02:00,True,21.177087,42.662408,22.0,59.0,True,False,True,10.0,85.45679,30.764442,False,False,False,True,Prishtine,1029_9446,2023-08-31,19,False,False,,False
 1,379265,2023-08-31 17:20:08+00:00,2023-08-31 19:20:08+02:00,True,21.175162,42.665748,22.0,268.0,True,True,False,10.0,42.995716,15.478457,False,False,False,True,Prishtine,1028_9447,2023-08-31,19,False,False,,False
 1,380870,2023-08-31 21:44:18+00:00,2023-08-31 23:44:18+02:00,True,21.159637,42.655705,0.0,307.0,True,False,False,3.0,0.57953316,0.6954398,False,False,False,True,Prishtine,1026_9445,2023-08-31,23,False,False,,False
 2,3446,2023-06-01 14:44:48+00:00,2023-06-01 16:44:48+02:00,True,21.138625,42.673695,11.0,277.0,True,False,False,10.0,15.906976,5.7265115,False,False,False,True,Prishtine,1022_9449,2023-06-01,16,False,False,,False
@@ -305,7 +304,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 2,24329,2023-06-05 16:20:33+00:00,2023-06-05 18:20:33+02:00,True,21.182412,42.621518,19.0,38.0,True,False,False,10.0,48.160465,17.337767,False,False,False,True,Prishtine,1029_9437,2023-06-05,18,False,False,,False
 2,24616,2023-06-05 17:05:15+00:00,2023-06-05 19:05:15+02:00,True,21.16327,42.671928,0.0,240.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9448,2023-06-05,19,False,False,,False
 2,28498,2023-06-06 10:04:17+00:00,2023-06-06 12:04:17+02:00,True,21.200607,42.642632,41.0,336.0,True,True,True,10.0,112.82643,40.617516,False,False,False,True,Prishtine,1032_9442,2023-06-06,12,False,False,,False
-2,29545,2023-06-06 13:02:49+00:00,2023-06-06 15:02:49+02:00,True,21.127127,42.647252,0.0,69.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1020_9443,2023-06-06,15,False,False,,False
 2,29897,2023-06-06 14:04:48+00:00,2023-06-06 16:04:48+02:00,True,21.160875,42.66561,8.0,263.0,True,False,False,10.0,14.40561,5.1860194,False,False,False,True,Prishtine,1026_9447,2023-06-06,16,False,False,,False
 2,30628,2023-06-06 16:00:48+00:00,2023-06-06 18:00:48+02:00,True,21.16757,42.630888,14.0,35.0,True,True,True,10.0,59.390514,21.380585,False,False,False,True,Prishtine,1027_9439,2023-06-06,18,False,False,,False
 2,31236,2023-06-06 18:51:18+00:00,2023-06-06 20:51:18+02:00,True,21.166453,42.658568,16.0,10.0,True,False,False,10.0,33.698563,12.131482,False,False,False,True,Prishtine,1027_9445,2023-06-06,20,False,False,,False
@@ -911,7 +909,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 4,129744,2023-07-06 05:59:30+00:00,2023-07-06 07:59:30+02:00,True,21.177073,42.651345,0.0,140.0,True,False,True,9.0,0.0,0.0,False,False,True,True,Prishtine,1029_9444,2023-07-06,7,False,False,,False
 4,130553,2023-07-06 08:56:17+00:00,2023-07-06 10:56:17+02:00,True,21.160757,42.668362,21.0,110.0,True,False,True,10.0,22.075619,7.9472227,False,False,False,True,Prishtine,1026_9448,2023-07-06,10,False,False,,False
 4,131511,2023-07-06 11:48:47+00:00,2023-07-06 13:48:47+02:00,True,21.170293,42.65629,33.0,104.0,True,True,True,11.0,72.501816,23.727867,False,False,False,True,Prishtine,1027_9445,2023-07-06,13,False,False,,False
-4,131865,2023-07-06 12:43:57+00:00,2023-07-06 14:43:57+02:00,True,21.13565,42.658508,0.0,129.0,True,True,True,10.0,12.525046,4.5090165,False,False,False,True,Prishtine,1022_9445,2023-07-06,14,False,False,,False
 4,132020,2023-07-06 13:07:48+00:00,2023-07-06 15:07:48+02:00,True,21.151653,42.631825,0.0,25.0,True,True,True,8.0,3.8456504,1.7305427,False,False,False,True,Prishtine,1024_9439,2023-07-06,15,False,False,,False
 4,133211,2023-07-06 17:16:26+00:00,2023-07-06 19:16:26+02:00,True,21.149688,42.716037,29.0,157.0,True,False,True,10.0,86.63959,31.190252,False,False,False,True,Prishtine,1024_9458,2023-07-06,19,False,False,,False
 4,134180,2023-07-07 04:51:24+00:00,2023-07-07 06:51:24+02:00,True,21.162978,42.67299,0.0,253.0,True,True,True,3.0,0.0,0.0,False,False,False,True,Prishtine,1026_9449,2023-07-07,6,False,False,,False
@@ -1179,7 +1176,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 5,73710,2023-06-18 10:29:14+00:00,2023-06-18 12:29:14+02:00,True,21.169608,42.650658,0.0,22.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-06-18,12,True,False,,False
 5,74610,2023-06-18 12:45:18+00:00,2023-06-18 14:45:18+02:00,True,21.172668,42.660117,20.0,88.0,True,True,False,10.0,56.691658,20.408997,False,False,False,True,Prishtine,1028_9446,2023-06-18,14,True,False,,False
 5,77106,2023-06-19 08:06:02+00:00,2023-06-19 10:06:02+02:00,True,21.146875,42.654843,25.0,37.0,True,True,True,1.0,14.551214,52.384373,False,False,False,True,Prishtine,1024_9444,2023-06-19,10,False,False,,False
-5,77684,2023-06-19 09:47:43+00:00,2023-06-19 11:47:43+02:00,True,21.163127,42.650475,0.0,336.0,False,False,True,329.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-19,11,False,False,,False
 5,78036,2023-06-19 10:48:32+00:00,2023-06-19 12:48:32+02:00,True,21.16802,42.653847,0.0,322.0,False,False,True,7.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-06-19,12,False,False,,False
 5,78168,2023-06-19 11:08:20+00:00,2023-06-19 13:08:20+02:00,True,21.161842,42.659743,13.0,40.0,True,False,True,10.0,44.79749,16.127096,False,False,False,True,Prishtine,1026_9446,2023-06-19,13,False,False,,False
 5,79489,2023-06-19 14:42:42+00:00,2023-06-19 16:42:42+02:00,True,21.172188,42.645933,6.0,246.0,True,False,True,10.0,22.936935,8.257297,False,False,False,True,Prishtine,1028_9443,2023-06-19,16,False,False,,False
@@ -1219,7 +1215,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 5,119602,2023-06-30 05:20:39+00:00,2023-06-30 07:20:39+02:00,True,21.157102,42.659188,8.0,1.0,True,False,True,4.0,15.278072,13.750265,False,False,False,True,Prishtine,1025_9445,2023-06-30,7,False,False,,False
 5,122638,2023-06-30 14:33:39+00:00,2023-06-30 16:33:39+02:00,True,21.16612,42.657053,19.0,291.0,True,False,True,5.0,13.848173,9.970685,False,False,False,True,Prishtine,1027_9445,2023-06-30,16,False,False,,False
 5,122793,2023-06-30 14:57:02+00:00,2023-06-30 16:57:02+02:00,True,21.159842,42.655765,19.0,349.0,True,True,False,10.0,64.47532,23.211115,False,False,False,True,Prishtine,1026_9445,2023-06-30,16,False,False,,False
-5,123046,2023-06-30 15:36:17+00:00,2023-06-30 17:36:17+02:00,True,21.160657,42.66547,0.0,359.0,True,False,True,10.0,11.032102,3.9715567,False,False,False,True,Prishtine,1026_9447,2023-06-30,17,False,False,,False
 5,123331,2023-07-01 00:50:58+00:00,2023-07-01 02:50:58+02:00,True,21.138818,42.673835,0.0,273.0,True,False,True,10.0,9.256956,3.3325043,False,False,False,True,Prishtine,1022_9449,2023-07-01,2,True,False,,False
 5,124027,2023-07-01 03:01:15+00:00,2023-07-01 05:01:15+02:00,True,21.113757,42.643525,81.0,68.0,True,False,True,10.0,206.11433,74.20116,False,False,False,True,Prishtine,1018_9442,2023-07-01,5,True,False,,False
 5,125572,2023-07-01 08:53:36+00:00,2023-07-01 10:53:36+02:00,True,21.17088,42.645943,13.0,275.0,True,True,False,10.0,38.024567,13.688844,False,False,False,True,Prishtine,1028_9443,2023-07-01,10,True,False,,False
@@ -1789,7 +1784,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 7,252682,2023-07-21 05:06:19+00:00,2023-07-21 07:06:19+02:00,True,21.172305,42.62348,9.0,48.0,True,False,True,10.0,43.406162,15.626219,False,False,False,True,Prishtine,1028_9438,2023-07-21,7,False,False,,False
 7,253345,2023-07-21 07:15:53+00:00,2023-07-21 09:15:53+02:00,True,21.17955,42.65411,0.0,348.0,True,False,True,3.0,0.0,0.0,False,False,False,True,Prishtine,1029_9444,2023-07-21,9,False,False,,False
 7,254776,2023-07-21 10:54:00+00:00,2023-07-21 12:54:00+02:00,True,21.158607,42.6693,18.0,293.0,True,False,True,10.0,64.76682,23.316055,False,False,False,True,Prishtine,1025_9448,2023-07-21,12,False,False,,False
-7,254966,2023-07-21 12:58:57+00:00,2023-07-21 14:58:57+02:00,True,21.178108,42.655345,12.0,143.0,True,False,True,3.0,15.59328,18.711935,False,False,False,True,Prishtine,1029_9445,2023-07-21,14,False,False,,False
 7,256225,2023-07-21 16:11:37+00:00,2023-07-21 18:11:37+02:00,True,21.158135,42.649943,31.0,191.0,True,True,False,11.0,76.86153,25.154682,False,False,False,True,Prishtine,1025_9443,2023-07-21,18,False,False,,False
 7,256554,2023-07-21 17:01:25+00:00,2023-07-21 19:01:25+02:00,True,21.16508,42.662215,8.0,2.0,True,False,True,10.0,25.038128,9.013726,False,False,False,True,Prishtine,1027_9446,2023-07-21,19,False,False,,False
 7,257141,2023-07-21 18:35:57+00:00,2023-07-21 20:35:57+02:00,True,21.170023,42.649457,0.0,151.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-07-21,20,False,False,,False
@@ -1798,7 +1792,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 7,260648,2023-07-22 10:34:22+00:00,2023-07-22 12:34:22+02:00,True,21.162807,42.670185,0.0,319.0,True,True,True,11.0,0.0,0.0,False,False,False,True,Prishtine,1026_9448,2023-07-22,12,True,False,,False
 7,261906,2023-07-23 13:06:54+00:00,2023-07-23 15:06:54+02:00,True,21.134292,42.659355,58.0,130.0,True,False,True,10.0,144.33183,51.95946,False,False,False,True,Prishtine,1022_9445,2023-07-23,15,True,False,,False
 7,263896,2023-07-23 18:31:21+00:00,2023-07-23 20:31:21+02:00,True,21.155038,42.663247,23.0,173.0,True,True,False,10.0,121.57241,43.766068,False,False,False,True,Prishtine,1025_9446,2023-07-23,20,True,False,,False
-7,263970,2023-07-23 18:42:52+00:00,2023-07-23 20:42:52+02:00,True,21.168022,42.648775,37.0,297.0,True,False,True,10.0,96.40014,34.70405,False,False,False,True,Prishtine,1027_9443,2023-07-23,20,True,False,,False
 7,265198,2023-07-23 23:03:00+00:00,2023-07-24 01:03:00+02:00,True,,,0.0,211.0,False,False,True,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-07-24,1,False,False,,True
 7,265561,2023-07-24 03:10:17+00:00,2023-07-24 05:10:17+02:00,True,21.157223,42.670368,34.0,310.0,True,True,True,10.0,91.51009,32.943634,False,False,False,True,Prishtine,1025_9448,2023-07-24,5,False,False,,False
 7,268392,2023-07-24 10:48:57+00:00,2023-07-24 12:48:57+02:00,True,21.15258,42.634588,7.0,352.0,True,False,True,3.0,15.688773,18.826529,False,False,False,True,Prishtine,1025_9440,2023-07-24,12,False,False,,False
@@ -1902,7 +1895,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 7,403778,2023-08-13 09:01:54+00:00,2023-08-13 11:01:54+02:00,True,21.153442,42.660943,59.0,210.0,True,True,False,10.0,187.5811,67.5292,False,False,False,True,Prishtine,1025_9446,2023-08-13,11,True,False,,False
 7,407324,2023-08-13 21:07:36+00:00,2023-08-13 23:07:36+02:00,True,21.15959,42.654898,41.0,12.0,True,True,False,10.0,48.11663,17.321987,False,False,False,True,Prishtine,1026_9445,2023-08-13,23,True,False,,False
 7,407586,2023-08-13 21:45:57+00:00,2023-08-13 23:45:57+02:00,True,21.168023,42.653928,0.0,340.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-08-13,23,True,False,,False
-7,408305,2023-08-14 03:45:35+00:00,2023-08-14 05:45:35+02:00,True,21.160128,42.66398,0.0,123.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-08-14,5,False,False,,False
 7,411146,2023-08-14 12:54:32+00:00,2023-08-14 14:54:32+02:00,True,21.15412,42.644743,6.0,131.0,True,False,True,3.0,3.8586504,4.6303806,False,False,False,True,Prishtine,1025_9442,2023-08-14,14,False,False,,False
 7,412175,2023-08-14 15:23:38+00:00,2023-08-14 17:23:38+02:00,True,21.169743,42.658175,0.0,115.0,True,False,True,3.0,3.8833787,4.6600547,False,False,False,True,Prishtine,1027_9445,2023-08-14,17,False,False,,False
 7,412483,2023-08-14 16:08:17+00:00,2023-08-14 18:08:17+02:00,True,21.162845,42.664085,5.0,327.0,True,False,True,10.0,0.8792016,0.31651258,False,False,False,True,Prishtine,1026_9447,2023-08-14,18,False,False,,False
@@ -2008,7 +2000,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 9,37464,2023-06-13 12:49:37+00:00,2023-06-13 14:49:37+02:00,True,21.15349,42.641422,24.0,11.0,True,False,True,11.0,58.571144,19.168737,False,False,False,True,Prishtine,1025_9442,2023-06-13,14,False,False,,False
 9,39238,2023-06-14 05:00:24+00:00,2023-06-14 07:00:24+02:00,True,21.159513,42.652892,12.0,0.0,True,False,True,10.0,66.28912,23.864084,False,False,False,True,Prishtine,1026_9444,2023-06-14,7,False,False,,False
 9,40966,2023-06-14 09:51:14+00:00,2023-06-14 11:51:14+02:00,True,21.170925,42.667732,23.0,284.0,True,False,True,9.0,20.018045,8.007218,False,False,False,True,Prishtine,1028_9447,2023-06-14,11,False,False,,False
-9,41059,2023-06-14 10:19:18+00:00,2023-06-14 12:19:18+02:00,True,21.1772,42.665918,4.0,50.0,True,False,True,10.0,1.8445796,0.6640487,False,False,False,True,Prishtine,1029_9447,2023-06-14,12,False,False,,False
 9,44555,2023-06-15 10:51:27+00:00,2023-06-15 12:51:27+02:00,True,21.159163,42.656727,9.0,44.0,True,True,False,10.0,7.540357,2.7145286,False,False,False,True,Prishtine,1026_9445,2023-06-15,12,False,False,,False
 9,48454,2023-06-16 03:14:15+00:00,2023-06-16 05:14:15+02:00,True,21.163155,42.648105,24.0,36.0,True,True,False,10.0,119.60224,43.05681,False,False,False,True,Prishtine,1026_9443,2023-06-16,5,False,False,,False
 9,49553,2023-06-16 06:32:29+00:00,2023-06-16 08:32:29+02:00,True,21.158163,42.6693,19.0,276.0,True,False,False,2.0,13.529478,24.35306,False,False,False,True,Prishtine,1025_9448,2023-06-16,8,False,False,,False
@@ -2053,7 +2044,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 9,94411,2023-06-29 17:14:39+00:00,2023-06-29 19:14:39+02:00,True,21.138557,42.673852,0.0,350.0,False,False,True,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-29,19,False,False,,False
 9,99568,2023-07-04 04:18:37+00:00,2023-07-04 06:18:37+02:00,True,21.166925,42.65458,8.0,338.0,True,True,False,10.0,47.50846,17.103046,False,False,False,True,Prishtine,1027_9444,2023-07-04,6,False,False,,False
 9,106318,2023-07-05 15:00:47+00:00,2023-07-05 17:00:47+02:00,True,21.164587,42.658968,0.0,7.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-07-05,17,False,False,,False
-9,106791,2023-07-05 16:14:24+00:00,2023-07-05 18:14:24+02:00,True,21.3058,42.137813,24.0,125.0,True,True,True,10.0,87.86381,31.63097,False,False,False,False,,1050_9330,2023-07-05,18,False,False,,False
 9,109461,2023-07-06 11:10:49+00:00,2023-07-06 13:10:49+02:00,True,21.160815,42.655463,15.0,282.0,True,True,False,10.0,30.615952,11.021743,False,False,False,True,Prishtine,1026_9445,2023-07-06,13,False,False,,False
 9,110909,2023-07-06 15:14:49+00:00,2023-07-06 17:14:49+02:00,True,21.170432,42.646423,18.0,225.0,True,True,False,10.0,79.06868,28.464725,False,False,False,True,Prishtine,1027_9443,2023-07-06,17,False,False,,False
 9,111989,2023-07-07 04:04:43+00:00,2023-07-07 06:04:43+02:00,True,21.157118,42.670342,27.0,119.0,True,False,True,10.0,87.016975,31.32611,False,False,False,True,Prishtine,1025_9448,2023-07-07,6,False,False,,False
@@ -2186,7 +2176,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 9,272348,2023-08-17 11:38:09+00:00,2023-08-17 13:38:09+02:00,True,21.33029,42.106905,65.0,141.0,True,True,True,2.0,55.536804,99.96625,False,False,False,False,,1054_9323,2023-08-17,13,False,False,,False
 9,277438,2023-08-18 12:36:23+00:00,2023-08-18 14:36:23+02:00,True,21.156218,42.647047,0.0,234.0,True,False,True,10.0,8.121,2.9235601,False,False,False,True,Prishtine,1025_9443,2023-08-18,14,False,False,,False
 9,278150,2023-08-18 14:59:38+00:00,2023-08-18 16:59:38+02:00,True,21.123788,42.673827,44.0,37.0,True,False,True,10.0,128.49104,46.256775,False,False,False,True,Prishtine,1020_9449,2023-08-18,16,False,False,,False
-9,278906,2023-08-18 17:27:00+00:00,2023-08-18 19:27:00+02:00,True,21.173862,42.650183,18.0,209.0,True,True,False,10.0,90.29835,32.507404,False,False,False,True,Prishtine,1028_9443,2023-08-18,19,False,False,,False
 9,288585,2023-08-20 16:22:42+00:00,2023-08-20 18:22:42+02:00,True,21.628612,41.960573,0.0,141.0,True,False,False,4.0,0.0,0.0,False,False,False,False,,1104_9291,2023-08-20,18,True,False,,False
 9,289466,2023-08-20 18:20:02+00:00,2023-08-20 20:20:02+02:00,True,21.25315,42.220922,88.0,337.0,True,True,False,10.0,242.29771,87.22718,False,False,False,True,KaCanik,1041_9348,2023-08-20,20,True,False,,False
 9,289591,2023-08-20 18:40:28+00:00,2023-08-20 20:40:28+02:00,True,21.158352,42.530968,115.0,277.0,True,False,False,10.0,284.76868,102.51672,False,False,False,True,GraCanica,1026_9417,2023-08-20,20,True,False,,False
@@ -2463,7 +2452,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 10,300664,2023-08-01 14:09:31+00:00,2023-08-01 16:09:31+02:00,True,21.048448,42.605267,84.0,62.0,True,True,False,10.0,229.086,82.47096,False,False,False,True,Fushe Kosovo,1007_9433,2023-08-01,16,False,False,,False
 10,301368,2023-08-01 15:58:10+00:00,2023-08-01 17:58:10+02:00,True,21.16398,42.661308,5.0,203.0,True,False,False,10.0,5.1154456,1.8415604,False,False,False,True,Prishtine,1026_9446,2023-08-01,17,False,False,,False
 10,301535,2023-08-01 16:24:10+00:00,2023-08-01 18:24:10+02:00,True,21.165202,42.664685,0.0,36.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-08-01,18,False,False,,False
-10,302521,2023-08-02 03:28:58+00:00,2023-08-02 05:28:58+02:00,True,21.177482,42.654617,37.0,34.0,True,True,True,10.0,95.99438,34.557976,False,False,False,True,Prishtine,1029_9444,2023-08-02,5,False,False,,False
 10,303266,2023-08-02 05:32:15+00:00,2023-08-02 07:32:15+02:00,True,21.161558,42.677797,4.0,106.0,True,False,False,10.0,28.170307,10.141311,False,False,False,True,Prishtine,1026_9450,2023-08-02,7,False,False,,False
 10,303701,2023-08-02 06:39:27+00:00,2023-08-02 08:39:27+02:00,True,21.177457,42.66614,0.0,26.0,True,False,False,10.0,5.9317107,2.1354158,False,False,False,True,Prishtine,1029_9447,2023-08-02,8,False,False,,False
 10,305587,2023-08-02 11:41:29+00:00,2023-08-02 13:41:29+02:00,True,21.42806,42.723522,15.0,300.0,True,False,False,2.0,11.297349,20.335228,False,False,False,True,Prishtine,1070_9460,2023-08-02,13,False,False,,False
@@ -2481,7 +2469,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 10,319916,2023-08-04 12:49:18+00:00,2023-08-04 14:49:18+02:00,True,21.16281,42.670082,0.0,131.0,True,False,False,9.0,6.8149424,2.725977,False,False,False,True,Prishtine,1026_9448,2023-08-04,14,False,False,,False
 10,322143,2023-08-04 18:40:06+00:00,2023-08-04 20:40:06+02:00,True,21.113033,42.698275,65.0,322.0,True,True,True,10.0,173.0043,62.281548,False,False,False,True,Obiliq,1018_9454,2023-08-04,20,False,False,,False
 10,322955,2023-08-05 07:08:00+00:00,2023-08-05 09:08:00+02:00,True,21.178712,42.678963,0.0,315.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9450,2023-08-05,9,True,False,,False
-10,323886,2023-08-05 09:46:01+00:00,2023-08-05 11:46:01+02:00,True,21.091288,42.64102,0.0,349.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Fushe Kosovo,1014_9441,2023-08-05,11,True,False,,False
 10,325260,2023-08-05 13:37:30+00:00,2023-08-05 15:37:30+02:00,True,21.161392,42.672057,15.0,168.0,True,True,False,5.0,21.365225,15.382962,False,False,False,True,Prishtine,1026_9448,2023-08-05,15,True,False,,False
 10,328549,2023-08-05 21:58:16+00:00,2023-08-05 23:58:16+02:00,True,21.167103,42.64374,34.0,46.0,True,True,True,5.0,49.080376,35.33787,False,False,False,True,Prishtine,1027_9442,2023-08-05,23,True,False,,False
 10,329057,2023-08-06 12:17:28+00:00,2023-08-06 14:17:28+02:00,True,21.139122,42.67344,17.0,187.0,True,False,False,10.0,50.47719,18.171787,False,False,False,True,Prishtine,1022_9449,2023-08-06,14,True,False,,False
@@ -2844,7 +2831,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 14,354517,2023-08-09 18:22:41+00:00,2023-08-09 20:22:41+02:00,True,21.146952,42.65391,0.0,161.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9444,2023-08-09,20,False,False,,False
 14,358259,2023-08-10 07:01:41+00:00,2023-08-10 09:01:41+02:00,True,21.171305,42.647088,0.0,28.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9443,2023-08-10,9,False,False,,False
 14,358965,2023-08-10 09:23:24+00:00,2023-08-10 11:23:24+02:00,True,21.159602,42.659413,49.0,101.0,True,False,True,10.0,62.23651,22.405144,False,False,False,True,Prishtine,1026_9446,2023-08-10,11,False,False,,False
-14,359957,2023-08-10 14:29:50+00:00,2023-08-10 16:29:50+02:00,True,21.145023,42.70769,32.0,219.0,True,False,True,10.0,73.46043,26.445753,False,False,False,True,Prishtine,1023_9456,2023-08-10,16,False,False,,False
 14,360185,2023-08-10 15:05:13+00:00,2023-08-10 17:05:13+02:00,True,21.174442,42.68333,0.0,358.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9451,2023-08-10,17,False,False,,False
 14,361061,2023-08-10 17:25:29+00:00,2023-08-10 19:25:29+02:00,True,21.181448,42.67458,27.0,343.0,True,True,False,10.0,81.60077,29.376276,False,False,False,True,Prishtine,1029_9449,2023-08-10,19,False,False,,False
 14,362137,2023-08-10 20:13:56+00:00,2023-08-10 22:13:56+02:00,True,21.124627,42.651385,4.0,70.0,True,False,True,10.0,4.743405,1.7076257,False,False,False,True,Prishtine,1020_9444,2023-08-10,22,False,False,,False
@@ -2924,7 +2910,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 14,446368,2023-08-28 06:24:39+00:00,2023-08-28 08:24:39+02:00,True,21.164638,42.660922,9.0,252.0,True,True,False,3.0,11.053376,13.264051,False,False,False,True,Prishtine,1026_9446,2023-08-28,8,False,False,,False
 14,448581,2023-08-28 15:02:17+00:00,2023-08-28 17:02:17+02:00,True,21.165225,42.665863,13.0,357.0,True,False,True,10.0,81.24335,29.247604,False,False,False,True,Prishtine,1027_9447,2023-08-28,17,False,False,,False
 14,448843,2023-08-28 15:42:54+00:00,2023-08-28 17:42:54+02:00,True,21.170737,42.645778,13.0,69.0,True,False,True,10.0,37.680252,13.564891,False,False,False,True,Prishtine,1027_9442,2023-08-28,17,False,False,,False
-14,449426,2023-08-28 17:10:02+00:00,2023-08-28 19:10:02+02:00,True,21.164167,42.655688,33.0,185.0,True,True,False,10.0,57.319664,20.635078,False,False,False,True,Prishtine,1026_9445,2023-08-28,19,False,False,,False
 14,449939,2023-08-28 18:42:17+00:00,2023-08-28 20:42:17+02:00,True,21.155085,42.656218,10.0,153.0,True,True,False,10.0,16.322313,5.876033,False,False,False,True,Prishtine,1025_9445,2023-08-28,20,False,False,,False
 14,451103,2023-08-29 06:20:09+00:00,2023-08-29 08:20:09+02:00,True,21.153085,42.66309,28.0,209.0,True,True,False,10.0,75.146,27.05256,False,False,False,True,Prishtine,1025_9446,2023-08-29,8,False,False,,False
 14,451277,2023-08-29 06:58:23+00:00,2023-08-29 08:58:23+02:00,True,21.153325,42.660773,0.0,215.0,True,True,False,3.0,5.2242665,6.2691197,False,False,False,True,Prishtine,1025_9446,2023-08-29,8,False,False,,False
@@ -3369,7 +3354,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 17,99063,2023-06-20 11:14:16+00:00,2023-06-20 13:14:16+02:00,True,21.155497,42.644332,25.0,186.0,True,True,True,10.0,64.98293,23.393856,False,False,False,True,Prishtine,1025_9442,2023-06-20,13,False,False,,False
 17,105246,2023-06-21 18:03:15+00:00,2023-06-21 20:03:15+02:00,True,21.027382,42.574128,0.0,177.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Lipjan,1004_9427,2023-06-21,20,False,False,,False
 17,106111,2023-06-21 20:27:09+00:00,2023-06-21 22:27:09+02:00,True,21.16008,42.662692,15.0,223.0,True,True,True,10.0,102.954384,37.06358,False,False,False,True,Prishtine,1026_9446,2023-06-21,22,False,False,,False
-17,107169,2023-06-22 03:57:29+00:00,2023-06-22 05:57:29+02:00,True,21.154618,42.663617,13.0,185.0,True,True,True,9.0,32.2344,12.893761,False,False,False,True,Prishtine,1025_9446,2023-06-22,5,False,False,,False
 17,109472,2023-06-22 11:28:06+00:00,2023-06-22 13:28:06+02:00,True,21.142348,42.616502,0.0,260.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9436,2023-06-22,13,False,False,,False
 17,109597,2023-06-22 11:47:10+00:00,2023-06-22 13:47:10+02:00,True,21.163122,42.650482,0.0,159.0,False,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-22,13,False,False,,False
 17,109809,2023-06-22 12:56:40+00:00,2023-06-22 14:56:40+02:00,True,21.150963,42.632243,64.0,18.0,True,False,False,10.0,181.86345,65.47084,False,False,False,True,Prishtine,1024_9439,2023-06-22,14,False,False,,False
@@ -3965,10 +3949,8 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 20,53951,2023-06-16 01:12:20+00:00,2023-06-16 03:12:20+02:00,True,,,0.0,31.0,False,False,False,350.0,0.0,0.0,False,False,False,True,Prishtine,,2023-06-16,3,False,False,,True
 20,58619,2023-06-17 10:17:15+00:00,2023-06-17 12:17:15+02:00,True,21.177263,42.654488,21.0,215.0,True,False,True,3.0,19.448921,23.338705,False,False,False,True,Prishtine,1029_9444,2023-06-17,12,True,False,,False
 20,61510,2023-06-18 11:33:09+00:00,2023-06-18 13:33:09+02:00,True,21.181762,42.646577,29.0,266.0,True,True,True,11.0,89.73983,29.369398,False,False,False,True,Prishtine,1029_9443,2023-06-18,13,True,False,,False
-20,63438,2023-06-18 16:56:07+00:00,2023-06-18 18:56:07+02:00,True,21.138775,42.672863,9.0,343.0,True,False,False,2.0,6.909892,12.437806,False,False,False,True,Prishtine,1022_9448,2023-06-18,18,True,False,,False
 20,64060,2023-06-19 05:01:34+00:00,2023-06-19 07:01:34+02:00,True,21.139452,42.65796,9.0,277.0,True,True,False,10.0,30.741611,11.06698,False,False,False,True,Prishtine,1022_9445,2023-06-19,7,False,False,,False
 20,64455,2023-06-19 06:04:39+00:00,2023-06-19 08:04:39+02:00,True,20.859782,42.887087,16.0,202.0,True,True,False,10.0,72.01962,25.927065,False,False,False,True,Mitrovice,977_9496,2023-06-19,8,False,False,,False
-20,65304,2023-06-19 08:42:57+00:00,2023-06-19 10:42:57+02:00,True,21.191978,42.645257,16.0,169.0,True,True,True,4.0,18.061077,16.254969,False,False,False,True,Prishtine,1031_9442,2023-06-19,10,False,False,,False
 20,65450,2023-06-19 09:04:44+00:00,2023-06-19 11:04:44+02:00,True,21.171028,42.646997,47.0,215.0,True,True,False,8.0,71.4877,32.169464,False,False,False,True,Prishtine,1028_9443,2023-06-19,11,False,False,,False
 20,68238,2023-06-19 18:38:12+00:00,2023-06-19 20:38:12+02:00,True,21.13869,42.67366,0.0,186.0,False,False,False,350.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-19,20,False,False,,False
 20,70910,2023-06-20 10:51:04+00:00,2023-06-20 12:51:04+02:00,True,21.180825,42.659385,13.0,186.0,True,True,True,8.0,8.958899,4.031504,False,False,False,True,Prishtine,1029_9446,2023-06-20,12,False,False,,False
@@ -4163,7 +4145,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 21,133407,2023-08-01 14:30:35+00:00,2023-08-01 16:30:35+02:00,True,21.162427,42.65073,32.0,152.0,True,False,False,5.0,41.102196,29.59358,False,False,False,True,Prishtine,1026_9444,2023-08-01,16,False,False,,False
 21,133861,2023-08-01 15:45:36+00:00,2023-08-01 17:45:36+02:00,True,21.162302,42.670628,25.0,325.0,True,True,False,10.0,37.46268,13.486565,False,False,False,True,Prishtine,1026_9448,2023-08-01,17,False,False,,False
 21,133986,2023-08-01 16:03:46+00:00,2023-08-01 18:03:46+02:00,True,21.14402,42.727935,52.0,347.0,True,True,False,10.0,141.24446,50.848007,False,False,False,True,Prishtine,1023_9461,2023-08-01,18,False,False,,False
-21,135983,2023-08-02 09:58:50+00:00,2023-08-02 11:58:50+02:00,True,21.164795,42.666855,7.0,327.0,True,True,True,10.0,12.406399,4.4663033,False,False,False,True,Prishtine,1027_9447,2023-08-02,11,False,False,,False
 21,137234,2023-08-02 14:02:02+00:00,2023-08-02 16:02:02+02:00,True,21.151788,42.658708,19.0,31.0,True,False,False,11.0,25.023556,8.1895275,False,False,False,True,Prishtine,1024_9445,2023-08-02,16,False,False,,False
 21,137954,2023-08-02 15:38:18+00:00,2023-08-02 17:38:18+02:00,True,21.150707,42.64432,0.0,31.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9442,2023-08-02,17,False,False,,False
 21,138590,2023-08-02 17:32:00+00:00,2023-08-02 19:32:00+02:00,True,21.18093,42.652883,11.0,259.0,True,True,True,10.0,46.66222,16.798399,False,False,False,True,Prishtine,1029_9444,2023-08-02,19,False,False,,False
@@ -4234,7 +4215,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 21,224530,2023-08-22 10:00:05+00:00,2023-08-22 12:00:05+02:00,True,21.166482,42.652408,31.0,28.0,True,True,True,10.0,80.30167,28.9086,False,False,False,True,Prishtine,1027_9444,2023-08-22,12,False,False,,False
 21,226396,2023-08-23 09:16:01+00:00,2023-08-23 11:16:01+02:00,True,21.175678,42.652172,23.0,54.0,True,False,False,5.0,34.847443,25.090158,False,False,False,True,Prishtine,1028_9444,2023-08-23,11,False,False,,False
 21,228627,2023-08-24 06:38:15+00:00,2023-08-24 08:38:15+02:00,True,21.16512,42.650637,0.0,204.0,True,True,True,10.0,6.6358376,2.3889015,False,False,False,True,Prishtine,1027_9444,2023-08-24,8,False,False,,False
-21,228661,2023-08-24 06:43:04+00:00,2023-08-24 08:43:04+02:00,True,21.150392,42.631563,71.0,198.0,True,True,True,10.0,208.17416,74.942696,False,False,False,True,Prishtine,1024_9439,2023-08-24,8,False,False,,False
 21,231336,2023-08-24 13:46:46+00:00,2023-08-24 15:46:46+02:00,True,21.141627,42.73695,33.0,356.0,True,True,True,11.0,49.53861,16.212635,False,False,False,True,Prishtine,1023_9463,2023-08-24,15,False,False,,False
 21,231603,2023-08-24 14:03:35+00:00,2023-08-24 16:03:35+02:00,True,21.157832,42.787532,30.0,63.0,True,True,True,2.0,8.209983,14.777969,False,False,False,True,Prishtine,1025_9474,2023-08-24,16,False,False,,False
 21,232611,2023-08-27 03:47:22+00:00,2023-08-27 05:47:22+02:00,True,,,0.0,0.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-08-27,5,True,False,,True
@@ -4392,7 +4372,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 22,182585,2023-07-29 16:06:13+00:00,2023-07-29 18:06:13+02:00,True,20.436915,42.637982,80.0,105.0,True,False,False,10.0,204.99068,73.796646,False,False,False,True,Peje,907_9441,2023-07-29,18,True,False,,False
 22,184692,2023-07-30 14:35:32+00:00,2023-07-30 16:35:32+02:00,True,21.123917,42.544285,6.0,27.0,True,False,False,10.0,9.107648,3.2787533,False,False,False,True,Lipjan,1020_9420,2023-07-30,16,True,False,,False
 22,186495,2023-07-30 19:17:47+00:00,2023-07-30 21:17:47+02:00,True,21.172853,42.651102,0.0,57.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9444,2023-07-30,21,True,False,,False
-22,187867,2023-08-01 09:45:28+00:00,2023-08-01 11:45:28+02:00,True,21.159752,42.669008,21.0,298.0,True,True,True,2.0,5.4817014,9.867063,False,False,False,True,Prishtine,1026_9448,2023-08-01,11,False,False,,False
 22,188763,2023-08-01 12:09:54+00:00,2023-08-01 14:09:54+02:00,True,21.160752,42.647392,0.0,129.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-08-01,14,False,False,,False
 22,189180,2023-08-01 12:59:18+00:00,2023-08-01 14:59:18+02:00,True,21.16514,42.619967,0.0,264.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9437,2023-08-01,14,False,False,,False
 22,196863,2023-08-03 07:24:31+00:00,2023-08-03 09:24:31+02:00,True,19.668988,42.743595,18.0,94.0,True,True,False,10.0,89.86038,32.34974,False,False,False,False,,782_9466,2023-08-03,9,False,False,,False
@@ -4525,7 +4504,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 23,82955,2023-06-16 03:16:06+00:00,2023-06-16 05:16:06+02:00,True,21.164327,42.654967,0.0,290.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-06-16,5,False,False,,False
 23,85022,2023-06-16 08:56:13+00:00,2023-06-16 10:56:13+02:00,True,21.15191,42.630437,0.0,109.0,True,False,False,3.0,0.0,0.0,False,False,False,True,Prishtine,1024_9439,2023-06-16,10,False,False,,False
 23,85257,2023-06-16 09:32:29+00:00,2023-06-16 11:32:29+02:00,True,21.180015,42.656128,18.0,85.0,True,False,False,10.0,72.67341,26.162428,False,False,False,True,Prishtine,1029_9445,2023-06-16,11,False,False,,False
-23,85753,2023-06-16 10:54:04+00:00,2023-06-16 12:54:04+02:00,True,21.179213,42.654608,0.0,350.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9444,2023-06-16,12,False,False,,False
 23,86914,2023-06-16 13:55:45+00:00,2023-06-16 15:55:45+02:00,True,21.166353,42.654673,0.0,278.0,True,True,True,10.0,13.334767,4.800516,False,False,False,True,Prishtine,1027_9444,2023-06-16,15,False,False,,False
 23,87542,2023-06-16 19:03:00+00:00,2023-06-16 21:03:00+02:00,True,21.155812,42.665193,0.0,53.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-06-16,21,False,False,,False
 23,89697,2023-06-17 13:30:41+00:00,2023-06-17 15:30:41+02:00,True,21.167802,42.630395,15.0,317.0,True,False,True,3.0,12.035698,14.442838,False,False,False,True,Prishtine,1027_9439,2023-06-17,15,True,False,,False
@@ -4590,7 +4568,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 23,163389,2023-06-30 22:25:14+00:00,2023-07-01 00:25:14+02:00,True,21.156405,42.665135,0.0,304.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-07-01,0,True,False,,False
 23,166152,2023-07-01 11:48:12+00:00,2023-07-01 13:48:12+02:00,True,21.160403,42.654545,0.0,218.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-07-01,13,True,False,,False
 23,167242,2023-07-01 15:15:18+00:00,2023-07-01 17:15:18+02:00,True,21.175657,42.678683,13.0,192.0,True,False,False,10.0,34.85476,12.547713,False,False,False,True,Prishtine,1028_9450,2023-07-01,17,True,False,,False
-23,168492,2023-07-01 18:46:08+00:00,2023-07-01 20:46:08+02:00,True,21.129862,42.568262,71.0,351.0,True,True,True,10.0,189.6788,68.28437,False,False,False,True,GraCanica,1021_9425,2023-07-01,20,True,False,,False
 23,169238,2023-07-01 20:27:10+00:00,2023-07-01 22:27:10+02:00,True,21.159968,42.655592,0.0,272.0,True,False,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-07-01,22,True,False,,False
 23,171076,2023-07-03 03:01:14+00:00,2023-07-03 05:01:14+02:00,True,21.160288,42.655458,0.0,281.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-07-03,5,False,False,,False
 23,172752,2023-07-03 07:16:15+00:00,2023-07-03 09:16:15+02:00,True,21.181763,42.65622,0.0,195.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9445,2023-07-03,9,False,False,,False
@@ -5332,7 +5309,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 25,304642,2023-08-11 05:38:15+00:00,2023-08-11 07:38:15+02:00,True,21.148298,42.651072,32.0,126.0,True,False,False,10.0,82.38785,29.659626,False,False,False,True,Prishtine,1024_9444,2023-08-11,7,False,False,,False
 25,305563,2023-08-11 08:18:28+00:00,2023-08-11 10:18:28+02:00,True,21.127558,42.622222,83.0,12.0,True,False,False,10.0,224.15945,80.6974,False,False,False,True,GraCanica,1020_9437,2023-08-11,10,False,False,,False
 25,306325,2023-08-11 10:28:19+00:00,2023-08-11 12:28:19+02:00,True,21.149113,42.650542,0.0,326.0,True,False,False,3.0,0.0,0.0,False,False,False,True,Prishtine,1024_9444,2023-08-11,12,False,False,,False
-25,307108,2023-08-11 12:12:30+00:00,2023-08-11 14:12:30+02:00,True,21.157615,42.642312,0.0,345.0,True,True,False,5.0,0.0,0.0,False,False,False,True,Prishtine,1025_9442,2023-08-11,14,False,False,,False
 25,307797,2023-08-11 13:46:49+00:00,2023-08-11 15:46:49+02:00,True,21.153228,42.658967,25.0,295.0,True,True,True,2.0,15.089344,27.16082,False,False,False,True,Prishtine,1025_9445,2023-08-11,15,False,False,,False
 25,308078,2023-08-11 14:31:42+00:00,2023-08-11 16:31:42+02:00,True,21.159582,42.637795,18.0,200.0,True,False,False,10.0,62.881386,22.637299,False,False,False,True,Prishtine,1026_9441,2023-08-11,16,False,False,,False
 25,308784,2023-08-12 05:03:38+00:00,2023-08-12 07:03:38+02:00,True,21.152533,42.672467,46.0,150.0,True,True,True,11.0,121.955315,39.912647,False,False,False,True,Prishtine,1024_9448,2023-08-12,7,True,False,,False
@@ -5372,10 +5348,8 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 25,364399,2023-08-24 04:51:28+00:00,2023-08-24 06:51:28+02:00,True,21.191485,42.645787,23.0,266.0,True,False,False,8.0,49.25104,22.162968,False,False,False,True,Prishtine,1031_9442,2023-08-24,6,False,False,,False
 25,365219,2023-08-24 06:46:43+00:00,2023-08-24 08:46:43+02:00,True,21.160637,42.655472,0.0,268.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-08-24,8,False,False,,False
 25,365676,2023-08-24 07:52:29+00:00,2023-08-24 09:52:29+02:00,True,21.157782,42.634155,40.0,16.0,True,False,False,10.0,77.46598,27.887753,False,False,False,True,Prishtine,1025_9440,2023-08-24,9,False,False,,False
-25,366600,2023-08-24 10:03:23+00:00,2023-08-24 12:03:23+02:00,True,21.140197,42.657547,0.0,203.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9445,2023-08-24,12,False,False,,False
 25,368076,2023-08-24 13:31:58+00:00,2023-08-24 15:31:58+02:00,True,21.162262,42.647517,4.0,65.0,True,True,True,10.0,14.198446,5.1114407,False,False,False,True,Prishtine,1026_9443,2023-08-24,15,False,False,,False
 25,369810,2023-08-24 18:45:31+00:00,2023-08-24 20:45:31+02:00,True,21.155232,42.655945,28.0,155.0,True,True,True,1.0,14.518538,52.26674,False,False,False,True,Prishtine,1025_9445,2023-08-24,20,False,False,,False
-25,369878,2023-08-24 18:53:01+00:00,2023-08-24 20:53:01+02:00,True,21.166138,42.655768,20.0,26.0,True,True,True,9.0,71.70743,28.682972,False,False,False,True,Prishtine,1027_9445,2023-08-24,20,False,False,,False
 25,371198,2023-08-25 03:58:23+00:00,2023-08-25 05:58:23+02:00,True,21.164532,42.667132,25.0,323.0,True,True,False,5.0,35.16096,25.315891,False,False,False,True,Prishtine,1026_9447,2023-08-25,5,False,False,,False
 25,372327,2023-08-25 06:26:36+00:00,2023-08-25 08:26:36+02:00,True,21.147578,42.656745,0.0,135.0,True,False,False,6.0,3.434168,2.0605009,False,False,False,True,Prishtine,1024_9445,2023-08-25,8,False,False,,False
 25,372347,2023-08-25 06:29:22+00:00,2023-08-25 08:29:22+02:00,True,21.155553,42.66503,0.0,32.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-08-25,8,False,False,,False
@@ -5538,7 +5512,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 26,165574,2023-07-06 10:27:27+00:00,2023-07-06 12:27:27+02:00,True,21.16513,42.65797,0.0,191.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-07-06,12,False,False,,False
 26,166503,2023-07-06 12:47:23+00:00,2023-07-06 14:47:23+02:00,True,21.166,42.65164,17.0,28.0,True,False,False,10.0,58.34019,21.002468,False,False,False,True,Prishtine,1027_9444,2023-07-06,14,False,False,,False
 26,169179,2023-07-06 20:30:05+00:00,2023-07-06 22:30:05+02:00,True,21.176125,42.652345,0.0,2.0,True,False,False,7.0,3.3900564,1.7434576,False,False,False,True,Prishtine,1028_9444,2023-07-06,22,False,False,,False
-26,169548,2023-07-06 21:41:45+00:00,2023-07-06 23:41:45+02:00,True,21.165717,42.646812,55.0,296.0,True,False,False,11.0,156.81747,51.322083,False,False,False,True,Prishtine,1027_9443,2023-07-06,23,False,False,,False
 26,172780,2023-07-07 09:38:13+00:00,2023-07-07 11:38:13+02:00,True,21.179598,42.656162,0.0,257.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9445,2023-07-07,11,False,False,,False
 26,174194,2023-07-07 12:58:52+00:00,2023-07-07 14:58:52+02:00,True,21.157408,42.63231,10.0,264.0,True,True,True,3.0,15.413428,18.496115,False,False,False,True,Prishtine,1025_9439,2023-07-07,14,False,False,,False
 26,174831,2023-07-07 14:39:32+00:00,2023-07-07 16:39:32+02:00,True,21.154068,42.644425,8.0,19.0,True,True,False,1.0,4.270599,15.374156,False,False,False,True,Prishtine,1025_9442,2023-07-07,16,False,False,,False
@@ -5636,7 +5609,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 26,313581,2023-07-27 08:18:22+00:00,2023-07-27 10:18:22+02:00,True,21.15436,42.663872,0.0,15.0,True,False,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-07-27,10,False,False,,False
 26,313962,2023-07-27 09:01:46+00:00,2023-07-27 11:01:46+02:00,True,21.153673,42.668785,0.0,185.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9448,2023-07-27,11,False,False,,False
 26,316050,2023-07-27 14:44:05+00:00,2023-07-27 16:44:05+02:00,True,21.158203,42.659593,28.0,97.0,True,True,True,10.0,100.65398,36.23543,False,False,False,True,Prishtine,1025_9446,2023-07-27,16,False,False,,False
-26,316137,2023-07-27 14:53:56+00:00,2023-07-27 16:53:56+02:00,True,21.180897,42.650733,29.0,149.0,True,True,True,5.0,25.394299,18.283895,False,False,False,True,Prishtine,1029_9444,2023-07-27,16,False,False,,False
 26,316486,2023-07-27 15:46:32+00:00,2023-07-27 17:46:32+02:00,True,21.15564,42.646187,28.0,62.0,True,False,False,5.0,40.623833,29.249159,False,False,False,True,Prishtine,1025_9443,2023-07-27,17,False,False,,False
 26,316955,2023-07-27 16:57:39+00:00,2023-07-27 18:57:39+02:00,True,21.160672,42.659235,0.0,37.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-07-27,18,False,False,,False
 26,317090,2023-07-27 17:16:57+00:00,2023-07-27 19:16:57+02:00,True,21.12184,42.64855,38.0,160.0,True,False,False,10.0,116.15832,41.816994,False,False,False,True,Prishtine,1019_9443,2023-07-27,19,False,False,,False
@@ -5720,7 +5692,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 28,98469,2023-07-02 14:07:24+00:00,2023-07-02 16:07:24+02:00,True,21.1772,42.653092,21.0,203.0,True,False,False,11.0,51.202423,16.757156,False,False,False,True,Prishtine,1029_9444,2023-07-02,16,True,False,,False
 28,98685,2023-07-02 14:38:48+00:00,2023-07-02 16:38:48+02:00,True,21.154945,42.662937,35.0,197.0,True,False,False,10.0,171.41753,61.710308,False,False,False,True,Prishtine,1025_9446,2023-07-02,16,True,False,,False
 28,98828,2023-07-02 15:00:41+00:00,2023-07-02 17:00:41+02:00,True,21.151022,42.64803,24.0,298.0,True,False,False,7.0,35.386112,18.198572,False,False,False,True,Prishtine,1024_9443,2023-07-02,17,True,False,,False
-28,99544,2023-07-02 17:09:09+00:00,2023-07-02 19:09:09+02:00,True,21.165333,42.659048,9.0,203.0,True,False,False,10.0,48.09062,17.312622,False,False,False,True,Prishtine,1027_9445,2023-07-02,19,True,False,,False
 28,99633,2023-07-02 17:23:08+00:00,2023-07-02 19:23:08+02:00,True,21.165363,42.65906,0.0,227.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-07-02,19,True,False,,False
 28,102841,2023-07-03 08:07:52+00:00,2023-07-03 10:07:52+02:00,True,21.158737,42.652015,50.0,9.0,True,False,True,10.0,128.74051,46.346584,False,False,False,True,Prishtine,1026_9444,2023-07-03,10,False,False,,False
 28,103677,2023-07-03 10:51:21+00:00,2023-07-03 12:51:21+02:00,True,21.164997,42.663845,6.0,184.0,True,False,True,10.0,5.8984423,2.1234393,False,False,False,True,Prishtine,1027_9446,2023-07-03,12,False,False,,False
@@ -5838,7 +5809,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 28,231226,2023-08-04 18:42:04+00:00,2023-08-04 20:42:04+02:00,True,21.138695,42.673938,0.0,305.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-04,20,False,False,,False
 28,231292,2023-08-04 20:29:01+00:00,2023-08-04 22:29:01+02:00,True,21.13843,42.674015,0.0,345.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-04,22,False,False,,False
 28,233032,2023-08-05 12:00:34+00:00,2023-08-05 14:00:34+02:00,True,21.165285,42.660323,0.0,277.0,True,False,False,10.0,10.233938,3.6842177,False,False,False,True,Prishtine,1027_9446,2023-08-05,14,True,False,,False
-28,233795,2023-08-05 22:45:58+00:00,2023-08-06 00:45:58+02:00,True,,,0.0,130.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-08-06,0,True,False,,True
 28,238522,2023-08-09 11:03:36+00:00,2023-08-09 13:03:36+02:00,True,21.130557,42.598587,0.0,174.0,True,False,False,10.0,0.0,0.0,False,False,False,True,GraCanica,1021_9432,2023-08-09,13,False,False,,False
 28,239761,2023-08-09 15:27:56+00:00,2023-08-09 17:27:56+02:00,True,21.158805,42.66442,15.0,111.0,True,False,False,10.0,16.299961,5.867986,False,False,False,True,Prishtine,1026_9447,2023-08-09,17,False,False,,False
 28,242888,2023-08-10 12:29:48+00:00,2023-08-10 14:29:48+02:00,True,21.161008,42.665678,0.0,252.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-08-10,14,False,False,,False
@@ -5862,7 +5832,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 28,274478,2023-08-19 10:18:50+00:00,2023-08-19 12:18:50+02:00,True,21.162378,42.647517,9.0,57.0,True,False,False,10.0,44.64088,16.070717,False,False,False,True,Prishtine,1026_9443,2023-08-19,12,True,False,,False
 28,274770,2023-08-19 11:08:25+00:00,2023-08-19 13:08:25+02:00,True,21.165187,42.666282,0.0,334.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-08-19,13,True,False,,False
 28,275254,2023-08-19 12:25:19+00:00,2023-08-19 14:25:19+02:00,True,21.162907,42.670082,7.0,312.0,True,False,True,10.0,43.968464,15.828647,False,False,False,True,Prishtine,1026_9448,2023-08-19,14,True,False,,False
-28,275541,2023-08-19 13:10:39+00:00,2023-08-19 15:10:39+02:00,True,21.150118,42.664043,44.0,196.0,True,False,False,10.0,113.26287,40.774635,False,False,False,True,Prishtine,1024_9447,2023-08-19,15,True,False,,False
 28,275647,2023-08-19 13:33:07+00:00,2023-08-19 15:33:07+02:00,True,21.138735,42.672865,10.0,123.0,True,False,True,10.0,59.58678,21.45124,False,False,False,True,Prishtine,1022_9448,2023-08-19,15,True,False,,False
 28,277170,2023-08-20 02:29:43+00:00,2023-08-20 04:29:43+02:00,True,21.138772,42.673757,0.0,252.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-20,4,True,False,,False
 28,277790,2023-08-21 14:45:24+00:00,2023-08-21 16:45:24+02:00,True,21.137707,42.673388,7.0,204.0,True,False,False,3.0,12.980237,15.576284,False,False,False,True,Prishtine,1022_9449,2023-08-21,16,False,False,,False
@@ -6098,7 +6067,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 30,40233,2023-06-14 03:00:12+00:00,2023-06-14 05:00:12+02:00,True,21.16516,42.657188,0.0,228.0,True,False,False,12.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-06-14,5,False,False,,False
 30,40480,2023-06-14 03:49:37+00:00,2023-06-14 05:49:37+02:00,True,21.160452,42.639102,0.0,260.0,True,False,False,11.0,20.528395,6.718384,False,False,False,True,Prishtine,1026_9441,2023-06-14,5,False,False,,False
 30,40946,2023-06-14 05:18:21+00:00,2023-06-14 07:18:21+02:00,True,21.170845,42.646585,30.0,42.0,True,True,True,2.0,22.613745,40.704742,False,False,False,True,Prishtine,1028_9443,2023-06-14,7,False,False,,False
-30,42114,2023-06-14 09:31:19+00:00,2023-06-14 11:31:19+02:00,True,21.152575,42.63456,5.0,6.0,True,False,False,7.0,12.082228,6.213717,False,False,False,True,Prishtine,1025_9440,2023-06-14,11,False,False,,False
 30,43680,2023-06-14 15:05:06+00:00,2023-06-14 17:05:06+02:00,True,21.173247,42.673938,31.0,190.0,True,False,False,2.0,24.78843,44.61917,False,False,False,True,Prishtine,1028_9449,2023-06-14,17,False,False,,False
 30,45691,2023-06-15 05:33:40+00:00,2023-06-15 07:33:40+02:00,True,21.304328,42.612068,54.0,82.0,True,True,False,10.0,135.57098,48.805553,False,False,False,True,Lipjan,1049_9435,2023-06-15,7,False,False,,False
 30,47074,2023-06-16 02:59:20+00:00,2023-06-16 04:59:20+02:00,True,21.159087,42.668905,20.0,113.0,True,False,False,10.0,51.36603,18.491772,False,False,False,True,Prishtine,1026_9448,2023-06-16,4,False,False,,False
@@ -6160,7 +6128,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 30,123055,2023-07-07 04:50:21+00:00,2023-07-07 06:50:21+02:00,True,21.155838,42.658692,0.0,239.0,True,True,True,13.0,14.853609,4.113307,False,False,False,True,Prishtine,1025_9445,2023-07-07,6,False,False,,False
 30,123182,2023-07-07 05:14:18+00:00,2023-07-07 07:14:18+02:00,True,21.15609,42.646827,3.0,65.0,True,True,True,4.0,7.3595614,6.6236053,False,False,False,True,Prishtine,1025_9443,2023-07-07,7,False,False,,False
 30,123666,2023-07-07 06:46:32+00:00,2023-07-07 08:46:32+02:00,True,21.164817,42.659525,0.0,18.0,True,True,False,10.0,0.8474229,0.30507225,False,False,False,True,Prishtine,1027_9446,2023-07-07,8,False,False,,False
-30,125697,2023-07-07 14:17:09+00:00,2023-07-07 16:17:09+02:00,True,21.166383,42.646448,0.0,113.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-07-07,16,False,False,,False
 30,127023,2023-07-08 06:15:03+00:00,2023-07-08 08:15:03+02:00,True,21.15853,42.65578,42.0,273.0,True,True,False,10.0,129.09352,46.473667,False,False,False,True,Prishtine,1025_9445,2023-07-08,8,True,False,,False
 30,127471,2023-07-08 08:26:39+00:00,2023-07-08 10:26:39+02:00,True,21.168125,42.66748,0.0,40.0,True,True,True,10.0,11.011737,3.9642253,False,False,False,True,Prishtine,1027_9447,2023-07-08,10,True,False,,False
 30,128815,2023-07-08 15:55:42+00:00,2023-07-08 17:55:42+02:00,True,21.165253,42.658878,0.0,196.0,True,False,False,12.0,12.846128,3.8538384,False,False,False,True,Prishtine,1027_9445,2023-07-08,17,True,False,,False
@@ -6293,7 +6260,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 31,56809,2023-06-12 08:08:37+00:00,2023-06-12 10:08:37+02:00,True,21.17245,42.645893,0.0,309.0,True,True,True,3.0,0.0,0.0,False,False,False,True,Prishtine,1028_9443,2023-06-12,10,False,False,,False
 31,57304,2023-06-12 09:42:07+00:00,2023-06-12 11:42:07+02:00,True,21.163468,42.644742,0.0,158.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9442,2023-06-12,11,False,False,,False
 31,57840,2023-06-12 10:58:50+00:00,2023-06-12 12:58:50+02:00,True,21.170098,42.643383,0.0,108.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9442,2023-06-12,12,False,False,,False
-31,58401,2023-06-12 12:15:43+00:00,2023-06-12 14:15:43+02:00,True,21.178257,42.655327,0.0,34.0,True,False,False,10.0,22.028143,7.9301314,False,False,False,True,Prishtine,1029_9445,2023-06-12,14,False,False,,False
 31,59613,2023-06-13 03:42:35+00:00,2023-06-13 05:42:35+02:00,True,21.176945,42.65576,16.0,276.0,True,False,True,2.0,10.282435,18.508385,False,False,False,True,Prishtine,1029_9445,2023-06-13,5,False,False,,False
 31,60905,2023-06-13 08:02:50+00:00,2023-06-13 10:02:50+02:00,True,21.166493,42.660283,5.0,205.0,True,True,True,10.0,10.133448,3.6480412,False,False,False,True,Prishtine,1027_9446,2023-06-13,10,False,False,,False
 31,61643,2023-06-13 09:46:35+00:00,2023-06-13 11:46:35+02:00,True,21.177022,42.666118,0.0,41.0,True,False,False,8.0,0.0,0.0,False,False,False,True,Prishtine,1029_9447,2023-06-13,11,False,False,,False
@@ -6342,8 +6308,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 31,114423,2023-06-22 09:58:29+00:00,2023-06-22 11:58:29+02:00,True,21.17765,42.660168,22.0,183.0,True,True,True,10.0,53.184513,19.146425,False,False,False,True,Prishtine,1029_9446,2023-06-22,11,False,False,,False
 31,116433,2023-06-22 15:47:31+00:00,2023-06-22 17:47:31+02:00,True,21.165553,42.656247,21.0,199.0,True,True,True,10.0,55.939503,20.138222,False,False,False,True,Prishtine,1027_9445,2023-06-22,17,False,False,,False
 31,117471,2023-06-22 19:44:19+00:00,2023-06-22 21:44:19+02:00,True,21.157698,42.662012,0.0,255.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9446,2023-06-22,21,False,False,,False
-31,123052,2023-06-23 15:36:08+00:00,2023-06-23 17:36:08+02:00,True,21.164122,42.655198,0.0,267.0,True,True,True,9.0,3.6804502,1.4721801,False,False,False,True,Prishtine,1026_9445,2023-06-23,17,False,False,,False
-31,126960,2023-06-24 16:11:03+00:00,2023-06-24 18:11:03+02:00,True,21.165147,42.666378,12.0,341.0,True,True,True,10.0,33.36895,12.012822,False,False,False,True,Prishtine,1027_9447,2023-06-24,18,True,False,,False
 31,127194,2023-06-24 16:45:31+00:00,2023-06-24 18:45:31+02:00,True,21.160093,42.655595,10.0,269.0,True,True,True,10.0,4.079767,1.4687161,False,False,False,True,Prishtine,1026_9445,2023-06-24,18,True,False,,False
 31,127916,2023-06-24 18:44:39+00:00,2023-06-24 20:44:39+02:00,True,21.146618,42.62298,87.0,21.0,True,False,True,4.0,98.48708,88.638374,False,False,False,True,Prishtine,1024_9437,2023-06-24,20,True,False,,False
 31,130031,2023-06-25 13:28:09+00:00,2023-06-25 15:28:09+02:00,True,21.167848,42.656762,33.0,280.0,True,False,False,9.0,82.6293,33.05172,False,False,False,True,Prishtine,1027_9445,2023-06-25,15,True,False,,False
@@ -6516,7 +6480,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 31,348553,2023-07-28 10:25:52+00:00,2023-07-28 12:25:52+02:00,True,21.156497,42.649543,0.0,49.0,True,True,False,8.0,9.165305,4.1243873,False,False,False,True,Prishtine,1025_9443,2023-07-28,12,False,False,,False
 31,349676,2023-07-28 13:17:22+00:00,2023-07-28 15:17:22+02:00,True,21.134162,42.56576,37.0,245.0,True,False,False,10.0,104.0515,37.458538,False,False,False,True,GraCanica,1022_9425,2023-07-28,15,False,False,,False
 31,351402,2023-07-28 17:29:40+00:00,2023-07-28 19:29:40+02:00,True,21.180255,42.656175,17.0,278.0,True,False,False,10.0,63.545116,22.876242,False,False,False,True,Prishtine,1029_9445,2023-07-28,19,False,False,,False
-31,352161,2023-07-28 19:27:44+00:00,2023-07-28 21:27:44+02:00,True,21.180647,42.653182,0.0,292.0,True,False,False,3.0,0.0,0.0,False,False,False,True,Prishtine,1029_9444,2023-07-28,21,False,False,,False
 31,355231,2023-07-29 14:01:54+00:00,2023-07-29 16:01:54+02:00,True,21.158342,42.655758,43.0,268.0,True,False,False,10.0,101.88369,36.678127,False,False,False,True,Prishtine,1025_9445,2023-07-29,16,True,False,,False
 31,356119,2023-07-29 16:34:12+00:00,2023-07-29 18:34:12+02:00,True,21.152202,42.634872,10.0,327.0,True,True,True,4.0,18.14325,16.328924,False,False,False,True,Prishtine,1024_9440,2023-07-29,18,True,False,,False
 31,356557,2023-07-29 17:38:52+00:00,2023-07-29 19:38:52+02:00,True,21.154083,42.649143,44.0,72.0,True,False,True,2.0,32.808502,59.055305,False,False,False,True,Prishtine,1025_9443,2023-07-29,19,True,False,,False
@@ -6533,7 +6496,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 31,365400,2023-07-30 16:34:06+00:00,2023-07-30 18:34:06+02:00,True,21.167125,42.644755,31.0,351.0,True,True,True,10.0,91.822395,33.05606,False,False,False,True,Prishtine,1027_9442,2023-07-30,18,True,False,,False
 31,367936,2023-07-30 22:38:34+00:00,2023-07-31 00:38:34+02:00,True,21.028642,42.60058,31.0,294.0,True,True,False,5.0,43.047092,30.993906,False,False,False,True,Fushe Kosovo,1004_9432,2023-07-31,0,False,False,,False
 31,368085,2023-07-30 23:04:04+00:00,2023-07-31 01:04:04+02:00,True,21.087043,42.625672,91.0,214.0,True,False,False,10.0,275.76294,99.27466,False,False,False,True,Fushe Kosovo,1014_9438,2023-07-31,1,False,False,,False
-31,368357,2023-07-30 23:28:58+00:00,2023-07-31 01:28:58+02:00,True,21.142672,42.631973,62.0,101.0,True,False,False,3.0,64.14044,76.96853,False,False,False,True,Prishtine,1023_9439,2023-07-31,1,False,False,,False
 31,368426,2023-07-30 23:34:32+00:00,2023-07-31 01:34:32+02:00,True,21.170095,42.649268,14.0,65.0,True,True,False,3.0,10.476779,12.572135,False,False,False,True,Prishtine,1027_9443,2023-07-31,1,False,False,,False
 31,368531,2023-07-30 23:46:50+00:00,2023-07-31 01:46:50+02:00,True,21.177725,42.660338,13.0,302.0,True,False,False,10.0,48.20858,17.35509,False,False,False,True,Prishtine,1029_9446,2023-07-31,1,False,False,,False
 31,368613,2023-07-30 23:59:20+00:00,2023-07-31 01:59:20+02:00,True,21.140045,42.612987,0.0,291.0,True,True,True,10.0,6.4446864,2.3200872,False,False,False,True,Prishtine,1022_9435,2023-07-31,1,False,False,,False
@@ -6990,7 +6952,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 33,252496,2023-07-25 07:09:22+00:00,2023-07-25 09:09:22+02:00,True,21.15354,42.626837,22.0,196.0,True,False,True,7.0,29.630255,15.238417,False,False,False,True,Prishtine,1025_9438,2023-07-25,9,False,False,,False
 33,256375,2023-07-25 15:43:18+00:00,2023-07-25 17:43:18+02:00,True,21.164508,42.659622,0.0,196.0,True,True,True,10.0,18.608463,6.6990466,False,False,False,True,Prishtine,1026_9446,2023-07-25,17,False,False,,False
 33,258301,2023-07-26 04:45:19+00:00,2023-07-26 06:45:19+02:00,True,21.184688,42.646132,20.0,56.0,True,False,True,3.0,12.058346,14.470015,False,False,False,True,Prishtine,1030_9443,2023-07-26,6,False,False,,False
-33,260894,2023-07-26 10:48:49+00:00,2023-07-26 12:48:49+02:00,True,21.163998,42.647468,0.0,300.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-07-26,12,False,False,,False
 33,265038,2023-07-27 05:07:02+00:00,2023-07-27 07:07:02+02:00,True,21.167608,42.654068,15.0,145.0,True,False,True,3.0,15.035786,18.042942,False,False,False,True,Prishtine,1027_9444,2023-07-27,7,False,False,,False
 33,267145,2023-07-27 10:49:37+00:00,2023-07-27 12:49:37+02:00,True,21.15396,42.67121,0.0,289.0,True,True,False,11.0,14.204202,4.648648,False,False,True,True,Prishtine,1025_9448,2023-07-27,12,False,False,,False
 33,269129,2023-07-27 15:23:00+00:00,2023-07-27 17:23:00+02:00,True,21.157177,42.647277,26.0,97.0,True,True,True,3.0,19.54448,23.453375,False,False,False,True,Prishtine,1025_9443,2023-07-27,17,False,False,,False
@@ -7081,7 +7042,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 33,385409,2023-08-23 03:19:03+00:00,2023-08-23 05:19:03+02:00,True,21.155492,42.671058,30.0,120.0,True,False,False,10.0,76.568405,27.564627,False,False,False,True,Prishtine,1025_9448,2023-08-23,5,False,False,,False
 33,385551,2023-08-23 03:56:12+00:00,2023-08-23 05:56:12+02:00,True,21.146002,42.653855,4.0,181.0,True,False,False,10.0,30.840094,11.102434,False,False,False,True,Prishtine,1023_9444,2023-08-23,5,False,False,,False
 33,390334,2023-08-23 17:27:25+00:00,2023-08-23 19:27:25+02:00,True,21.159547,42.681678,35.0,337.0,True,False,True,10.0,87.83585,31.620907,False,False,False,True,Prishtine,1026_9450,2023-08-23,19,False,False,,False
-33,390547,2023-08-23 18:00:15+00:00,2023-08-23 20:00:15+02:00,True,21.163362,42.665792,38.0,269.0,True,False,True,10.0,114.310196,41.151672,False,False,False,True,Prishtine,1026_9447,2023-08-23,20,False,False,,False
 33,392382,2023-08-24 08:12:13+00:00,2023-08-24 10:12:13+02:00,True,21.157525,42.668267,5.0,265.0,True,False,False,10.0,1.712723,0.6165803,False,False,False,True,Prishtine,1025_9447,2023-08-24,10,False,False,,False
 33,394947,2023-08-24 15:10:35+00:00,2023-08-24 17:10:35+02:00,True,21.143002,42.616768,40.0,19.0,True,False,True,10.0,162.65092,58.554333,False,False,False,True,Prishtine,1023_9436,2023-08-24,17,False,False,,False
 33,395597,2023-08-24 16:54:06+00:00,2023-08-24 18:54:06+02:00,True,21.171443,42.647585,38.0,208.0,True,False,True,10.0,98.44976,35.441914,False,False,False,True,Prishtine,1028_9443,2023-08-24,18,False,False,,False
@@ -7227,7 +7187,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 34,137309,2023-07-20 01:21:42+00:00,2023-07-20 03:21:42+02:00,True,21.167055,42.646158,0.0,125.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-07-20,3,False,False,,False
 34,140492,2023-07-20 21:28:53+00:00,2023-07-20 23:28:53+02:00,True,21.138427,42.67401,0.0,105.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-20,23,False,False,,False
 34,141052,2023-07-22 03:07:59+00:00,2023-07-22 05:07:59+02:00,True,21.180673,42.646382,28.0,263.0,True,False,True,10.0,81.5099,29.343565,False,False,False,True,Prishtine,1029_9443,2023-07-22,5,True,False,,False
-34,143190,2023-07-22 10:45:53+00:00,2023-07-22 12:45:53+02:00,True,21.14891,42.650602,0.0,286.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9444,2023-07-22,12,True,False,,False
 34,143410,2023-07-22 11:16:28+00:00,2023-07-22 13:16:28+02:00,True,21.177718,42.666248,13.0,83.0,True,False,False,10.0,69.56831,25.044594,False,False,False,True,Prishtine,1029_9447,2023-07-22,13,True,False,,False
 34,143628,2023-07-22 11:56:48+00:00,2023-07-22 13:56:48+02:00,True,21.15199,42.634233,13.0,358.0,True,False,True,10.0,66.98827,24.115778,False,False,False,True,Prishtine,1024_9440,2023-07-22,13,True,False,,False
 34,143813,2023-07-22 12:30:28+00:00,2023-07-22 14:30:28+02:00,True,21.155535,42.676838,6.0,237.0,True,False,False,10.0,3.145313,1.1323127,False,False,False,True,Prishtine,1025_9449,2023-07-22,14,True,False,,False
@@ -7353,7 +7312,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 35,36197,2023-06-12 08:26:51+00:00,2023-06-12 10:26:51+02:00,True,21.153048,42.63689,92.0,201.0,True,False,True,4.0,104.777756,94.29998,False,False,False,True,Prishtine,1025_9441,2023-06-12,10,False,False,,False
 35,38739,2023-06-13 03:12:48+00:00,2023-06-13 05:12:48+02:00,True,21.155525,42.655747,37.0,338.0,True,False,True,3.0,36.18653,43.423836,False,False,False,True,Prishtine,1025_9445,2023-06-13,5,False,False,,False
 35,39125,2023-06-13 04:23:35+00:00,2023-06-13 06:23:35+02:00,True,21.155502,42.665598,8.0,200.0,True,False,False,10.0,28.59415,10.293894,False,False,False,True,Prishtine,1025_9447,2023-06-13,6,False,False,,False
-35,39561,2023-06-13 05:26:47+00:00,2023-06-13 07:26:47+02:00,True,21.175692,42.633655,30.0,267.0,True,True,True,6.0,60.291542,36.174927,False,False,False,True,Prishtine,1028_9440,2023-06-13,7,False,False,,False
 35,42983,2023-06-14 03:26:32+00:00,2023-06-14 05:26:32+02:00,True,21.14981,42.651007,38.0,159.0,True,True,True,10.0,123.472046,44.449936,False,False,False,True,Prishtine,1024_9444,2023-06-14,5,False,False,,False
 35,44374,2023-06-14 07:02:18+00:00,2023-06-14 09:02:18+02:00,True,21.128202,42.59453,0.0,262.0,True,True,False,8.0,2.1542807,0.9694263,False,False,False,True,GraCanica,1021_9431,2023-06-14,9,False,False,,False
 35,46651,2023-06-14 14:18:33+00:00,2023-06-14 16:18:33+02:00,True,21.138758,42.672912,12.0,35.0,True,False,False,10.0,54.40196,19.584705,False,False,False,True,Prishtine,1022_9449,2023-06-14,16,False,False,,False
@@ -7743,9 +7701,7 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 37,125067,2023-06-27 04:08:59+00:00,2023-06-27 06:08:59+02:00,True,21.156222,42.658248,0.0,243.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-06-27,6,False,False,,False
 37,125641,2023-06-27 06:16:48+00:00,2023-06-27 08:16:48+02:00,True,21.153438,42.66761,15.0,147.0,True,True,False,2.0,11.174695,20.11445,False,False,False,True,Prishtine,1025_9447,2023-06-27,8,False,False,,False
 37,126556,2023-06-27 08:56:44+00:00,2023-06-27 10:56:44+02:00,True,21.154857,42.647038,22.0,161.0,True,True,False,10.0,37.439865,13.478352,False,False,False,True,Prishtine,1025_9443,2023-06-27,10,False,False,,False
-37,126640,2023-06-27 09:09:37+00:00,2023-06-27 11:09:37+02:00,True,21.133373,42.558063,27.0,285.0,True,False,True,10.0,85.060455,30.621763,False,False,False,True,Lipjan,1021_9423,2023-06-27,11,False,False,,False
 37,128632,2023-06-28 07:20:08+00:00,2023-06-28 09:20:08+02:00,True,21.15101,42.630463,32.0,222.0,True,False,True,6.0,72.97383,43.784298,False,False,False,True,Prishtine,1024_9439,2023-06-28,9,False,True,,False
-37,132979,2023-06-28 19:49:22+00:00,2023-06-28 21:49:22+02:00,True,21.16287,42.650512,0.0,125.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-28,21,False,True,,False
 37,134452,2023-06-29 05:18:15+00:00,2023-06-29 07:18:15+02:00,True,21.142422,42.63213,75.0,279.0,True,True,True,10.0,228.80597,82.37015,False,False,False,True,Prishtine,1023_9439,2023-06-29,7,False,False,,False
 37,134471,2023-06-29 05:21:24+00:00,2023-06-29 07:21:24+02:00,True,21.087083,42.62315,84.0,289.0,True,True,True,11.0,195.2224,63.890965,False,False,False,True,Fushe Kosovo,1014_9437,2023-06-29,7,False,False,,False
 37,134842,2023-06-29 06:24:32+00:00,2023-06-29 08:24:32+02:00,True,20.752303,42.225112,9.0,309.0,True,False,True,10.0,45.479305,16.37255,False,False,False,True,Prizren,959_9349,2023-06-29,8,False,False,,False
@@ -8223,7 +8179,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 38,289663,2023-07-29 23:04:42+00:00,2023-07-30 01:04:42+02:00,True,21.169547,42.6521,7.0,115.0,True,True,True,10.0,61.6072,22.178593,False,False,False,True,Prishtine,1027_9444,2023-07-30,1,True,False,,False
 38,290208,2023-07-30 00:32:44+00:00,2023-07-30 02:32:44+02:00,True,21.124552,42.651385,5.0,98.0,True,True,True,10.0,9.716906,3.498086,False,False,False,True,Prishtine,1020_9444,2023-07-30,2,True,False,,False
 38,291150,2023-07-30 16:12:52+00:00,2023-07-30 18:12:52+02:00,True,21.159703,42.678675,0.0,213.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9450,2023-07-30,18,True,False,,False
-38,291914,2023-07-30 19:04:03+00:00,2023-07-30 21:04:03+02:00,True,21.157968,42.676753,25.0,225.0,True,False,False,10.0,25.62712,9.225763,False,False,False,True,Prishtine,1025_9449,2023-07-30,21,True,False,,False
 38,292380,2023-07-30 20:15:42+00:00,2023-07-30 22:15:42+02:00,True,21.1461,42.657048,0.0,16.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9445,2023-07-30,22,True,False,,False
 38,297591,2023-07-31 22:58:36+00:00,2023-08-01 00:58:36+02:00,True,21.1654,42.659128,0.0,284.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-08-01,0,False,False,,False
 38,299014,2023-08-01 09:22:05+00:00,2023-08-01 11:22:05+02:00,True,21.13833,42.674063,6.0,73.0,True,False,False,10.0,0.6900707,0.24842545,False,False,False,True,Prishtine,1022_9449,2023-08-01,11,False,False,,False
@@ -8749,7 +8704,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 39,498458,2023-08-24 15:52:30+00:00,2023-08-24 17:52:30+02:00,True,21.166583,42.663995,0.0,248.0,True,True,False,8.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-08-24,17,False,False,,False
 39,498488,2023-08-24 15:56:47+00:00,2023-08-24 17:56:47+02:00,True,21.1641,42.666102,23.0,189.0,True,True,True,5.0,40.67656,29.287123,False,False,False,True,Prishtine,1026_9447,2023-08-24,17,False,False,,False
 39,499868,2023-08-24 20:17:09+00:00,2023-08-24 22:17:09+02:00,True,21.157102,42.659105,13.0,154.0,True,False,False,7.0,36.441967,18.741583,False,False,False,True,Prishtine,1025_9445,2023-08-24,22,False,False,,False
-39,501157,2023-08-25 00:28:11+00:00,2023-08-25 02:28:11+02:00,True,21.166633,42.662635,7.0,57.0,True,True,True,7.0,25.364037,13.044362,False,False,False,True,Prishtine,1027_9446,2023-08-25,2,False,False,,False
 39,501814,2023-08-25 02:30:24+00:00,2023-08-25 04:30:24+02:00,True,21.167525,42.66733,23.0,285.0,True,False,False,10.0,37.567253,13.524211,False,False,False,True,Prishtine,1027_9447,2023-08-25,4,False,False,,False
 39,505925,2023-08-25 15:46:59+00:00,2023-08-25 17:46:59+02:00,True,21.160553,42.663695,4.0,198.0,True,False,False,10.0,49.531334,17.83128,False,False,False,True,Prishtine,1026_9446,2023-08-25,17,False,False,,False
 39,506797,2023-08-25 17:56:27+00:00,2023-08-25 19:56:27+02:00,True,21.15202,42.661758,23.0,222.0,True,True,True,10.0,54.458294,19.604986,False,False,False,True,Prishtine,1024_9446,2023-08-25,19,False,False,,False
@@ -8941,7 +8895,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 40,209460,2023-07-06 01:45:05+00:00,2023-07-06 03:45:05+02:00,True,21.17906,42.618143,41.0,204.0,True,True,False,10.0,94.57071,34.045456,False,False,False,True,Prishtine,1029_9436,2023-07-06,3,False,False,,False
 40,213590,2023-07-06 15:12:38+00:00,2023-07-06 17:12:38+02:00,True,21.163733,42.668973,13.0,297.0,True,True,False,2.0,8.178995,14.722191,False,False,False,True,Prishtine,1026_9448,2023-07-06,17,False,False,,False
 40,213838,2023-07-06 16:20:13+00:00,2023-07-06 18:20:13+02:00,True,21.154983,42.646817,0.0,168.0,True,False,False,10.0,58.589294,21.092146,False,False,False,True,Prishtine,1025_9443,2023-07-06,18,False,False,,False
-40,214712,2023-07-06 18:58:06+00:00,2023-07-06 20:58:06+02:00,True,21.152618,42.633935,0.0,127.0,True,True,False,6.0,12.796303,7.6777816,False,False,False,True,Prishtine,1025_9440,2023-07-06,20,False,False,,False
 40,221431,2023-07-07 17:13:45+00:00,2023-07-07 19:13:45+02:00,True,21.164133,42.641487,30.0,230.0,True,True,False,10.0,62.526627,22.509586,False,False,False,True,Prishtine,1026_9442,2023-07-07,19,False,False,,False
 40,224418,2023-07-08 02:31:31+00:00,2023-07-08 04:31:31+02:00,True,,,0.0,235.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-07-08,4,True,False,,True
 40,225550,2023-07-08 07:23:17+00:00,2023-07-08 09:23:17+02:00,True,21.167948,42.670728,22.0,52.0,True,True,False,10.0,25.135532,9.048792,False,False,False,True,Prishtine,1027_9448,2023-07-08,9,True,False,,False
@@ -9017,7 +8970,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 40,316431,2023-07-21 14:39:12+00:00,2023-07-21 16:39:12+02:00,True,21.133257,42.565267,0.0,32.0,True,False,False,10.0,0.0,0.0,False,False,False,True,GraCanica,1021_9425,2023-07-21,16,False,False,,False
 40,317797,2023-07-21 18:09:30+00:00,2023-07-21 20:09:30+02:00,True,21.151025,42.630788,21.0,110.0,True,False,False,3.0,16.672123,20.006548,False,False,False,True,Prishtine,1024_9439,2023-07-21,20,False,False,,False
 40,318830,2023-07-21 21:43:02+00:00,2023-07-21 23:43:02+02:00,True,21.166813,42.67846,21.0,219.0,True,True,False,10.0,82.75087,29.790314,False,False,False,True,Prishtine,1027_9450,2023-07-21,23,False,False,,False
-40,319511,2023-07-21 23:27:27+00:00,2023-07-22 01:27:27+02:00,True,21.12486,42.649347,0.0,255.0,True,False,False,10.0,4.4163513,1.5898864,False,False,False,True,Prishtine,1020_9443,2023-07-22,1,True,False,,False
 40,319964,2023-07-22 00:35:54+00:00,2023-07-22 02:35:54+02:00,True,21.158335,42.669272,26.0,78.0,True,False,False,10.0,163.15927,58.73734,False,False,False,True,Prishtine,1025_9448,2023-07-22,2,True,False,,False
 40,322271,2023-07-22 08:35:40+00:00,2023-07-22 10:35:40+02:00,True,21.156373,42.657667,0.0,209.0,True,False,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-07-22,10,True,False,,False
 40,323785,2023-07-22 12:35:03+00:00,2023-07-22 14:35:03+02:00,True,20.582123,42.591232,40.0,98.0,True,False,False,10.0,98.38171,35.417416,False,False,False,True,Kline,931_9431,2023-07-22,14,True,False,,False
@@ -9824,7 +9776,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 42,308465,2023-07-29 01:04:16+00:00,2023-07-29 03:04:16+02:00,True,21.13862,42.673842,0.0,99.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-29,3,True,False,,False
 42,308523,2023-07-29 05:55:26+00:00,2023-07-29 07:55:26+02:00,True,21.138468,42.673958,0.0,251.0,False,False,True,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-29,7,True,False,,False
 42,308602,2023-07-29 13:05:35+00:00,2023-07-29 15:05:35+02:00,True,21.138473,42.673945,0.0,0.0,False,False,True,350.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-29,15,True,False,,False
-42,310495,2023-07-30 07:44:59+00:00,2023-07-30 09:44:59+02:00,True,21.17462,42.6558,26.0,86.0,True,False,True,10.0,64.62579,23.265285,False,False,False,True,Prishtine,1028_9445,2023-07-30,9,True,False,,False
 42,315045,2023-07-30 21:41:02+00:00,2023-07-30 23:41:02+02:00,True,21.176205,42.649713,0.0,67.0,True,False,True,10.0,15.172882,5.4622374,False,False,False,True,Prishtine,1028_9443,2023-07-30,23,True,False,,False
 42,315889,2023-07-31 02:23:48+00:00,2023-07-31 04:23:48+02:00,True,21.157875,42.669513,29.0,315.0,True,False,True,10.0,98.09157,35.312965,False,False,False,True,Prishtine,1025_9448,2023-07-31,4,False,False,,False
 42,316183,2023-07-31 05:50:55+00:00,2023-07-31 07:50:55+02:00,True,21.161608,42.647458,0.0,335.0,False,False,True,351.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-07-31,7,False,False,,False
@@ -9949,7 +9900,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 43,39540,2023-06-09 13:09:13+00:00,2023-06-09 15:09:13+02:00,True,21.151488,42.653952,39.0,248.0,True,True,False,10.0,85.76103,30.873972,False,False,False,True,Prishtine,1024_9444,2023-06-09,15,False,False,,False
 43,40199,2023-06-09 15:02:21+00:00,2023-06-09 17:02:21+02:00,True,21.15486,42.646905,0.0,173.0,True,False,False,10.0,36.147655,13.013156,False,False,False,True,Prishtine,1025_9443,2023-06-09,17,False,False,,False
 43,41162,2023-06-09 18:05:44+00:00,2023-06-09 20:05:44+02:00,True,21.162963,42.650402,0.0,56.0,True,False,False,6.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-09,20,False,False,,False
-43,42391,2023-06-09 22:06:21+00:00,2023-06-10 00:06:21+02:00,True,21.135378,42.657703,52.0,63.0,True,True,True,11.0,99.94226,32.708378,False,False,False,True,Prishtine,1022_9445,2023-06-10,0,True,False,,False
 43,43617,2023-06-10 10:23:46+00:00,2023-06-10 12:23:46+02:00,True,21.138613,42.673745,0.0,242.0,False,False,False,350.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-10,12,True,False,,False
 43,48674,2023-06-12 04:52:43+00:00,2023-06-12 06:52:43+02:00,True,21.154397,42.663828,0.0,197.0,True,False,False,6.0,2.7810793,1.6686475,False,False,False,True,Prishtine,1025_9446,2023-06-12,6,False,False,,False
 43,49835,2023-06-12 07:59:57+00:00,2023-06-12 09:59:57+02:00,True,21.171808,42.645815,0.0,202.0,True,False,False,11.0,0.0,0.0,False,False,False,True,Prishtine,1028_9442,2023-06-12,9,False,False,,False
@@ -9960,7 +9910,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 43,56953,2023-06-14 16:01:20+00:00,2023-06-14 18:01:20+02:00,True,21.157007,42.659237,13.0,160.0,True,False,False,10.0,29.440067,10.598424,False,False,False,True,Prishtine,1025_9445,2023-06-14,18,False,False,,False
 43,59347,2023-06-15 01:42:04+00:00,2023-06-15 03:42:04+02:00,True,21.16697,42.667938,11.0,49.0,True,False,False,10.0,35.834282,12.900341,False,False,False,True,Prishtine,1027_9447,2023-06-15,3,False,False,,False
 43,63673,2023-06-16 06:26:10+00:00,2023-06-16 08:26:10+02:00,True,21.066768,42.610705,67.0,54.0,True,False,False,10.0,193.24284,69.56742,False,False,False,True,Fushe Kosovo,1010_9435,2023-06-16,8,False,False,,False
-43,64106,2023-06-16 07:39:14+00:00,2023-06-16 09:39:14+02:00,True,21.146863,42.628722,30.0,13.0,True,False,False,10.0,38.120724,13.72346,False,False,False,True,Prishtine,1024_9439,2023-06-16,9,False,False,,False
 43,65869,2023-06-16 13:18:00+00:00,2023-06-16 15:18:00+02:00,True,21.17805,42.65542,0.0,120.0,True,True,False,11.0,28.086687,9.192007,False,False,False,True,Prishtine,1029_9445,2023-06-16,15,False,False,,False
 43,66275,2023-06-16 14:17:57+00:00,2023-06-16 16:17:57+02:00,True,21.165332,42.659113,0.0,295.0,True,False,False,11.0,0.16354536,0.053523935,False,False,False,True,Prishtine,1027_9445,2023-06-16,16,False,False,,False
 43,66321,2023-06-16 14:25:14+00:00,2023-06-16 16:25:14+02:00,True,21.157502,42.64784,7.0,283.0,True,True,True,7.0,21.430092,11.02119,False,False,False,True,Prishtine,1025_9443,2023-06-16,16,False,False,,False
@@ -10072,7 +10021,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 43,199332,2023-07-17 19:55:44+00:00,2023-07-17 21:55:44+02:00,True,21.138733,42.673577,6.0,162.0,True,False,False,10.0,2.8991828,1.0437058,False,False,False,True,Prishtine,1022_9449,2023-07-17,21,False,False,,False
 43,200442,2023-07-18 06:27:05+00:00,2023-07-18 08:27:05+02:00,True,21.15186,42.657367,10.0,233.0,True,False,False,10.0,46.30989,16.67156,False,False,False,True,Prishtine,1024_9445,2023-07-18,8,False,False,,False
 43,203037,2023-07-18 15:30:26+00:00,2023-07-18 17:30:26+02:00,True,21.165607,42.654737,13.0,282.0,True,True,True,10.0,21.757385,7.832659,False,False,False,True,Prishtine,1027_9444,2023-07-18,17,False,False,,False
-43,203447,2023-07-18 17:11:43+00:00,2023-07-18 19:11:43+02:00,True,21.153023,42.63416,0.0,24.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9440,2023-07-18,19,False,False,,False
 43,205656,2023-07-19 08:48:37+00:00,2023-07-19 10:48:37+02:00,True,21.162918,42.65042,0.0,13.0,True,False,False,5.0,6.142873,4.4228683,False,False,False,True,Prishtine,1026_9444,2023-07-19,10,False,False,,False
 43,206848,2023-07-19 12:55:40+00:00,2023-07-19 14:55:40+02:00,True,21.149815,42.656662,6.0,238.0,True,False,False,10.0,23.363993,8.411037,False,False,False,True,Prishtine,1024_9445,2023-07-19,14,False,False,,False
 43,207413,2023-07-19 14:32:50+00:00,2023-07-19 16:32:50+02:00,True,21.163507,42.64665,15.0,15.0,True,True,True,10.0,71.39221,25.701197,False,False,False,True,Prishtine,1026_9443,2023-07-19,16,False,False,,False
@@ -10106,7 +10054,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 43,257506,2023-07-30 20:45:42+00:00,2023-07-30 22:45:42+02:00,True,21.138828,42.673622,0.0,178.0,True,False,False,3.0,4.327377,5.192852,False,False,False,True,Prishtine,1022_9449,2023-07-30,22,True,False,,False
 43,259548,2023-07-31 09:34:20+00:00,2023-07-31 11:34:20+02:00,True,21.174752,42.676537,17.0,191.0,True,False,False,10.0,18.894114,6.801881,False,False,False,True,Prishtine,1028_9449,2023-07-31,11,False,False,,False
 43,260669,2023-07-31 13:21:11+00:00,2023-07-31 15:21:11+02:00,True,21.169025,42.65242,0.0,276.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-07-31,15,False,False,,False
-43,260692,2023-07-31 13:24:13+00:00,2023-07-31 15:24:13+02:00,True,21.172087,42.652357,21.0,74.0,True,True,True,10.0,88.16711,31.740158,False,False,False,True,Prishtine,1028_9444,2023-07-31,15,False,False,,False
 43,261666,2023-07-31 15:54:35+00:00,2023-07-31 17:54:35+02:00,True,21.169768,42.645878,0.0,18.0,True,True,True,10.0,19.95602,7.1841674,False,False,False,True,Prishtine,1027_9443,2023-07-31,17,False,False,,False
 43,263260,2023-08-01 04:46:17+00:00,2023-08-01 06:46:17+02:00,True,21.160728,42.665445,8.0,26.0,True,True,True,7.0,24.175802,12.4332695,False,False,False,True,Prishtine,1026_9447,2023-08-01,6,False,False,,False
 43,265057,2023-08-01 10:09:03+00:00,2023-08-01 12:09:03+02:00,True,21.169022,42.652483,27.0,328.0,True,False,False,4.0,15.948525,14.353673,False,False,False,True,Prishtine,1027_9444,2023-08-01,12,False,False,,False
@@ -10319,7 +10266,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 44,152710,2023-06-27 07:23:40+00:00,2023-06-27 09:23:40+02:00,True,21.174575,42.64564,0.0,11.0,True,True,False,4.0,0.0,0.0,False,False,False,True,Prishtine,1028_9442,2023-06-27,9,False,False,,False
 44,153193,2023-06-27 09:09:02+00:00,2023-06-27 11:09:02+02:00,True,21.151848,42.634215,0.0,326.0,True,False,False,11.0,0.0,0.0,False,False,False,True,Prishtine,1024_9440,2023-06-27,11,False,False,,False
 44,153301,2023-06-27 09:24:02+00:00,2023-06-27 11:24:02+02:00,True,21.157348,42.646662,7.0,8.0,True,False,True,10.0,10.192854,3.6694274,False,False,False,True,Prishtine,1025_9443,2023-06-27,11,False,False,,False
-44,155756,2023-06-27 17:40:20+00:00,2023-06-27 19:40:20+02:00,True,21.06319,42.609392,65.0,72.0,True,True,False,10.0,183.08698,65.91131,False,False,False,True,Fushe Kosovo,1010_9434,2023-06-27,19,False,False,,False
 44,156047,2023-06-27 18:30:49+00:00,2023-06-27 20:30:49+02:00,True,21.160827,42.648547,20.0,257.0,True,False,True,2.0,13.031654,23.456978,False,False,False,True,Prishtine,1026_9443,2023-06-27,20,False,False,,False
 44,156502,2023-06-27 19:27:13+00:00,2023-06-27 21:27:13+02:00,True,21.163428,42.661312,0.0,164.0,True,True,True,3.0,5.865401,7.0384808,False,False,False,True,Prishtine,1026_9446,2023-06-27,21,False,False,,False
 44,157551,2023-06-28 16:25:19+00:00,2023-06-28 18:25:19+02:00,True,21.152868,42.65324,0.0,176.0,True,False,False,11.0,5.507422,1.802429,False,False,False,True,Prishtine,1025_9444,2023-06-28,18,False,True,,False
@@ -10678,7 +10624,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 46,244377,2023-07-14 19:57:48+00:00,2023-07-14 21:57:48+02:00,True,21.160663,42.668523,25.0,102.0,True,True,False,10.0,34.638233,12.469764,False,False,False,True,Prishtine,1026_9448,2023-07-14,21,False,False,,False
 46,244939,2023-07-14 21:32:53+00:00,2023-07-14 23:32:53+02:00,True,21.161412,42.667502,30.0,295.0,True,False,True,10.0,54.566063,19.643784,False,False,False,True,Prishtine,1026_9447,2023-07-14,23,False,False,,False
 46,247267,2023-07-15 08:51:30+00:00,2023-07-15 10:51:30+02:00,True,21.148848,42.659293,0.0,223.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9445,2023-07-15,10,True,False,,False
-46,249948,2023-07-16 16:40:51+00:00,2023-07-16 18:40:51+02:00,True,21.16643,42.656917,28.0,103.0,True,False,True,10.0,69.055824,24.860096,False,False,False,True,Prishtine,1027_9445,2023-07-16,18,True,False,,False
 46,250571,2023-07-16 18:34:33+00:00,2023-07-16 20:34:33+02:00,True,21.169863,42.645967,0.0,15.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-07-16,20,True,False,,False
 46,250925,2023-07-16 19:32:11+00:00,2023-07-16 21:32:11+02:00,True,21.164748,42.650133,9.0,36.0,True,False,True,10.0,0.19778563,0.07120283,False,False,False,True,Prishtine,1027_9443,2023-07-16,21,True,False,,False
 46,251367,2023-07-16 20:43:29+00:00,2023-07-16 22:43:29+02:00,True,21.181563,42.656458,26.0,34.0,True,False,True,8.0,59.56276,26.803242,False,False,False,True,Prishtine,1029_9445,2023-07-16,22,True,False,,False
@@ -10786,7 +10731,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 46,408245,2023-08-11 09:33:41+00:00,2023-08-11 11:33:41+02:00,True,21.156842,42.647363,9.0,235.0,True,True,False,9.0,54.37152,21.748608,False,False,False,True,Prishtine,1025_9443,2023-08-11,11,False,False,,False
 46,409802,2023-08-11 14:05:11+00:00,2023-08-11 16:05:11+02:00,True,21.157685,42.676632,0.0,40.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9449,2023-08-11,16,False,False,,False
 46,413196,2023-08-12 00:33:35+00:00,2023-08-12 02:33:35+02:00,True,21.028437,42.574647,0.0,2.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Lipjan,1004_9427,2023-08-12,2,True,False,,False
-46,415504,2023-08-12 07:28:16+00:00,2023-08-12 09:28:16+02:00,True,21.151013,42.655775,24.0,319.0,True,False,True,10.0,75.6031,27.217117,False,False,False,True,Prishtine,1024_9445,2023-08-12,9,True,False,,False
 46,416294,2023-08-12 09:33:34+00:00,2023-08-12 11:33:34+02:00,True,21.174535,42.649812,0.0,27.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9443,2023-08-12,11,True,False,,False
 46,417105,2023-08-12 12:01:23+00:00,2023-08-12 14:01:23+02:00,True,21.152098,42.664972,13.0,187.0,True,True,False,10.0,50.327488,18.117895,False,False,False,True,Prishtine,1024_9447,2023-08-12,14,True,False,,False
 46,419094,2023-08-12 18:01:27+00:00,2023-08-12 20:01:27+02:00,True,21.140593,42.617492,13.0,337.0,True,False,True,10.0,40.667747,14.640389,False,False,False,True,Prishtine,1023_9436,2023-08-12,20,True,False,,False
@@ -10840,7 +10784,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 46,469165,2023-08-20 03:27:53+00:00,2023-08-20 05:27:53+02:00,True,,,0.0,163.0,False,False,True,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-08-20,5,True,False,,True
 46,469921,2023-08-20 12:12:13+00:00,2023-08-20 14:12:13+02:00,True,21.127228,42.647205,0.0,70.0,True,False,True,10.0,0.84757924,0.3051285,False,False,False,True,Prishtine,1020_9443,2023-08-20,14,True,False,,False
 46,472135,2023-08-20 18:12:39+00:00,2023-08-20 20:12:39+02:00,True,21.167278,42.645682,0.0,34.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9442,2023-08-20,20,True,False,,False
-46,473705,2023-08-20 22:37:49+00:00,2023-08-21 00:37:49+02:00,True,21.165448,42.659067,0.0,282.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-08-21,0,False,False,,False
 46,474907,2023-08-21 04:24:14+00:00,2023-08-21 06:24:14+02:00,True,21.12047,42.670565,0.0,29.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1019_9448,2023-08-21,6,False,False,,False
 46,475397,2023-08-21 05:38:19+00:00,2023-08-21 07:38:19+02:00,True,21.192903,42.655162,17.0,77.0,True,False,True,10.0,43.720505,15.739382,False,False,False,True,Prishtine,1031_9445,2023-08-21,7,False,False,,False
 46,478491,2023-08-21 14:43:56+00:00,2023-08-21 16:43:56+02:00,True,21.14914,42.650313,0.0,28.0,True,True,True,3.0,0.0,0.0,False,False,False,True,Prishtine,1024_9443,2023-08-21,16,False,False,,False
@@ -11200,7 +11143,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 49,79396,2023-06-16 08:50:05+00:00,2023-06-16 10:50:05+02:00,True,21.149355,42.656875,0.0,181.0,True,True,False,10.0,5.7057557,2.0540721,False,False,False,True,Prishtine,1024_9445,2023-06-16,10,False,False,,False
 49,80199,2023-06-16 11:18:44+00:00,2023-06-16 13:18:44+02:00,True,21.17411,42.64929,38.0,21.0,True,False,True,10.0,61.409794,22.107525,False,False,False,True,Prishtine,1028_9443,2023-06-16,13,False,False,,False
 49,81870,2023-06-16 15:51:49+00:00,2023-06-16 17:51:49+02:00,True,21.04258,42.589642,23.0,217.0,True,True,True,10.0,56.487022,20.335327,False,False,False,True,Fushe Kosovo,1006_9430,2023-06-16,17,False,False,,False
-49,82253,2023-06-16 17:04:41+00:00,2023-06-16 19:04:41+02:00,True,21.164142,42.654688,0.0,4.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-16,19,False,False,,False
 49,82813,2023-06-16 18:42:44+00:00,2023-06-16 20:42:44+02:00,True,21.138733,42.673802,0.0,281.0,True,False,True,6.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-16,20,False,False,,False
 49,83088,2023-06-17 01:02:22+00:00,2023-06-17 03:02:22+02:00,True,21.142832,42.621047,0.0,260.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9437,2023-06-17,3,True,False,,False
 49,84716,2023-06-17 06:41:16+00:00,2023-06-17 08:41:16+02:00,True,21.151865,42.673128,51.0,132.0,True,True,False,11.0,121.56317,39.78431,False,False,False,True,Prishtine,1024_9449,2023-06-17,8,True,False,,False
@@ -11332,7 +11274,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 49,271116,2023-07-24 05:20:52+00:00,2023-07-24 07:20:52+02:00,True,21.149362,42.63147,32.0,353.0,True,False,True,9.0,73.09197,29.23679,False,False,False,True,Prishtine,1024_9439,2023-07-24,7,False,False,,False
 49,277719,2023-07-25 03:55:01+00:00,2023-07-25 05:55:01+02:00,True,21.15502,42.66343,25.0,74.0,True,False,True,3.0,20.83053,24.996635,False,False,False,True,Prishtine,1025_9446,2023-07-25,5,False,False,,False
 49,278655,2023-07-25 06:18:06+00:00,2023-07-25 08:18:06+02:00,True,21.149525,42.63263,16.0,13.0,True,True,True,10.0,24.585718,8.850859,False,False,False,True,Prishtine,1024_9440,2023-07-25,8,False,False,,False
-49,279098,2023-07-25 07:30:44+00:00,2023-07-25 09:30:44+02:00,True,21.164878,42.661887,26.0,179.0,True,True,False,10.0,44.987003,16.195322,False,False,False,True,Prishtine,1027_9446,2023-07-25,9,False,False,,False
 49,279314,2023-07-25 08:04:08+00:00,2023-07-25 10:04:08+02:00,True,21.160242,42.643307,0.0,280.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9442,2023-07-25,10,False,False,,False
 49,279746,2023-07-25 09:07:02+00:00,2023-07-25 11:07:02+02:00,True,21.164773,42.647122,52.0,117.0,True,False,False,4.0,58.75978,52.883804,False,False,False,True,Prishtine,1027_9443,2023-07-25,11,False,False,,False
 49,280323,2023-07-25 10:29:06+00:00,2023-07-25 12:29:06+02:00,True,21.16793,42.659727,27.0,310.0,True,False,True,10.0,46.210094,16.635633,False,False,False,True,Prishtine,1027_9446,2023-07-25,12,False,False,,False
@@ -11939,7 +11880,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 51,180883,2023-07-09 05:09:47+00:00,2023-07-09 07:09:47+02:00,True,21.170532,42.678995,19.0,305.0,True,True,True,11.0,62.483143,20.449028,False,False,False,True,Prishtine,1027_9450,2023-07-09,7,True,False,,False
 51,180959,2023-07-09 05:37:35+00:00,2023-07-09 07:37:35+02:00,True,21.154667,42.663645,24.0,196.0,True,True,True,3.0,19.812714,23.775257,False,False,False,True,Prishtine,1025_9446,2023-07-09,7,True,False,,False
 51,182572,2023-07-09 11:04:36+00:00,2023-07-09 13:04:36+02:00,True,21.168242,42.658888,29.0,172.0,True,False,True,1.0,8.00253,28.809109,False,False,False,True,Prishtine,1027_9445,2023-07-09,13,True,False,,False
-51,185100,2023-07-10 09:37:21+00:00,2023-07-10 11:37:21+02:00,True,21.149057,42.650585,0.0,327.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9444,2023-07-10,11,False,False,,False
 51,185980,2023-07-10 11:49:37+00:00,2023-07-10 13:49:37+02:00,True,21.159988,42.659405,0.0,283.0,True,False,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1026_9446,2023-07-10,13,False,False,,False
 51,188821,2023-07-11 03:49:46+00:00,2023-07-11 05:49:46+02:00,True,21.168632,42.654672,26.0,34.0,True,False,False,11.0,65.365036,21.392193,False,False,False,True,Prishtine,1027_9444,2023-07-11,5,False,False,,False
 51,189089,2023-07-11 04:43:00+00:00,2023-07-11 06:43:00+02:00,True,21.167617,42.660558,0.0,87.0,True,False,False,10.0,73.587364,26.491451,False,False,False,True,Prishtine,1027_9446,2023-07-11,6,False,False,,False
@@ -12086,7 +12026,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 52,47276,2023-06-08 20:45:17+00:00,2023-06-08 22:45:17+02:00,True,21.154413,42.663717,0.0,73.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9446,2023-06-08,22,False,False,,False
 52,50464,2023-06-09 06:28:19+00:00,2023-06-09 08:28:19+02:00,True,21.16464,42.658148,16.0,348.0,True,True,True,10.0,27.228043,9.802095,False,False,False,True,Prishtine,1026_9445,2023-06-09,8,False,False,,False
 52,51437,2023-06-09 13:49:58+00:00,2023-06-09 15:49:58+02:00,True,21.165153,42.665963,0.0,177.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-06-09,15,False,False,,False
-52,55305,2023-06-09 23:38:06+00:00,2023-06-10 01:38:06+02:00,True,21.157973,42.659995,45.0,217.0,True,True,True,10.0,122.15663,43.976387,False,False,False,True,Prishtine,1025_9446,2023-06-10,1,True,False,,False
 52,57820,2023-06-10 17:22:59+00:00,2023-06-10 19:22:59+02:00,True,21.15439,42.663772,0.0,280.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9446,2023-06-10,19,True,False,,False
 52,59007,2023-06-10 20:53:53+00:00,2023-06-10 22:53:53+02:00,True,21.160432,42.664017,0.0,287.0,True,False,False,4.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-06-10,22,True,False,,False
 52,65835,2023-06-12 01:49:23+00:00,2023-06-12 03:49:23+02:00,True,21.138822,42.67362,0.0,228.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-12,3,False,False,,False
@@ -12290,7 +12229,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 53,10731,2023-06-02 15:31:03+00:00,2023-06-02 17:31:03+02:00,True,21.15609,42.65762,5.0,166.0,True,False,False,10.0,2.2663114,0.81587213,False,False,False,True,Prishtine,1025_9445,2023-06-02,17,False,False,,False
 53,12055,2023-06-02 18:48:55+00:00,2023-06-02 20:48:55+02:00,True,21.151273,42.669913,31.0,225.0,True,True,True,2.0,23.162477,41.69246,False,False,False,True,Prishtine,1024_9448,2023-06-02,20,False,False,,False
 53,12146,2023-06-02 19:02:04+00:00,2023-06-02 21:02:04+02:00,True,21.156978,42.665188,0.0,260.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-06-02,21,False,False,,False
-53,12481,2023-06-02 19:50:23+00:00,2023-06-02 21:50:23+02:00,True,21.15529,42.654887,26.0,65.0,True,False,False,10.0,28.589615,10.292261,False,False,False,True,Prishtine,1025_9445,2023-06-02,21,False,False,,False
 53,12744,2023-06-02 20:24:47+00:00,2023-06-02 22:24:47+02:00,True,21.139135,42.67391,0.0,318.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-02,22,False,False,,False
 53,13704,2023-06-03 12:33:34+00:00,2023-06-03 14:33:34+02:00,True,21.162043,42.6716,12.0,146.0,True,False,False,3.0,10.61854,12.742248,False,False,False,True,Prishtine,1026_9448,2023-06-03,14,True,False,,False
 53,14304,2023-06-03 14:06:05+00:00,2023-06-03 16:06:05+02:00,True,21.156292,42.64301,47.0,9.0,True,False,False,10.0,168.91269,60.808567,False,False,False,True,Prishtine,1025_9442,2023-06-03,16,True,False,,False
@@ -12343,7 +12281,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 53,95978,2023-06-23 07:44:27+00:00,2023-06-23 09:44:27+02:00,True,21.180512,42.659212,0.0,93.0,True,False,True,10.0,15.413402,5.548825,False,False,False,True,Prishtine,1029_9445,2023-06-23,9,False,False,,False
 53,96099,2023-06-23 08:04:13+00:00,2023-06-23 10:04:13+02:00,True,21.166353,42.64655,33.0,296.0,True,False,True,10.0,137.53644,49.51312,False,False,False,True,Prishtine,1027_9443,2023-06-23,10,False,False,,False
 53,96357,2023-06-23 08:41:50+00:00,2023-06-23 10:41:50+02:00,True,21.159622,42.653175,6.0,195.0,True,False,False,8.0,35.39154,15.926193,False,False,False,True,Prishtine,1026_9444,2023-06-23,10,False,False,,False
-53,96749,2023-06-23 09:48:29+00:00,2023-06-23 11:48:29+02:00,True,21.159243,42.66883,0.0,99.0,True,False,False,3.0,7.2440033,8.692804,False,False,False,True,Prishtine,1026_9448,2023-06-23,11,False,False,,False
 53,97402,2023-06-23 12:35:18+00:00,2023-06-23 14:35:18+02:00,True,21.162378,42.64773,0.0,226.0,True,False,True,10.0,12.913908,4.649007,False,False,False,True,Prishtine,1026_9443,2023-06-23,14,False,False,,False
 53,97560,2023-06-23 13:08:59+00:00,2023-06-23 15:08:59+02:00,True,21.171773,42.65234,24.0,252.0,True,False,False,10.0,92.5211,33.3076,False,False,False,True,Prishtine,1028_9444,2023-06-23,15,False,False,,False
 53,97786,2023-06-23 14:06:21+00:00,2023-06-23 16:06:21+02:00,True,21.171422,42.647212,17.0,24.0,True,False,False,10.0,51.293198,18.465551,False,False,False,True,Prishtine,1028_9443,2023-06-23,16,False,False,,False
@@ -12363,7 +12300,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 53,118206,2023-06-29 20:54:01+00:00,2023-06-29 22:54:01+02:00,True,21.156098,42.666632,71.0,209.0,True,False,False,10.0,145.3667,52.332012,False,False,False,True,Prishtine,1025_9447,2023-06-29,22,False,False,,False
 53,118246,2023-06-29 21:16:43+00:00,2023-06-29 23:16:43+02:00,True,21.168215,42.667492,34.0,62.0,True,False,False,10.0,80.76409,29.075073,False,False,False,True,Prishtine,1027_9447,2023-06-29,23,False,False,,False
 53,120174,2023-06-30 06:09:54+00:00,2023-06-30 08:09:54+02:00,True,21.121662,42.560735,130.0,335.0,True,False,False,10.0,371.17862,133.6243,False,False,False,True,GraCanica,1019_9424,2023-06-30,8,False,False,,False
-53,120781,2023-06-30 07:51:25+00:00,2023-06-30 09:51:25+02:00,True,21.171925,42.652397,16.0,24.0,True,False,False,10.0,66.36682,23.892056,False,False,False,True,Prishtine,1028_9444,2023-06-30,9,False,False,,False
 53,120782,2023-06-30 07:51:35+00:00,2023-06-30 09:51:35+02:00,True,21.172213,42.652955,28.0,15.0,True,False,False,9.0,76.02885,30.41154,False,False,False,True,Prishtine,1028_9444,2023-06-30,9,False,False,,False
 53,121527,2023-06-30 10:31:02+00:00,2023-06-30 12:31:02+02:00,True,21.177122,42.666063,0.0,107.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9447,2023-06-30,12,False,False,,False
 53,122399,2023-06-30 13:36:48+00:00,2023-06-30 15:36:48+02:00,True,21.14386,42.6535,0.0,128.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9444,2023-06-30,15,False,False,,False
@@ -12644,7 +12580,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 54,93607,2023-06-23 06:10:39+00:00,2023-06-23 08:10:39+02:00,True,21.177455,42.654415,28.0,34.0,True,False,False,11.0,99.95489,32.71251,False,False,False,True,Prishtine,1029_9444,2023-06-23,8,False,False,,False
 54,94555,2023-06-23 08:31:08+00:00,2023-06-23 10:31:08+02:00,True,21.167252,42.666935,0.0,16.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-06-23,10,False,False,,False
 54,95344,2023-06-23 10:26:44+00:00,2023-06-23 12:26:44+02:00,True,21.17934,42.656125,0.0,251.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9445,2023-06-23,12,False,False,,False
-54,95383,2023-06-23 10:32:48+00:00,2023-06-23 12:32:48+02:00,True,21.183917,42.654088,25.0,47.0,True,False,False,10.0,65.30684,23.510462,False,False,False,True,Prishtine,1030_9444,2023-06-23,12,False,False,,False
 54,99637,2023-06-25 10:59:09+00:00,2023-06-25 12:59:09+02:00,True,21.15748,42.668283,61.0,211.0,True,False,False,10.0,164.84198,59.343113,False,False,False,True,Prishtine,1025_9447,2023-06-25,12,True,False,,False
 54,101242,2023-06-26 04:10:28+00:00,2023-06-26 06:10:28+02:00,True,21.180252,42.652655,13.0,241.0,True,True,True,1.0,9.774852,35.18947,False,False,False,True,Prishtine,1029_9444,2023-06-26,6,False,False,,False
 54,103716,2023-06-26 10:01:49+00:00,2023-06-26 12:01:49+02:00,True,21.160707,42.665315,0.0,355.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-06-26,12,False,False,,False
@@ -12946,7 +12881,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 56,224735,2023-07-05 06:26:04+00:00,2023-07-05 08:26:04+02:00,True,21.163112,42.649588,24.0,73.0,True,False,False,10.0,47.21511,16.99744,False,False,False,True,Prishtine,1026_9443,2023-07-05,8,False,False,,False
 56,224861,2023-07-05 07:09:11+00:00,2023-07-05 09:09:11+02:00,True,21.164885,42.66045,4.0,6.0,True,True,True,10.0,28.419687,10.231088,False,False,False,True,Prishtine,1027_9446,2023-07-05,9,False,False,,False
 56,225990,2023-07-05 10:28:54+00:00,2023-07-05 12:28:54+02:00,True,21.157793,42.659888,5.0,217.0,True,True,True,10.0,9.787472,3.52349,False,False,False,True,Prishtine,1025_9446,2023-07-05,12,False,False,,False
-56,228073,2023-07-05 15:48:56+00:00,2023-07-05 17:48:56+02:00,True,21.166483,42.660058,12.0,103.0,True,True,True,10.0,37.010353,13.323727,False,False,False,True,Prishtine,1027_9446,2023-07-05,17,False,False,,False
 56,229937,2023-07-05 22:28:15+00:00,2023-07-06 00:28:15+02:00,True,21.027632,42.575138,24.0,338.0,True,False,False,11.0,24.688704,8.079939,False,False,False,True,Lipjan,1004_9427,2023-07-06,0,False,False,,False
 56,231890,2023-07-06 04:31:33+00:00,2023-07-06 06:31:33+02:00,True,21.155915,42.651912,6.0,68.0,True,False,False,10.0,7.5238457,2.7085845,False,False,False,True,Prishtine,1025_9444,2023-07-06,6,False,False,,False
 56,235062,2023-07-06 13:01:28+00:00,2023-07-06 15:01:28+02:00,True,21.140498,42.612203,0.0,109.0,True,False,False,10.0,0.0,0.0,False,False,False,True,GraCanica,1023_9435,2023-07-06,15,False,False,,False
@@ -13154,7 +13088,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 56,506981,2023-08-10 23:12:47+00:00,2023-08-11 01:12:47+02:00,True,21.145775,42.652912,39.0,267.0,True,False,True,4.0,39.807724,35.82695,False,False,False,True,Prishtine,1023_9444,2023-08-11,1,False,False,,False
 56,507114,2023-08-10 23:32:42+00:00,2023-08-11 01:32:42+02:00,True,21.164008,42.666428,35.0,169.0,True,False,False,7.0,59.23338,30.462881,False,False,False,True,Prishtine,1026_9447,2023-08-11,1,False,False,,False
 56,508871,2023-08-11 04:46:15+00:00,2023-08-11 06:46:15+02:00,True,21.16773,42.656717,20.0,229.0,True,False,True,10.0,73.71649,26.537937,False,False,False,True,Prishtine,1027_9445,2023-08-11,6,False,False,,False
-56,509275,2023-08-11 06:05:36+00:00,2023-08-11 08:05:36+02:00,True,21.163397,42.668882,12.0,50.0,True,True,True,10.0,41.846157,15.064616,False,False,False,True,Prishtine,1026_9448,2023-08-11,8,False,False,,False
 56,509613,2023-08-11 07:03:18+00:00,2023-08-11 09:03:18+02:00,True,21.173095,42.64957,0.0,209.0,True,False,True,10.0,15.125325,5.445117,False,False,False,True,Prishtine,1028_9443,2023-08-11,9,False,False,,False
 56,510941,2023-08-11 10:30:00+00:00,2023-08-11 12:30:00+02:00,True,21.163922,42.653597,58.0,183.0,True,False,True,10.0,173.32576,62.397274,False,False,False,True,Prishtine,1026_9444,2023-08-11,12,False,False,,False
 56,511509,2023-08-11 11:58:28+00:00,2023-08-11 13:58:28+02:00,True,20.996767,42.597345,91.0,272.0,True,True,False,10.0,257.6806,92.765015,False,False,False,True,Fushe Kosovo,999_9432,2023-08-11,13,False,False,,False
@@ -13214,7 +13147,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 56,592075,2023-08-21 16:18:18+00:00,2023-08-21 18:18:18+02:00,True,21.151128,42.630685,22.0,162.0,True,True,True,3.0,22.37332,26.847984,False,False,False,True,Prishtine,1024_9439,2023-08-21,18,False,False,,False
 56,593169,2023-08-21 19:20:20+00:00,2023-08-21 21:20:20+02:00,True,21.152405,42.65943,0.0,177.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9446,2023-08-21,21,False,False,,False
 56,594751,2023-08-22 00:05:44+00:00,2023-08-22 02:05:44+02:00,True,21.178412,42.673795,0.0,120.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9449,2023-08-22,2,False,False,,False
-56,595381,2023-08-22 01:44:10+00:00,2023-08-22 03:44:10+02:00,True,21.100595,42.711472,108.0,141.0,True,False,False,10.0,313.68948,112.928215,False,False,False,True,Obiliq,1016_9457,2023-08-22,3,False,False,,False
 56,598542,2023-08-22 11:01:23+00:00,2023-08-22 13:01:23+02:00,True,21.169555,42.657332,0.0,168.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-08-22,13,False,False,,False
 56,599139,2023-08-22 12:32:20+00:00,2023-08-22 14:32:20+02:00,True,21.13803,42.619175,24.0,177.0,True,True,False,10.0,56.84534,20.464323,False,False,False,True,Prishtine,1022_9437,2023-08-22,14,False,False,,False
 56,599715,2023-08-22 13:57:34+00:00,2023-08-22 15:57:34+02:00,True,21.165188,42.664738,0.0,6.0,True,True,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-08-22,15,False,False,,False
@@ -13344,7 +13276,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 57,93607,2023-06-23 18:33:33+00:00,2023-06-23 20:33:33+02:00,True,21.151663,42.634855,24.0,189.0,True,False,False,10.0,151.78802,54.64369,False,False,False,True,Prishtine,1024_9440,2023-06-23,20,False,False,,False
 57,97892,2023-06-24 12:32:30+00:00,2023-06-24 14:32:30+02:00,True,21.162762,42.647742,16.0,119.0,True,True,True,3.0,15.303661,18.364393,False,False,False,True,Prishtine,1026_9443,2023-06-24,14,True,False,,False
 57,100427,2023-06-26 08:40:02+00:00,2023-06-26 10:40:02+02:00,True,21.02733,42.575292,49.0,174.0,True,False,True,10.0,145.73335,52.46401,False,False,False,True,Lipjan,1004_9427,2023-06-26,10,False,False,,False
-57,100692,2023-06-26 10:23:15+00:00,2023-06-26 12:23:15+02:00,True,21.16803,42.653862,0.0,356.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-06-26,12,False,False,,False
 57,103250,2023-06-27 07:08:52+00:00,2023-06-27 09:08:52+02:00,True,21.16436,42.65488,35.0,97.0,True,False,True,4.0,31.637505,28.473755,False,False,False,True,Prishtine,1026_9445,2023-06-27,9,False,False,,False
 57,104186,2023-06-27 10:02:52+00:00,2023-06-27 12:02:52+02:00,True,21.155627,42.65513,10.0,280.0,True,False,True,11.0,31.950844,10.45664,False,False,False,True,Prishtine,1025_9445,2023-06-27,12,False,False,,False
 57,104408,2023-06-27 10:33:31+00:00,2023-06-27 12:33:31+02:00,True,21.159818,42.653663,7.0,319.0,True,False,True,11.0,24.885107,8.144217,False,False,False,True,Prishtine,1026_9444,2023-06-27,12,False,False,,False
@@ -13401,7 +13332,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 57,159399,2023-08-05 20:01:41+00:00,2023-08-05 22:01:41+02:00,True,21.138505,42.673782,0.0,314.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-05,22,True,False,,False
 57,159715,2023-08-07 02:48:17+00:00,2023-08-07 04:48:17+02:00,True,,,0.0,314.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,,2023-08-07,4,False,False,,True
 57,160071,2023-08-17 09:52:46+00:00,2023-08-17 11:52:46+02:00,True,21.138712,42.673597,0.0,154.0,True,False,False,9.0,1.0007557,0.40030226,False,False,False,True,Prishtine,1022_9449,2023-08-17,11,False,False,,False
-57,161393,2023-08-17 17:55:35+00:00,2023-08-17 19:55:35+02:00,True,21.152007,42.63391,0.0,167.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9440,2023-08-17,19,False,False,,False
 57,163052,2023-08-17 22:44:22+00:00,2023-08-18 00:44:22+02:00,True,21.146247,42.651715,53.0,96.0,True,True,True,10.0,120.82744,43.49788,False,False,False,True,Prishtine,1023_9444,2023-08-18,0,False,False,,False
 57,166446,2023-08-18 10:06:30+00:00,2023-08-18 12:06:30+02:00,True,21.156223,42.651497,6.0,8.0,True,False,False,10.0,3.4160903,1.2297925,False,False,False,True,Prishtine,1025_9444,2023-08-18,12,False,False,,False
 57,166704,2023-08-18 10:46:09+00:00,2023-08-18 12:46:09+02:00,True,21.153502,42.656058,6.0,28.0,True,False,False,11.0,25.18479,8.242295,False,False,False,True,Prishtine,1025_9445,2023-08-18,12,False,False,,False
@@ -13521,7 +13451,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 58,110278,2023-06-20 06:16:49+00:00,2023-06-20 08:16:49+02:00,True,21.164195,42.654683,0.0,0.0,True,False,True,5.0,6.165484,4.4391484,False,False,False,True,Prishtine,1026_9444,2023-06-20,8,False,False,,False
 58,110504,2023-06-20 06:59:20+00:00,2023-06-20 08:59:20+02:00,True,21.167135,42.666945,25.0,230.0,True,True,True,10.0,37.09692,13.354891,False,False,False,True,Prishtine,1027_9447,2023-06-20,8,False,False,,False
 58,110531,2023-06-20 07:03:31+00:00,2023-06-20 09:03:31+02:00,True,21.164802,42.661925,15.0,77.0,True,False,False,3.0,8.5425415,10.25105,False,False,False,True,Prishtine,1027_9446,2023-06-20,9,False,False,,False
-58,111077,2023-06-20 08:53:08+00:00,2023-06-20 10:53:08+02:00,True,21.155478,42.6441,0.0,234.0,True,False,False,8.0,0.0,0.0,False,False,False,True,Prishtine,1025_9442,2023-06-20,10,False,False,,False
 58,111741,2023-06-20 10:46:14+00:00,2023-06-20 12:46:14+02:00,True,21.158045,42.659932,22.0,334.0,True,False,False,6.0,21.717934,13.03076,False,False,False,True,Prishtine,1025_9446,2023-06-20,12,False,False,,False
 58,111972,2023-06-20 11:27:23+00:00,2023-06-20 13:27:23+02:00,True,21.13858,42.658623,11.0,13.0,True,False,False,10.0,31.625118,11.385042,False,False,False,True,Prishtine,1022_9445,2023-06-20,13,False,False,,False
 58,112954,2023-06-20 14:15:42+00:00,2023-06-20 16:15:42+02:00,True,21.153402,42.637167,59.0,22.0,True,True,True,5.0,87.98718,63.350773,False,False,False,True,Prishtine,1025_9441,2023-06-20,16,False,False,,False
@@ -13665,7 +13594,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 58,284828,2023-07-22 08:52:55+00:00,2023-07-22 10:52:55+02:00,True,21.153245,42.637593,69.0,201.0,True,False,False,10.0,188.43587,67.836914,False,False,False,True,Prishtine,1025_9441,2023-07-22,10,True,False,,False
 58,285874,2023-07-22 11:55:32+00:00,2023-07-22 13:55:32+02:00,True,21.138507,42.673835,0.0,26.0,True,False,False,3.0,0.41404292,0.4968515,False,False,False,True,Prishtine,1022_9449,2023-07-22,13,True,False,,False
 58,286278,2023-07-22 14:42:37+00:00,2023-07-22 16:42:37+02:00,True,21.148952,42.651213,34.0,309.0,True,True,True,8.0,81.027626,36.462433,False,False,False,True,Prishtine,1024_9444,2023-07-22,16,True,False,,False
-58,286781,2023-07-22 15:58:27+00:00,2023-07-22 17:58:27+02:00,True,21.178657,42.653877,0.0,257.0,True,False,False,1.0,4.3696303,15.730669,False,False,False,True,Prishtine,1029_9444,2023-07-22,17,True,False,,False
 58,289120,2023-07-22 22:12:36+00:00,2023-07-23 00:12:36+02:00,True,21.159373,42.659592,37.0,280.0,True,False,False,10.0,96.020966,34.567547,False,False,False,True,Prishtine,1026_9446,2023-07-23,0,True,False,,False
 58,289359,2023-07-22 22:48:21+00:00,2023-07-23 00:48:21+02:00,True,21.112108,42.60204,111.0,188.0,True,True,False,10.0,310.4006,111.74422,False,False,False,True,GraCanica,1018_9433,2023-07-23,0,True,False,,False
 58,289983,2023-07-23 13:08:26+00:00,2023-07-23 15:08:26+02:00,True,21.13913,42.673857,0.0,221.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-23,15,True,False,,False
@@ -13758,7 +13686,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 58,427281,2023-08-19 03:21:01+00:00,2023-08-19 05:21:01+02:00,True,21.176247,42.654598,0.0,72.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9444,2023-08-19,5,True,False,,False
 58,428469,2023-08-19 07:00:04+00:00,2023-08-19 09:00:04+02:00,True,21.154775,42.662538,42.0,30.0,True,False,False,10.0,99.93631,35.97707,False,False,False,True,Prishtine,1025_9446,2023-08-19,9,True,False,,False
 58,431241,2023-08-19 14:42:32+00:00,2023-08-19 16:42:32+02:00,True,21.133263,42.565185,0.0,60.0,True,False,True,10.0,0.0,0.0,False,False,False,True,GraCanica,1021_9425,2023-08-19,16,True,False,,False
-58,434654,2023-08-21 03:28:58+00:00,2023-08-21 05:28:58+02:00,True,21.153558,42.667897,18.0,209.0,True,False,True,7.0,32.945465,16.943382,False,False,False,True,Prishtine,1025_9447,2023-08-21,5,False,False,,False
 58,437301,2023-08-21 10:13:10+00:00,2023-08-21 12:13:10+02:00,True,21.143655,42.656583,39.0,93.0,True,True,True,10.0,92.574905,33.326965,False,False,False,True,Prishtine,1023_9445,2023-08-21,12,False,False,,False
 58,437724,2023-08-21 11:18:09+00:00,2023-08-21 13:18:09+02:00,True,21.16068,42.663815,12.0,18.0,True,True,True,3.0,10.667026,12.80043,False,False,False,True,Prishtine,1026_9446,2023-08-21,13,False,False,,False
 58,438926,2023-08-21 16:44:23+00:00,2023-08-21 18:44:23+02:00,True,21.157132,42.655265,33.0,69.0,True,False,True,11.0,71.15154,23.28596,False,False,False,True,Prishtine,1025_9445,2023-08-21,18,False,False,,False
@@ -13846,7 +13773,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 59,86591,2023-06-16 07:35:09+00:00,2023-06-16 09:35:09+02:00,True,21.167005,42.654607,0.0,276.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-06-16,9,False,False,,False
 59,87251,2023-06-16 09:13:33+00:00,2023-06-16 11:13:33+02:00,True,21.168355,42.65876,0.0,121.0,True,False,False,3.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-06-16,11,False,False,,False
 59,88154,2023-06-16 11:11:08+00:00,2023-06-16 13:11:08+02:00,True,21.15669,42.640223,4.0,272.0,True,False,False,3.0,3.7169595,4.4603515,False,False,False,True,Prishtine,1025_9441,2023-06-16,13,False,False,,False
-59,89506,2023-06-16 15:13:48+00:00,2023-06-16 17:13:48+02:00,True,21.16495,42.646937,0.0,113.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-06-16,17,False,False,,False
 59,90557,2023-06-16 17:51:43+00:00,2023-06-16 19:51:43+02:00,True,21.163093,42.654943,17.0,144.0,True,False,False,4.0,21.940744,19.74667,False,False,False,True,Prishtine,1026_9445,2023-06-16,19,False,False,,False
 59,90798,2023-06-16 18:21:35+00:00,2023-06-16 20:21:35+02:00,True,21.163537,42.650945,0.0,17.0,True,False,False,11.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-16,20,False,False,,False
 59,91175,2023-06-16 19:34:09+00:00,2023-06-16 21:34:09+02:00,True,21.161365,42.655367,0.0,280.0,True,False,False,10.0,18.922705,6.812174,False,False,False,True,Prishtine,1026_9445,2023-06-16,21,False,False,,False
@@ -13885,7 +13811,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 59,120185,2023-06-24 03:46:39+00:00,2023-06-24 05:46:39+02:00,True,21.072287,42.614522,91.0,227.0,True,True,False,10.0,248.90225,89.60481,False,False,False,True,Fushe Kosovo,1011_9436,2023-06-24,5,True,False,,False
 59,120542,2023-06-24 04:41:17+00:00,2023-06-24 06:41:17+02:00,True,21.16295,42.65137,31.0,283.0,True,False,False,7.0,49.91514,25.670643,False,False,False,True,Prishtine,1026_9444,2023-06-24,6,True,False,,False
 59,121534,2023-06-24 07:12:05+00:00,2023-06-24 09:12:05+02:00,True,21.130622,42.565283,55.0,160.0,True,True,True,10.0,134.56117,48.44202,False,False,False,True,GraCanica,1021_9425,2023-06-24,9,True,False,,False
-59,123250,2023-06-24 11:17:54+00:00,2023-06-24 13:17:54+02:00,True,21.160452,42.647212,0.0,177.0,True,True,False,2.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-06-24,13,True,False,,False
 59,129081,2023-06-26 01:30:50+00:00,2023-06-26 03:30:50+02:00,True,21.139328,42.67362,0.0,122.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-26,3,False,False,,False
 59,130003,2023-06-26 05:09:25+00:00,2023-06-26 07:09:25+02:00,True,21.167585,42.667203,0.0,296.0,True,False,False,1.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-06-26,7,False,False,,False
 59,130023,2023-06-26 05:11:41+00:00,2023-06-26 07:11:41+02:00,True,21.164928,42.66669,11.0,319.0,True,True,True,10.0,30.764275,11.075139,False,False,False,True,Prishtine,1027_9447,2023-06-26,7,False,False,,False
@@ -13924,7 +13849,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 59,174243,2023-07-04 10:47:04+00:00,2023-07-04 12:47:04+02:00,True,21.172348,42.648955,0.0,33.0,True,True,False,2.0,0.0,0.0,False,False,False,True,Prishtine,1028_9443,2023-07-04,12,False,False,,False
 59,176508,2023-07-04 17:11:08+00:00,2023-07-04 19:11:08+02:00,True,21.18085,42.620185,14.0,319.0,True,True,True,4.0,22.550207,20.295187,False,False,False,True,Prishtine,1029_9437,2023-07-04,19,False,False,,False
 59,177923,2023-07-04 20:15:19+00:00,2023-07-04 22:15:19+02:00,True,21.17138,42.670903,26.0,28.0,True,True,False,2.0,8.617837,15.512107,False,False,False,True,Prishtine,1028_9448,2023-07-04,22,False,False,,False
-59,179633,2023-07-05 12:34:25+00:00,2023-07-05 14:34:25+02:00,True,21.158968,42.665403,16.0,87.0,True,False,False,11.0,26.129257,8.5513935,False,False,False,True,Prishtine,1026_9447,2023-07-05,14,False,False,,False
 59,180168,2023-07-05 13:56:15+00:00,2023-07-05 15:56:15+02:00,True,21.13879,42.656688,48.0,311.0,True,False,False,10.0,112.39882,40.463573,False,False,False,True,Prishtine,1022_9445,2023-07-05,15,False,False,,False
 59,180942,2023-07-05 15:48:23+00:00,2023-07-05 17:48:23+02:00,True,21.16648,42.680175,24.0,359.0,True,False,False,10.0,64.49198,23.217113,False,False,False,True,Prishtine,1027_9450,2023-07-05,17,False,False,,False
 59,183394,2023-07-06 07:19:39+00:00,2023-07-06 09:19:39+02:00,True,21.138695,42.67278,3.0,4.0,True,False,False,7.0,5.3679566,2.7606635,False,False,False,True,Prishtine,1022_9448,2023-07-06,9,False,False,,False
@@ -14242,7 +14166,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 60,72341,2023-06-20 02:08:44+00:00,2023-06-20 04:08:44+02:00,True,,,0.0,0.0,False,False,False,168.0,0.0,0.0,False,False,False,True,Prishtine,,2023-06-20,4,False,False,,True
 60,72503,2023-06-20 03:17:02+00:00,2023-06-20 05:17:02+02:00,True,21.181832,42.666078,45.0,94.0,True,False,False,10.0,125.74745,45.26908,False,False,False,True,Prishtine,1029_9447,2023-06-20,5,False,False,,False
 60,73879,2023-06-20 08:45:34+00:00,2023-06-20 10:45:34+02:00,True,21.173465,42.668005,0.0,334.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9447,2023-06-20,10,False,False,,False
-60,76312,2023-06-21 03:06:08+00:00,2023-06-21 05:06:08+02:00,True,21.148668,42.673633,43.0,85.0,True,False,False,10.0,87.428795,31.474365,False,False,False,True,Prishtine,1024_9449,2023-06-21,5,False,False,,False
 60,77676,2023-06-21 06:49:34+00:00,2023-06-21 08:49:34+02:00,True,21.174348,42.6558,0.0,61.0,True,False,True,3.0,9.351966,11.222359,False,False,False,True,Prishtine,1028_9445,2023-06-21,8,False,False,,False
 60,83130,2023-06-22 08:56:23+00:00,2023-06-22 10:56:23+02:00,True,21.166128,42.64296,0.0,45.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9442,2023-06-22,10,False,False,,False
 60,83575,2023-06-22 10:08:55+00:00,2023-06-22 12:08:55+02:00,True,21.162537,42.6514,0.0,230.0,True,True,False,2.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-06-22,12,False,False,,False
@@ -14303,7 +14226,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 60,150601,2023-07-11 03:28:00+00:00,2023-07-11 05:28:00+02:00,True,21.191325,42.669197,45.0,275.0,True,False,False,10.0,45.95926,16.545334,False,False,False,True,Prishtine,1031_9448,2023-07-11,5,False,False,,False
 60,151367,2023-07-11 05:21:33+00:00,2023-07-11 07:21:33+02:00,True,21.1568,42.67049,0.0,96.0,True,False,True,10.0,50.37309,18.134312,False,False,False,True,Prishtine,1025_9448,2023-07-11,7,False,False,,False
 60,152106,2023-07-11 07:07:33+00:00,2023-07-11 09:07:33+02:00,True,21.155367,42.66455,8.0,24.0,True,True,True,2.0,13.48422,24.271595,False,False,False,True,Prishtine,1025_9447,2023-07-11,9,False,False,,False
-60,152456,2023-07-11 08:29:59+00:00,2023-07-11 10:29:59+02:00,True,21.130798,42.584583,0.0,48.0,True,False,True,10.0,0.0,0.0,False,False,False,True,GraCanica,1021_9429,2023-07-11,10,False,False,,False
 60,153025,2023-07-11 09:57:55+00:00,2023-07-11 11:57:55+02:00,True,21.164417,42.658478,7.0,185.0,True,True,True,10.0,29.077621,10.467944,False,False,False,True,Prishtine,1026_9445,2023-07-11,11,False,False,,False
 60,153635,2023-07-11 11:39:33+00:00,2023-07-11 13:39:33+02:00,True,21.14991,42.660738,1.0,56.0,True,False,False,10.0,1.8124322,0.6524756,False,False,False,True,Prishtine,1024_9446,2023-07-11,13,False,False,,False
 60,154800,2023-07-11 14:35:28+00:00,2023-07-11 16:35:28+02:00,True,21.160698,42.677795,11.0,82.0,True,False,False,4.0,9.749539,8.774586,False,False,False,True,Prishtine,1026_9450,2023-07-11,16,False,False,,False
@@ -14413,7 +14335,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 61,15130,2023-06-03 18:08:54+00:00,2023-06-03 20:08:54+02:00,True,21.167528,42.650053,16.0,137.0,True,False,True,10.0,42.241077,15.206788,False,False,False,True,Prishtine,1027_9443,2023-06-03,20,True,False,,False
 61,15974,2023-06-03 20:29:08+00:00,2023-06-03 22:29:08+02:00,True,21.165163,42.664562,47.0,4.0,True,True,True,1.0,25.627098,92.25755,False,False,False,True,Prishtine,1027_9447,2023-06-03,22,True,False,,False
 61,17442,2023-06-04 16:40:03+00:00,2023-06-04 18:40:03+02:00,True,21.16733,42.660725,20.0,290.0,True,True,True,9.0,51.179676,20.47187,False,False,False,True,Prishtine,1027_9446,2023-06-04,18,True,False,,False
-61,20051,2023-06-05 05:40:14+00:00,2023-06-05 07:40:14+02:00,True,21.158245,42.651203,0.0,162.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9444,2023-06-05,7,False,False,,False
 61,21424,2023-06-05 09:02:48+00:00,2023-06-05 11:02:48+02:00,True,21.153573,42.63442,0.0,304.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9440,2023-06-05,11,False,False,,False
 61,23991,2023-06-05 16:37:15+00:00,2023-06-05 18:37:15+02:00,True,21.179402,42.656125,0.0,259.0,False,False,False,8.0,0.0,0.0,False,False,False,True,Prishtine,1029_9445,2023-06-05,18,False,False,,False
 61,25251,2023-06-05 20:25:04+00:00,2023-06-05 22:25:04+02:00,True,21.165112,42.663448,14.0,357.0,True,False,False,11.0,2.8990977,0.9487956,False,False,False,True,Prishtine,1027_9446,2023-06-05,22,False,False,,False
@@ -14678,7 +14599,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 61,370525,2023-08-09 14:10:44+00:00,2023-08-09 16:10:44+02:00,True,21.138552,42.674105,0.0,30.0,False,False,False,327.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-09,16,False,False,,False
 61,374069,2023-08-09 22:08:56+00:00,2023-08-10 00:08:56+02:00,True,21.162437,42.650558,0.0,124.0,True,False,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-08-10,0,False,False,,False
 61,374408,2023-08-09 23:06:41+00:00,2023-08-10 01:06:41+02:00,True,21.175482,42.64609,7.0,190.0,True,False,False,10.0,27.252737,9.810986,False,False,False,True,Prishtine,1028_9443,2023-08-10,1,False,False,,False
-61,374785,2023-08-10 00:07:12+00:00,2023-08-10 02:07:12+02:00,True,21.124635,42.649197,0.0,74.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1020_9443,2023-08-10,2,False,False,,False
 61,375403,2023-08-10 01:45:04+00:00,2023-08-10 03:45:04+02:00,True,21.082523,42.622237,0.0,187.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Fushe Kosovo,1013_9437,2023-08-10,3,False,False,,False
 61,376201,2023-08-10 05:08:39+00:00,2023-08-10 07:08:39+02:00,True,21.167872,42.659758,27.0,106.0,True,True,True,3.0,14.585761,17.502913,False,False,False,True,Prishtine,1027_9446,2023-08-10,7,False,False,,False
 61,378248,2023-08-10 09:41:42+00:00,2023-08-10 11:41:42+02:00,True,21.182325,42.665963,36.0,287.0,True,False,True,2.0,17.157505,30.883509,False,False,False,True,Prishtine,1029_9447,2023-08-10,11,False,False,,False
@@ -14717,7 +14637,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 61,427799,2023-08-16 16:15:05+00:00,2023-08-16 18:15:05+02:00,True,21.166025,42.663847,10.0,247.0,True,False,False,10.0,3.8915212,1.4009477,False,False,False,True,Prishtine,1027_9447,2023-08-16,18,False,False,,False
 61,428348,2023-08-16 17:27:33+00:00,2023-08-16 19:27:33+02:00,True,21.161845,42.665692,0.0,109.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-08-16,19,False,False,,False
 61,430590,2023-08-17 05:33:36+00:00,2023-08-17 07:33:36+02:00,True,21.159237,42.659425,0.0,102.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9446,2023-08-17,7,False,False,,False
-61,431514,2023-08-17 08:15:50+00:00,2023-08-17 10:15:50+02:00,True,21.153497,42.634428,0.0,296.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9440,2023-08-17,10,False,False,,False
 61,433405,2023-08-17 12:33:06+00:00,2023-08-17 14:33:06+02:00,True,21.122078,42.671945,63.0,40.0,True,False,False,10.0,185.41586,66.74971,False,False,False,True,Obiliq,1020_9448,2023-08-17,14,False,False,,False
 61,433586,2023-08-17 14:46:12+00:00,2023-08-17 16:46:12+02:00,True,21.140657,42.66245,11.0,18.0,True,False,False,2.0,3.31246,5.962428,False,False,True,True,Prishtine,1023_9446,2023-08-17,16,False,False,,False
 61,436952,2023-08-17 22:36:53+00:00,2023-08-18 00:36:53+02:00,True,21.150578,42.661007,0.0,68.0,True,False,False,3.0,5.80539,6.966468,False,False,False,True,Prishtine,1024_9446,2023-08-18,0,False,False,,False
@@ -14828,8 +14747,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 62,37326,2023-06-11 15:04:54+00:00,2023-06-11 17:04:54+02:00,True,21.170032,42.670357,22.0,131.0,True,False,False,10.0,56.656666,20.3964,False,False,False,True,Prishtine,1027_9448,2023-06-11,17,True,False,,False
 62,37457,2023-06-11 15:28:32+00:00,2023-06-11 17:28:32+02:00,True,21.17827,42.646398,0.0,247.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9443,2023-06-11,17,True,False,,False
 62,38621,2023-06-11 23:34:01+00:00,2023-06-12 01:34:01+02:00,True,21.173022,42.654123,0.0,352.0,True,False,False,10.0,5.099103,1.835677,False,False,False,True,Prishtine,1028_9444,2023-06-12,1,False,False,,False
-62,39130,2023-06-12 10:16:28+00:00,2023-06-12 12:16:28+02:00,True,21.154882,42.66335,15.0,109.0,True,False,True,4.0,17.02661,15.323949,False,False,False,True,Prishtine,1025_9446,2023-06-12,12,False,False,,False
-62,40951,2023-06-12 16:46:02+00:00,2023-06-12 18:46:02+02:00,True,21.176117,42.652522,0.0,170.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9444,2023-06-12,18,False,False,,False
 62,40960,2023-06-12 16:47:32+00:00,2023-06-12 18:47:32+02:00,True,21.176233,42.652397,8.0,147.0,True,False,False,10.0,2.0081835,0.72294605,False,False,False,True,Prishtine,1028_9444,2023-06-12,18,False,False,,False
 62,42629,2023-06-13 05:49:42+00:00,2023-06-13 07:49:42+02:00,True,21.1601,42.655567,0.0,273.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-06-13,7,False,False,,False
 62,44778,2023-06-13 12:32:57+00:00,2023-06-13 14:32:57+02:00,True,21.176725,42.655737,7.0,94.0,True,False,True,10.0,52.776897,18.999683,False,False,False,True,Prishtine,1028_9445,2023-06-13,14,False,False,,False
@@ -15257,7 +15174,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 65,61028,2023-06-14 13:01:21+00:00,2023-06-14 15:01:21+02:00,True,21.149457,42.650635,19.0,291.0,True,False,False,10.0,127.29063,45.824627,False,False,False,True,Prishtine,1024_9444,2023-06-14,15,False,False,,False
 65,63350,2023-06-15 07:00:31+00:00,2023-06-15 09:00:31+02:00,True,21.160605,42.652308,22.0,86.0,True,False,False,10.0,73.951935,26.622696,False,False,False,True,Prishtine,1026_9444,2023-06-15,9,False,False,,False
 65,63896,2023-06-15 08:39:36+00:00,2023-06-15 10:39:36+02:00,True,21.162505,42.677742,7.0,344.0,True,False,False,10.0,41.10978,14.7995205,False,False,False,True,Prishtine,1026_9450,2023-06-15,10,False,False,,False
-65,64242,2023-06-15 09:21:54+00:00,2023-06-15 11:21:54+02:00,True,21.153563,42.66793,14.0,210.0,True,False,False,8.0,32.543095,14.644393,False,False,False,True,Prishtine,1025_9447,2023-06-15,11,False,False,,False
 65,65248,2023-06-15 12:27:55+00:00,2023-06-15 14:27:55+02:00,True,21.161878,42.665613,0.0,341.0,True,True,False,4.0,4.936181,4.442563,False,False,False,True,Prishtine,1026_9447,2023-06-15,14,False,False,,False
 65,66378,2023-06-16 03:52:42+00:00,2023-06-16 05:52:42+02:00,True,21.163707,42.650007,22.0,3.0,True,False,False,5.0,38.367428,27.624548,False,False,False,True,Prishtine,1026_9443,2023-06-16,5,False,False,,False
 65,67713,2023-06-16 07:54:57+00:00,2023-06-16 09:54:57+02:00,True,21.18463,42.669258,15.0,24.0,True,True,False,2.0,7.814399,14.065918,False,False,False,True,Prishtine,1030_9448,2023-06-16,9,False,False,,False
@@ -15337,7 +15253,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 65,154160,2023-07-06 11:36:43+00:00,2023-07-06 13:36:43+02:00,True,21.146908,42.652022,12.0,307.0,True,True,False,4.0,11.732098,10.5588875,False,False,False,True,Prishtine,1024_9444,2023-07-06,13,False,False,,False
 65,154493,2023-07-06 12:22:16+00:00,2023-07-06 14:22:16+02:00,True,21.073097,42.68588,19.0,241.0,True,False,False,10.0,63.188244,22.747768,False,False,False,True,Obiliq,1011_9451,2023-07-06,14,False,False,,False
 65,155398,2023-07-06 14:41:02+00:00,2023-07-06 16:41:02+02:00,True,21.15034,42.661712,12.0,345.0,True,True,False,7.0,33.54051,17.249405,False,False,False,True,Prishtine,1024_9446,2023-07-06,16,False,False,,False
-65,157322,2023-07-07 07:09:43+00:00,2023-07-07 09:09:43+02:00,True,21.167653,42.6539,0.0,33.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9444,2023-07-07,9,False,False,,False
 65,160268,2023-07-07 14:58:02+00:00,2023-07-07 16:58:02+02:00,True,21.170788,42.667338,0.0,2.0,True,True,False,10.0,8.047572,2.897126,False,False,False,True,Prishtine,1027_9447,2023-07-07,16,False,False,,False
 65,160796,2023-07-08 07:44:51+00:00,2023-07-08 09:44:51+02:00,True,21.158043,42.669403,30.0,310.0,True,True,False,3.0,30.237837,36.285404,False,False,False,True,Prishtine,1025_9448,2023-07-08,9,True,False,,False
 65,162482,2023-07-08 12:57:36+00:00,2023-07-08 14:57:36+02:00,True,21.159218,42.65425,0.0,190.0,True,False,False,25.0,4.906681,0.7065621,False,False,False,True,Prishtine,1026_9444,2023-07-08,14,True,False,,False
@@ -15848,7 +15763,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 68,70241,2023-06-16 06:27:59+00:00,2023-06-16 08:27:59+02:00,True,21.160543,42.668512,14.0,285.0,True,False,True,2.0,15.216082,27.388947,False,False,False,True,Prishtine,1026_9448,2023-06-16,8,False,False,,False
 68,72609,2023-06-16 12:14:13+00:00,2023-06-16 14:14:13+02:00,True,21.152293,42.645752,19.0,201.0,True,True,True,10.0,81.50624,29.342247,False,False,False,True,Prishtine,1024_9442,2023-06-16,14,False,False,,False
 68,74293,2023-06-17 07:36:03+00:00,2023-06-17 09:36:03+02:00,True,21.158517,42.665545,0.0,332.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-06-17,9,True,False,,False
-68,75148,2023-06-17 10:42:58+00:00,2023-06-17 12:42:58+02:00,True,21.166215,42.657722,0.0,344.0,True,False,False,6.0,0.4237229,0.25423375,False,False,False,True,Prishtine,1027_9445,2023-06-17,12,True,False,,False
 68,75227,2023-06-17 10:58:13+00:00,2023-06-17 12:58:13+02:00,True,21.18009,42.659298,29.0,273.0,True,False,False,10.0,74.988884,26.995998,False,False,False,True,Prishtine,1029_9445,2023-06-17,12,True,False,,False
 68,75450,2023-06-17 11:32:15+00:00,2023-06-17 13:32:15+02:00,True,21.174608,42.650005,10.0,32.0,True,True,True,2.0,7.4273047,13.369148,False,False,False,True,Prishtine,1028_9443,2023-06-17,13,True,False,,False
 68,76158,2023-06-17 13:38:02+00:00,2023-06-17 15:38:02+02:00,True,21.177795,42.660665,15.0,171.0,True,False,True,10.0,56.743477,20.427652,False,False,False,True,Prishtine,1029_9446,2023-06-17,15,True,False,,False
@@ -15861,7 +15775,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 68,91673,2023-06-21 12:28:19+00:00,2023-06-21 14:28:19+02:00,True,21.170285,42.65628,33.0,104.0,True,False,False,10.0,87.225685,31.401247,False,False,False,True,Prishtine,1027_9445,2023-06-21,14,False,False,,False
 68,92875,2023-06-22 04:39:40+00:00,2023-06-22 06:39:40+02:00,True,21.17235,42.633815,0.0,260.0,True,False,False,1.0,0.0,0.0,False,False,False,True,Prishtine,1028_9440,2023-06-22,6,False,False,,False
 68,93322,2023-06-22 05:52:57+00:00,2023-06-22 07:52:57+02:00,True,21.161143,42.647272,16.0,251.0,True,True,True,10.0,38.9407,14.018652,False,False,False,True,Prishtine,1026_9443,2023-06-22,7,False,False,,False
-68,94547,2023-06-22 09:59:14+00:00,2023-06-22 11:59:14+02:00,True,21.168163,42.65371,6.0,343.0,True,False,False,10.0,6.115863,2.2017107,False,False,False,True,Prishtine,1027_9444,2023-06-22,11,False,False,,False
 68,94653,2023-06-22 10:15:04+00:00,2023-06-22 12:15:04+02:00,True,21.17002,42.665043,11.0,87.0,True,True,True,10.0,50.185513,18.066784,False,False,False,True,Prishtine,1027_9447,2023-06-22,12,False,False,,False
 68,95305,2023-06-22 11:51:01+00:00,2023-06-22 13:51:01+02:00,True,21.157953,42.629753,19.0,112.0,True,False,False,10.0,75.15919,27.057308,False,False,False,True,Prishtine,1025_9439,2023-06-22,13,False,False,,False
 68,98569,2023-06-23 06:15:47+00:00,2023-06-23 08:15:47+02:00,True,21.172897,42.648918,8.0,313.0,True,False,False,2.0,14.497047,26.094685,False,False,False,True,Prishtine,1028_9443,2023-06-23,8,False,False,,False
@@ -15922,7 +15835,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 68,168430,2023-07-09 20:58:13+00:00,2023-07-09 22:58:13+02:00,True,21.158723,42.651108,23.0,131.0,True,False,True,8.0,40.187,18.08415,False,False,False,True,Prishtine,1026_9444,2023-07-09,22,True,False,,False
 68,170656,2023-07-10 07:46:43+00:00,2023-07-10 09:46:43+02:00,True,21.153448,42.654435,0.0,246.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9444,2023-07-10,9,False,False,,False
 68,172051,2023-07-10 11:00:33+00:00,2023-07-10 13:00:33+02:00,True,21.182922,42.666697,0.0,55.0,True,True,False,8.0,0.0,0.0,False,False,False,True,Prishtine,1029_9447,2023-07-10,13,False,False,,False
-68,172965,2023-07-10 13:17:43+00:00,2023-07-10 15:17:43+02:00,True,21.027028,42.588545,67.0,175.0,True,True,False,10.0,205.85947,74.109406,False,False,False,True,Fushe Kosovo,1004_9430,2023-07-10,15,False,False,,False
 68,173255,2023-07-10 14:04:23+00:00,2023-07-10 16:04:23+02:00,True,21.131597,42.601408,63.0,199.0,True,False,False,10.0,161.12329,58.004383,False,False,False,True,GraCanica,1021_9433,2023-07-10,16,False,False,,False
 68,173984,2023-07-10 15:30:53+00:00,2023-07-10 17:30:53+02:00,True,21.164067,42.667577,15.0,178.0,True,False,False,10.0,21.580841,7.7691026,False,False,False,True,Prishtine,1026_9447,2023-07-10,17,False,False,,False
 68,177296,2023-07-11 13:08:22+00:00,2023-07-11 15:08:22+02:00,True,21.14041,42.61269,58.0,24.0,True,True,True,10.0,123.04342,44.29563,False,False,False,True,Prishtine,1023_9435,2023-07-11,15,False,False,,False
@@ -16044,7 +15956,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 68,323928,2023-08-14 08:52:17+00:00,2023-08-14 10:52:17+02:00,True,21.142128,42.660128,37.0,186.0,True,True,True,10.0,98.62565,35.505234,False,False,False,True,Prishtine,1023_9446,2023-08-14,10,False,False,,False
 68,325016,2023-08-14 12:06:28+00:00,2023-08-14 14:06:28+02:00,True,21.16272,42.670223,7.0,325.0,True,True,True,11.0,27.418291,8.973259,False,False,False,True,Prishtine,1026_9448,2023-08-14,14,False,False,,False
 68,325837,2023-08-14 14:06:08+00:00,2023-08-14 16:06:08+02:00,True,21.159012,42.651013,7.0,321.0,True,True,False,10.0,27.498701,9.899532,False,False,False,True,Prishtine,1026_9444,2023-08-14,16,False,False,,False
-68,326155,2023-08-14 21:30:51+00:00,2023-08-14 23:30:51+02:00,True,21.138027,42.67388,0.0,280.0,False,False,False,350.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-14,23,False,False,,False
 68,327812,2023-08-15 10:26:10+00:00,2023-08-15 12:26:10+02:00,True,21.145923,42.653263,6.0,184.0,True,False,True,0.0,0.0,,False,False,True,True,Prishtine,1023_9444,2023-08-15,12,False,False,,False
 68,329977,2023-08-15 15:51:38+00:00,2023-08-15 17:51:38+02:00,True,21.148287,42.651575,28.0,72.0,True,False,True,2.0,33.37019,60.06634,False,False,False,True,Prishtine,1024_9444,2023-08-15,17,False,False,,False
 68,330387,2023-08-15 16:40:07+00:00,2023-08-15 18:40:07+02:00,True,21.155795,42.658652,0.0,241.0,True,True,True,10.0,8.896921,3.2028916,False,False,False,True,Prishtine,1025_9445,2023-08-15,18,False,False,,False
@@ -16370,7 +16281,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 70,52812,2023-06-12 07:12:16+00:00,2023-06-12 09:12:16+02:00,True,21.165768,42.656997,0.0,101.0,False,False,False,84.0,0.0,0.0,False,False,False,True,Prishtine,1027_9445,2023-06-12,9,False,False,,False
 70,56939,2023-06-13 04:02:59+00:00,2023-06-13 06:02:59+02:00,True,21.183915,42.637523,16.0,226.0,True,True,True,10.0,53.90884,19.407183,False,False,False,True,Prishtine,1030_9441,2023-06-13,6,False,False,,False
 70,57225,2023-06-13 04:59:01+00:00,2023-06-13 06:59:01+02:00,True,21.16429,42.647297,0.0,298.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-06-13,6,False,False,,False
-70,58932,2023-06-13 11:14:30+00:00,2023-06-13 13:14:30+02:00,True,21.084458,42.624252,32.0,21.0,True,False,False,3.0,28.047266,33.65672,False,False,False,True,Fushe Kosovo,1013_9438,2023-06-13,13,False,False,,False
 70,59644,2023-06-13 14:38:42+00:00,2023-06-13 16:38:42+02:00,True,21.154063,42.67336,4.0,127.0,True,False,True,9.0,11.527815,4.611126,False,False,False,True,Prishtine,1025_9449,2023-06-13,16,False,False,,False
 70,64363,2023-06-14 10:20:43+00:00,2023-06-14 12:20:43+02:00,True,21.15344,42.634467,0.0,291.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9440,2023-06-14,12,False,False,,False
 70,64484,2023-06-14 10:40:15+00:00,2023-06-14 12:40:15+02:00,True,21.17895,42.635107,34.0,348.0,True,True,True,2.0,9.7790165,17.60223,False,False,False,True,Prishtine,1029_9440,2023-06-14,12,False,False,,False
@@ -16628,7 +16538,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 70,390793,2023-08-25 22:05:36+00:00,2023-08-26 00:05:36+02:00,True,21.027155,42.58787,50.0,356.0,True,False,False,10.0,145.40414,52.345493,False,False,False,True,Fushe Kosovo,1004_9430,2023-08-26,0,True,False,,False
 70,394315,2023-08-26 16:16:31+00:00,2023-08-26 18:16:31+02:00,True,21.169958,42.668995,0.0,19.0,True,True,True,10.0,27.461676,9.886203,False,False,False,True,Prishtine,1027_9448,2023-08-26,18,True,False,,False
 70,394431,2023-08-26 16:34:31+00:00,2023-08-26 18:34:31+02:00,True,21.16271,42.670205,0.0,311.0,True,True,False,9.0,0.0,0.0,False,False,False,True,Prishtine,1026_9448,2023-08-26,18,True,False,,False
-70,395066,2023-08-26 18:27:04+00:00,2023-08-26 20:27:04+02:00,True,21.177348,42.670453,0.0,209.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9448,2023-08-26,20,True,False,,False
 70,395507,2023-08-26 19:35:29+00:00,2023-08-26 21:35:29+02:00,True,21.163525,42.669198,0.0,150.0,True,False,False,10.0,0.16351883,0.05886678,False,False,False,True,Prishtine,1026_9448,2023-08-26,21,True,False,,False
 70,395883,2023-08-26 20:31:36+00:00,2023-08-26 22:31:36+02:00,True,21.14443,42.642748,7.0,54.0,True,False,False,10.0,6.8609495,2.4699419,False,False,False,True,Prishtine,1023_9442,2023-08-26,22,True,False,,False
 70,397545,2023-08-28 06:06:54+00:00,2023-08-28 08:06:54+02:00,True,21.162835,42.652215,24.0,336.0,True,False,True,9.0,79.878555,31.951422,False,False,False,True,Prishtine,1026_9444,2023-08-28,8,False,False,,False
@@ -16669,7 +16578,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 81,13357,2023-06-03 06:06:09+00:00,2023-06-03 08:06:09+02:00,True,21.171617,42.664705,17.0,244.0,True,False,False,2.0,15.97883,28.761894,False,False,False,True,Prishtine,1028_9447,2023-06-03,8,True,False,,False
 81,15048,2023-06-03 14:07:52+00:00,2023-06-03 16:07:52+02:00,True,21.160023,42.658942,0.0,216.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-06-03,16,True,False,,False
 81,15553,2023-06-03 15:43:17+00:00,2023-06-03 17:43:17+02:00,True,21.157765,42.659828,8.0,341.0,True,True,True,10.0,46.706997,16.814518,False,False,False,True,Prishtine,1025_9446,2023-06-03,17,True,False,,False
-81,15685,2023-06-03 16:10:55+00:00,2023-06-03 18:10:55+02:00,True,21.165445,42.666943,21.0,29.0,True,True,True,10.0,41.51371,14.944936,False,False,False,True,Prishtine,1027_9447,2023-06-03,18,True,False,,False
 81,16157,2023-06-03 18:22:11+00:00,2023-06-03 20:22:11+02:00,True,21.151447,42.644807,14.0,37.0,True,False,False,4.0,9.036476,8.132829,False,False,False,True,Prishtine,1024_9442,2023-06-03,20,True,False,,False
 81,16292,2023-06-03 19:18:22+00:00,2023-06-03 21:18:22+02:00,True,21.16825,42.629325,15.0,2.0,True,True,True,10.0,54.62692,19.665691,False,False,False,True,Prishtine,1027_9439,2023-06-03,21,True,False,,False
 81,18612,2023-06-04 13:47:54+00:00,2023-06-04 15:47:54+02:00,True,21.069298,42.612532,66.0,225.0,True,True,True,10.0,185.8034,66.88923,False,False,False,True,Fushe Kosovo,1011_9435,2023-06-04,15,True,False,,False
@@ -16693,7 +16601,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 81,38571,2023-06-08 06:50:10+00:00,2023-06-08 08:50:10+02:00,True,21.163347,42.654985,46.0,103.0,True,True,True,10.0,125.46504,45.167416,False,False,False,True,Prishtine,1026_9445,2023-06-08,8,False,False,,False
 81,42856,2023-06-08 17:42:22+00:00,2023-06-08 19:42:22+02:00,True,21.157342,42.658982,0.0,313.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-06-08,19,False,False,,False
 81,45948,2023-06-09 11:41:00+00:00,2023-06-09 13:41:00+02:00,True,21.168197,42.658378,6.0,355.0,True,False,True,4.0,10.026028,9.023425,False,False,False,True,Prishtine,1027_9445,2023-06-09,13,False,False,,False
-81,46864,2023-06-09 14:02:51+00:00,2023-06-09 16:02:51+02:00,True,21.168597,42.66535,14.0,253.0,True,False,False,11.0,15.765193,5.159518,False,False,False,True,Prishtine,1027_9447,2023-06-09,16,False,False,,False
 81,51068,2023-06-11 12:45:21+00:00,2023-06-11 14:45:21+02:00,True,21.146698,42.658645,9.0,269.0,True,False,False,2.0,8.037827,14.468088,False,False,False,True,Prishtine,1024_9445,2023-06-11,14,True,False,,False
 81,51457,2023-06-11 13:40:40+00:00,2023-06-11 15:40:40+02:00,True,21.154463,42.663803,0.0,82.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9446,2023-06-11,15,True,False,,False
 81,53046,2023-06-12 03:57:57+00:00,2023-06-12 05:57:57+02:00,True,21.15273,42.634677,0.0,298.0,True,False,False,7.0,7.2033587,3.7045844,False,False,False,True,Prishtine,1025_9440,2023-06-12,5,False,False,,False
@@ -16755,7 +16662,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 81,118860,2023-06-23 07:47:52+00:00,2023-06-23 09:47:52+02:00,True,21.149255,42.656958,24.0,225.0,True,True,True,10.0,87.49483,31.498138,False,False,False,True,Prishtine,1024_9445,2023-06-23,9,False,False,,False
 81,118904,2023-06-23 07:53:45+00:00,2023-06-23 09:53:45+02:00,True,21.143677,42.643415,27.0,285.0,True,False,False,4.0,23.964943,21.568449,False,False,False,True,Prishtine,1023_9442,2023-06-23,9,False,False,,False
 81,121499,2023-06-23 17:01:56+00:00,2023-06-23 19:01:56+02:00,True,20.567423,42.550573,52.0,173.0,True,True,False,10.0,104.81089,37.731922,False,False,False,True,Kline,928_9421,2023-06-23,19,False,False,,False
-81,122052,2023-06-23 18:33:24+00:00,2023-06-23 20:33:24+02:00,True,20.826818,42.562317,74.0,22.0,True,False,False,10.0,213.29315,76.78554,False,False,False,True,Gllogovc,971_9424,2023-06-23,20,False,False,,False
 81,123297,2023-06-23 22:50:53+00:00,2023-06-24 00:50:53+02:00,True,,,0.0,204.0,False,False,False,23.0,0.0,0.0,False,False,False,True,Prishtine,,2023-06-24,0,True,False,,True
 81,124210,2023-06-24 13:28:17+00:00,2023-06-24 15:28:17+02:00,True,21.156182,42.655205,21.0,247.0,True,False,True,4.0,29.74848,26.773632,False,False,False,True,Prishtine,1025_9445,2023-06-24,15,True,False,,False
 81,126533,2023-06-24 20:22:42+00:00,2023-06-24 22:22:42+02:00,True,21.162813,42.664053,0.0,232.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9447,2023-06-24,22,True,False,,False
@@ -16929,7 +16835,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 81,361988,2023-08-06 18:30:53+00:00,2023-08-06 20:30:53+02:00,True,21.162367,42.671952,13.0,259.0,True,False,False,10.0,44.83785,16.141626,False,False,False,True,Prishtine,1026_9448,2023-08-06,20,True,False,,False
 81,366600,2023-08-07 07:26:48+00:00,2023-08-07 09:26:48+02:00,True,21.149727,42.662037,14.0,127.0,True,True,True,8.0,58.779934,26.45097,False,False,False,True,Prishtine,1024_9446,2023-08-07,9,False,False,,False
 81,367038,2023-08-07 08:32:25+00:00,2023-08-07 10:32:25+02:00,True,21.15418,42.630387,41.0,102.0,True,False,False,10.0,119.759674,43.113483,False,False,False,True,Prishtine,1025_9439,2023-08-07,10,False,False,,False
-81,367082,2023-08-07 08:39:29+00:00,2023-08-07 10:39:29+02:00,True,21.162817,42.621553,6.0,313.0,True,False,False,10.0,17.755272,6.3918977,False,False,False,True,Prishtine,1026_9437,2023-08-07,10,False,False,,False
 81,368419,2023-08-07 14:20:58+00:00,2023-08-07 16:20:58+02:00,True,21.150062,42.650228,31.0,114.0,True,False,False,10.0,134.29988,48.347958,False,False,False,True,Prishtine,1024_9443,2023-08-07,16,False,False,,False
 81,369511,2023-08-07 17:11:32+00:00,2023-08-07 19:11:32+02:00,True,21.154248,42.638625,62.0,22.0,True,True,True,10.0,174.2312,62.723232,False,False,False,True,Prishtine,1025_9441,2023-08-07,19,False,False,,False
 81,375377,2023-08-08 07:58:10+00:00,2023-08-08 09:58:10+02:00,True,21.154332,42.644845,0.0,255.0,True,False,False,1.0,0.0,0.0,False,False,False,True,Prishtine,1025_9442,2023-08-08,9,False,False,,False
@@ -17335,7 +17240,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 85,94609,2023-06-29 16:10:19+00:00,2023-06-29 18:10:19+02:00,True,21.164448,42.656478,20.0,357.0,True,True,True,10.0,64.04019,23.054468,False,False,False,True,Prishtine,1026_9445,2023-06-29,18,False,False,,False
 85,97350,2023-07-01 09:17:14+00:00,2023-07-01 11:17:14+02:00,True,21.157775,42.65087,0.0,195.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9444,2023-07-01,11,True,False,,False
 85,97904,2023-07-01 11:18:54+00:00,2023-07-01 13:18:54+02:00,True,21.15759,42.654393,0.0,206.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9444,2023-07-01,13,True,False,,False
-85,98280,2023-07-01 12:27:53+00:00,2023-07-01 14:27:53+02:00,True,21.17442,42.645562,0.0,211.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9442,2023-07-01,14,True,False,,False
 85,99503,2023-07-02 07:58:54+00:00,2023-07-02 09:58:54+02:00,True,21.139102,42.673822,0.0,206.0,False,False,False,317.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-02,9,True,False,,False
 85,100131,2023-07-02 10:11:41+00:00,2023-07-02 12:11:41+02:00,True,21.154602,42.644833,0.0,8.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9442,2023-07-02,12,True,False,,False
 85,101454,2023-07-02 14:50:33+00:00,2023-07-02 16:50:33+02:00,True,21.17705,42.662428,24.0,56.0,True,False,False,10.0,93.03714,33.49337,False,False,False,True,Prishtine,1029_9446,2023-07-02,16,True,False,,False
@@ -17615,7 +17519,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 95,164877,2023-07-18 06:01:38+00:00,2023-07-18 08:01:38+02:00,True,21.154035,42.671148,0.0,176.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9448,2023-07-18,8,False,False,,False
 95,165986,2023-07-18 09:27:52+00:00,2023-07-18 11:27:52+02:00,True,21.1289,42.663637,51.0,319.0,True,False,True,10.0,141.85274,51.066986,False,False,False,True,Prishtine,1021_9446,2023-07-18,11,False,False,,False
 95,166894,2023-07-18 11:56:44+00:00,2023-07-18 13:56:44+02:00,True,21.174887,42.666954,17.0,95.0,True,False,False,10.0,57.123817,20.564575,False,False,False,True,Prishtine,1028_9447,2023-07-18,13,False,False,,False
-95,167087,2023-07-18 12:25:37+00:00,2023-07-18 14:25:37+02:00,True,21.184827,42.646204,17.0,15.0,True,False,True,3.0,15.858187,19.029823,False,False,False,True,Prishtine,1030_9443,2023-07-18,14,False,False,,False
 95,167848,2023-07-18 14:24:21+00:00,2023-07-18 16:24:21+02:00,True,21.1565,42.658873,0.0,62.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-07-18,16,False,False,,False
 95,168536,2023-07-18 16:26:36+00:00,2023-07-18 18:26:36+02:00,True,21.138242,42.608999,5.0,267.0,True,True,True,7.0,14.897235,7.661435,False,False,False,True,GraCanica,1022_9434,2023-07-18,18,False,False,,False
 95,169690,2023-07-18 20:43:12+00:00,2023-07-18 22:43:12+02:00,True,21.114014,42.643527,75.0,67.0,True,False,True,10.0,220.84708,79.504944,False,False,False,True,Prishtine,1018_9442,2023-07-18,22,False,False,,False
@@ -17770,7 +17673,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 97,10392,2023-06-06 10:44:06+00:00,2023-06-06 12:44:06+02:00,True,21.169054,42.650302,0.0,0.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9443,2023-06-06,12,False,False,,False
 97,14535,2023-06-07 10:25:44+00:00,2023-06-07 12:25:44+02:00,True,21.190484,42.65434,13.0,135.0,True,True,True,10.0,10.298151,3.7073343,False,False,False,True,Prishtine,1031_9444,2023-06-07,12,False,False,,False
 97,15325,2023-06-07 12:31:29+00:00,2023-06-07 14:31:29+02:00,True,21.164322,42.657038,18.0,185.0,True,True,False,10.0,8.117653,2.922355,False,False,False,True,Prishtine,1026_9445,2023-06-07,14,False,False,,False
-97,16004,2023-06-07 17:04:36+00:00,2023-06-07 19:04:36+02:00,True,21.138636,42.673747,0.0,0.0,False,False,True,150.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-07,19,False,False,,False
 97,17713,2023-06-08 09:32:52+00:00,2023-06-08 11:32:52+02:00,True,21.172184,42.65697,11.0,285.0,True,False,True,9.0,36.935913,14.774365,False,False,False,True,Prishtine,1028_9445,2023-06-08,11,False,False,,False
 97,19378,2023-06-08 14:31:17+00:00,2023-06-08 16:31:17+02:00,True,21.154658,42.663576,25.0,166.0,True,False,True,5.0,31.698967,22.823256,False,False,False,True,Prishtine,1025_9446,2023-06-08,16,False,False,,False
 97,19757,2023-06-08 15:28:13+00:00,2023-06-08 17:28:13+02:00,True,21.101806,42.641705,0.0,316.0,False,False,True,3.0,0.0,0.0,False,False,False,True,Fushe Kosovo,1016_9442,2023-06-08,17,False,False,,False
@@ -17840,7 +17742,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 97,93037,2023-06-25 10:04:12+00:00,2023-06-25 12:04:12+02:00,True,21.151576,42.631798,0.0,65.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9439,2023-06-25,12,True,False,,False
 97,93694,2023-06-25 12:23:57+00:00,2023-06-25 14:23:57+02:00,True,21.141928,42.672756,57.0,272.0,True,False,True,10.0,157.217,56.598118,False,False,False,True,Prishtine,1023_9448,2023-06-25,14,True,False,,False
 97,93835,2023-06-25 17:26:11+00:00,2023-06-25 19:26:11+02:00,True,21.13827,42.673989,0.0,0.0,False,False,True,150.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-25,19,True,False,,False
-97,95850,2023-06-26 09:10:06+00:00,2023-06-26 11:10:06+02:00,True,21.159672,42.653694,6.0,277.0,True,True,False,8.0,36.146336,16.26585,False,False,False,True,Prishtine,1026_9444,2023-06-26,11,False,False,,False
 97,96354,2023-06-26 10:34:29+00:00,2023-06-26 12:34:29+02:00,True,21.164089,42.655258,24.0,186.0,True,True,False,10.0,17.337564,6.2415233,False,False,False,True,Prishtine,1026_9445,2023-06-26,12,False,False,,False
 97,98125,2023-06-27 03:29:27+00:00,2023-06-27 05:29:27+02:00,True,21.171624,42.678498,0.0,48.0,True,True,True,10.0,3.3385267,1.2018696,False,False,False,True,Prishtine,1028_9450,2023-06-27,5,False,False,,False
 97,98470,2023-06-27 04:56:53+00:00,2023-06-27 06:56:53+02:00,True,21.159208,42.653907,0.0,189.0,True,False,True,10.0,4.2285776,1.522288,False,False,False,True,Prishtine,1026_9444,2023-06-27,6,False,False,,False
@@ -17881,7 +17782,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 97,147993,2023-07-08 12:50:13+00:00,2023-07-08 14:50:13+02:00,True,21.168688,42.648422,42.0,110.0,True,True,False,10.0,110.73814,39.86573,False,False,False,True,Prishtine,1027_9443,2023-07-08,14,True,False,,False
 97,149413,2023-07-08 18:36:12+00:00,2023-07-08 20:36:12+02:00,True,21.164333,42.657126,36.0,183.0,True,False,True,10.0,86.08294,30.989859,False,False,False,True,Prishtine,1026_9445,2023-07-08,20,True,False,,False
 97,152509,2023-07-09 12:55:59+00:00,2023-07-09 14:55:59+02:00,True,21.159729,42.628871,40.0,315.0,True,False,True,10.0,104.0336,37.452095,False,False,False,True,Prishtine,1026_9439,2023-07-09,14,True,False,,False
-97,156025,2023-07-10 12:32:11+00:00,2023-07-10 14:32:11+02:00,True,21.170504,42.649472,21.0,61.0,True,True,False,10.0,89.906746,32.36643,False,False,False,True,Prishtine,1027_9443,2023-07-10,14,False,False,,False
 97,157733,2023-07-11 02:44:35+00:00,2023-07-11 04:44:35+02:00,True,21.140696,42.674377,0.0,0.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9449,2023-07-11,4,False,False,,False
 97,161687,2023-07-11 14:09:18+00:00,2023-07-11 16:09:18+02:00,True,21.138884,42.67374,0.0,157.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-11,16,False,False,,False
 97,162131,2023-07-11 15:25:13+00:00,2023-07-11 17:25:13+02:00,True,21.162704,42.650516,0.0,113.0,False,False,True,150.0,0.0,0.0,False,False,False,True,Prishtine,1026_9444,2023-07-11,17,False,False,,False
@@ -18018,7 +17918,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 97,340489,2023-08-11 06:34:57+00:00,2023-08-11 08:34:57+02:00,True,21.147337,42.658169,0.0,151.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1024_9445,2023-08-11,8,False,False,,False
 97,341766,2023-08-11 10:33:19+00:00,2023-08-11 12:33:19+02:00,True,21.173048,42.649434,29.0,211.0,True,False,True,10.0,108.377464,39.01589,False,False,False,True,Prishtine,1028_9443,2023-08-11,12,False,False,,False
 97,343866,2023-08-12 05:30:08+00:00,2023-08-12 07:30:08+02:00,True,21.175259,42.648812,0.0,192.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9443,2023-08-12,7,True,False,,False
-97,344178,2023-08-12 06:56:01+00:00,2023-08-12 08:56:01+02:00,True,21.160455,42.665619,6.0,315.0,True,False,True,10.0,5.1932526,1.869571,False,False,False,True,Prishtine,1026_9447,2023-08-12,8,True,False,,False
 97,345106,2023-08-12 09:21:06+00:00,2023-08-12 11:21:06+02:00,True,21.195746,42.644783,8.0,333.0,True,False,True,10.0,37.322006,13.435923,False,False,False,True,Prishtine,1032_9442,2023-08-12,11,True,False,,False
 97,345490,2023-08-12 10:42:07+00:00,2023-08-12 12:42:07+02:00,True,21.164383,42.654941,0.0,281.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-08-12,12,True,False,,False
 97,346112,2023-08-12 17:30:05+00:00,2023-08-12 19:30:05+02:00,True,21.138505,42.673801,0.0,0.0,False,False,True,150.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-08-12,19,True,False,,False
@@ -18497,7 +18396,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 100,120706,2023-06-22 06:27:49+00:00,2023-06-22 08:27:49+02:00,True,21.17397,42.65585,11.0,261.0,True,True,False,10.0,47.043976,16.935831,False,False,False,True,Prishtine,1028_9445,2023-06-22,8,False,False,,False
 100,120862,2023-06-22 06:54:00+00:00,2023-06-22 08:54:00+02:00,True,21.152398,42.634713,13.0,136.0,True,False,True,10.0,3.725072,1.3410258,False,False,False,True,Prishtine,1024_9440,2023-06-22,8,False,False,,False
 100,124708,2023-06-22 19:16:03+00:00,2023-06-22 21:16:03+02:00,True,21.155115,42.658393,15.0,245.0,True,False,True,10.0,28.9509,10.422323,False,False,False,True,Prishtine,1025_9445,2023-06-22,21,False,False,,False
-100,127928,2023-06-23 09:51:40+00:00,2023-06-23 11:51:40+02:00,True,21.164563,42.658545,0.0,358.0,True,True,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-06-23,11,False,False,,False
 100,128068,2023-06-23 10:13:07+00:00,2023-06-23 12:13:07+02:00,True,21.160195,42.655523,19.0,282.0,True,True,False,8.0,36.144512,16.26503,False,False,False,True,Prishtine,1026_9445,2023-06-23,12,False,False,,False
 100,128368,2023-06-23 10:56:50+00:00,2023-06-23 12:56:50+02:00,True,21.159705,42.639082,8.0,272.0,True,True,True,8.0,6.2079315,2.793569,False,False,False,True,Prishtine,1026_9441,2023-06-23,12,False,False,,False
 100,128948,2023-06-23 12:23:10+00:00,2023-06-23 14:23:10+02:00,True,21.166447,42.658432,26.0,11.0,True,True,False,1.0,7.738043,27.856955,False,False,False,True,Prishtine,1027_9445,2023-06-23,14,False,False,,False
@@ -18843,7 +18741,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 101,99144,2023-06-26 12:43:47+00:00,2023-06-26 14:43:47+02:00,True,21.139512,42.660422,0.0,227.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9446,2023-06-26,14,False,False,,False
 101,99265,2023-06-26 13:00:38+00:00,2023-06-26 15:00:38+02:00,True,21.156352,42.658765,0.0,66.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-06-26,15,False,False,,False
 101,100799,2023-06-27 08:07:37+00:00,2023-06-27 10:07:37+02:00,True,21.179542,42.656092,28.0,255.0,True,True,False,10.0,98.185036,35.34661,False,False,False,True,Prishtine,1029_9445,2023-06-27,10,False,False,,False
-101,102015,2023-06-27 11:03:47+00:00,2023-06-27 13:03:47+02:00,True,21.164178,42.65577,0.0,183.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9445,2023-06-27,13,False,False,,False
 101,102530,2023-06-27 12:10:57+00:00,2023-06-27 14:10:57+02:00,True,21.15091,42.644533,32.0,232.0,True,False,False,1.0,14.226454,51.215233,False,False,False,True,Prishtine,1024_9442,2023-06-27,14,False,False,,False
 101,106138,2023-06-28 09:07:35+00:00,2023-06-28 11:07:35+02:00,True,21.17704,42.65576,0.0,111.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1029_9445,2023-06-28,11,False,True,,False
 101,109715,2023-06-29 13:54:49+00:00,2023-06-29 15:54:49+02:00,True,21.085252,42.637042,0.0,96.0,True,False,True,3.0,2.8481467,3.417776,False,False,False,True,Fushe Kosovo,1013_9441,2023-06-29,15,False,False,,False
@@ -19232,7 +19129,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 106,123256,2023-07-12 14:27:03+00:00,2023-07-12 16:27:03+02:00,True,21.163243,42.639258,0.0,19.0,True,False,True,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9441,2023-07-12,16,False,False,,False
 106,125746,2023-07-13 12:33:34+00:00,2023-07-13 14:33:34+02:00,True,21.163297,42.65509,38.0,281.0,True,True,False,10.0,88.600426,31.896152,False,False,False,True,Prishtine,1026_9445,2023-07-13,14,False,False,,False
 106,126271,2023-07-13 13:52:57+00:00,2023-07-13 15:52:57+02:00,True,21.146334,42.655704,7.0,64.0,True,False,True,10.0,51.94465,18.700073,False,False,False,True,Prishtine,1023_9445,2023-07-13,15,False,False,,False
-106,130880,2023-07-14 10:03:24+00:00,2023-07-14 12:03:24+02:00,True,21.152889,42.660251,17.0,30.0,True,False,True,10.0,54.66652,19.679947,False,False,False,True,Prishtine,1025_9446,2023-07-14,12,False,False,,False
 106,131638,2023-07-14 12:11:59+00:00,2023-07-14 14:11:59+02:00,True,21.164582,42.65841,14.0,4.0,True,False,True,10.0,60.077408,21.627867,False,False,False,True,Prishtine,1026_9445,2023-07-14,14,False,False,,False
 106,131868,2023-07-14 14:20:58+00:00,2023-07-14 16:20:58+02:00,True,21.138841,42.673648,1.0,327.0,True,False,True,4.0,1.8527584,1.6674826,False,False,False,True,Prishtine,1022_9449,2023-07-14,16,False,False,,False
 106,134227,2023-07-14 20:16:34+00:00,2023-07-14 22:16:34+02:00,True,21.155921,42.66032,29.0,102.0,True,False,True,10.0,86.43727,31.117418,False,False,False,True,Prishtine,1025_9446,2023-07-14,22,False,False,,False
@@ -19397,7 +19293,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 107,65704,2023-06-13 17:11:00+00:00,2023-06-13 19:11:00+02:00,True,21.155992,42.658658,0.0,55.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-06-13,19,False,False,,False
 107,66781,2023-06-13 21:15:01+00:00,2023-06-13 23:15:01+02:00,True,21.164625,42.659157,20.0,127.0,True,False,False,10.0,57.885834,20.8389,False,False,False,True,Prishtine,1026_9445,2023-06-13,23,False,False,,False
 107,66996,2023-06-13 22:50:45+00:00,2023-06-14 00:50:45+02:00,True,21.163612,42.64754,19.0,325.0,True,True,True,10.0,70.35664,25.328392,False,False,False,True,Prishtine,1026_9443,2023-06-14,0,False,False,,False
-107,72095,2023-06-14 17:54:41+00:00,2023-06-14 19:54:41+02:00,True,21.155545,42.658515,38.0,240.0,True,False,False,10.0,63.314957,22.793385,False,False,False,True,Prishtine,1025_9445,2023-06-14,19,False,False,,False
 107,72911,2023-06-14 20:29:24+00:00,2023-06-14 22:29:24+02:00,True,21.172702,42.674382,0.0,195.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9449,2023-06-14,22,False,False,,False
 107,74742,2023-06-15 06:03:28+00:00,2023-06-15 08:03:28+02:00,True,21.161675,42.648293,20.0,130.0,True,False,False,6.0,31.922987,19.153791,False,False,False,True,Prishtine,1026_9443,2023-06-15,8,False,False,,False
 107,74970,2023-06-15 06:37:28+00:00,2023-06-15 08:37:28+02:00,True,21.16533,42.654768,20.0,284.0,True,True,True,10.0,38.84943,13.985795,False,False,False,True,Prishtine,1027_9444,2023-06-15,8,False,False,,False
@@ -19485,7 +19380,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 107,186192,2023-07-22 18:21:55+00:00,2023-07-22 20:21:55+02:00,True,21.126997,42.660907,0.0,85.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1020_9446,2023-07-22,20,True,False,,False
 107,187742,2023-07-23 03:31:57+00:00,2023-07-23 05:31:57+02:00,True,21.155717,42.658493,0.0,73.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-07-23,5,True,False,,False
 107,188494,2023-07-23 05:36:35+00:00,2023-07-23 07:36:35+02:00,True,21.169792,42.656433,53.0,283.0,True,True,True,10.0,130.77158,47.077766,False,False,False,True,Prishtine,1027_9445,2023-07-23,7,True,False,,False
-107,188497,2023-07-23 05:37:02+00:00,2023-07-23 07:37:02+02:00,True,21.166023,42.657013,13.0,238.0,True,True,True,6.0,29.366213,17.619728,False,False,False,True,Prishtine,1027_9445,2023-07-23,7,True,False,,False
 107,190374,2023-07-23 14:25:03+00:00,2023-07-23 16:25:03+02:00,True,21.105673,42.64111,25.0,66.0,True,False,False,10.0,53.09901,19.115644,False,False,False,True,Fushe Kosovo,1017_9441,2023-07-23,16,True,False,,False
 107,190574,2023-07-23 14:55:19+00:00,2023-07-23 16:55:19+02:00,True,21.175025,42.661542,0.0,153.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9446,2023-07-23,16,True,False,,False
 107,191990,2023-07-24 03:09:30+00:00,2023-07-24 05:09:30+02:00,True,21.152877,42.654317,0.0,250.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9444,2023-07-24,5,False,False,,False
@@ -20149,7 +20043,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 110,156872,2023-08-05 10:22:04+00:00,2023-08-05 12:22:04+02:00,True,21.155722,42.645765,42.0,151.0,True,True,False,10.0,132.97144,47.869717,False,False,False,True,Prishtine,1025_9442,2023-08-05,12,True,False,,False
 110,157218,2023-08-05 11:14:03+00:00,2023-08-05 13:14:03+02:00,True,21.164248,42.65647,45.0,184.0,True,False,True,11.0,97.62519,31.950062,False,False,False,True,Prishtine,1026_9445,2023-08-05,13,True,False,,False
 110,158450,2023-08-05 14:18:39+00:00,2023-08-05 16:18:39+02:00,True,21.179547,42.645997,11.0,189.0,True,True,False,6.0,23.37785,14.02671,False,False,False,True,Prishtine,1029_9443,2023-08-05,16,True,False,,False
-110,158451,2023-08-05 14:18:45+00:00,2023-08-05 16:18:45+02:00,True,21.179497,42.64579,0.0,198.0,True,True,True,3.0,0.46550864,0.5586104,False,False,False,True,Prishtine,1029_9442,2023-08-05,16,True,False,,False
 110,159698,2023-08-05 18:21:57+00:00,2023-08-05 20:21:57+02:00,True,21.159342,42.66141,15.0,204.0,True,False,True,10.0,33.980877,12.233116,False,False,False,True,Prishtine,1026_9446,2023-08-05,20,True,False,,False
 110,162588,2023-08-06 15:46:57+00:00,2023-08-06 17:46:57+02:00,True,21.160877,42.655365,32.0,101.0,True,True,False,10.0,77.142006,27.771122,False,False,False,True,Prishtine,1026_9445,2023-08-06,17,True,False,,False
 110,163268,2023-08-06 18:15:41+00:00,2023-08-06 20:15:41+02:00,True,21.201028,42.434693,116.0,176.0,True,True,True,10.0,326.94193,117.6991,False,False,False,True,Ferizaj,1033_9396,2023-08-06,20,True,False,,False
@@ -20415,7 +20308,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 113,23307,2023-07-03 10:56:09+00:00,2023-07-03 12:56:09+02:00,True,21.15719,42.659102,5.0,318.0,True,False,False,5.0,17.826782,12.835283,False,False,False,True,Prishtine,1025_9445,2023-07-03,12,False,False,,False
 113,23756,2023-07-03 12:07:04+00:00,2023-07-03 14:07:04+02:00,True,21.156815,42.657635,0.0,209.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-07-03,14,False,False,,False
 113,24593,2023-07-03 14:18:00+00:00,2023-07-03 16:18:00+02:00,True,21.158008,42.655547,5.0,20.0,True,True,True,7.0,11.067649,5.6919336,False,False,False,True,Prishtine,1025_9445,2023-07-03,16,False,False,,False
-113,27183,2023-07-04 03:07:43+00:00,2023-07-04 05:07:43+02:00,True,21.158032,42.669335,0.0,141.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9448,2023-07-04,5,False,False,,False
 113,27482,2023-07-04 03:54:04+00:00,2023-07-04 05:54:04+02:00,True,21.160763,42.649938,0.0,306.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1026_9443,2023-07-04,5,False,False,,False
 113,28434,2023-07-04 06:22:32+00:00,2023-07-04 08:22:32+02:00,True,21.157798,42.665468,0.0,278.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9447,2023-07-04,8,False,False,,False
 113,33628,2023-07-05 07:53:43+00:00,2023-07-05 09:53:43+02:00,True,21.169753,42.617655,22.0,158.0,True,True,True,10.0,57.57961,20.728659,False,False,False,True,Prishtine,1027_9436,2023-07-05,9,False,False,,False
@@ -20550,7 +20442,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 114,18264,2023-06-29 16:02:48+00:00,2023-06-29 18:02:48+02:00,True,21.17615,42.65238,0.0,72.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1028_9444,2023-06-29,18,False,False,,False
 114,19551,2023-06-29 19:58:02+00:00,2023-06-29 21:58:02+02:00,True,21.170602,42.666913,0.0,83.0,True,False,False,2.0,6.5781145,11.840606,False,False,False,True,Prishtine,1027_9447,2023-06-29,21,False,False,,False
 114,19561,2023-06-29 19:59:26+00:00,2023-06-29 21:59:26+02:00,True,21.17072,42.66764,0.0,21.0,False,False,False,88.0,0.0,0.0,False,False,False,True,Prishtine,1027_9447,2023-06-29,21,False,False,,False
-114,28086,2023-07-02 00:44:42+00:00,2023-07-02 02:44:42+02:00,True,21.160537,42.659043,10.0,351.0,True,False,False,7.0,20.66274,10.626553,False,False,False,True,Prishtine,1026_9445,2023-07-02,2,True,False,,False
 114,28456,2023-07-02 18:21:47+00:00,2023-07-02 20:21:47+02:00,True,21.138875,42.673865,0.0,58.0,False,False,False,351.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-07-02,20,True,False,,False
 114,28838,2023-07-03 04:45:59+00:00,2023-07-03 06:45:59+02:00,True,21.11083,42.642768,65.0,248.0,True,False,False,10.0,176.28984,63.464344,False,False,False,True,Prishtine,1018_9442,2023-07-03,6,False,False,,False
 114,32854,2023-07-04 04:59:30+00:00,2023-07-04 06:59:30+02:00,True,21.142083,42.65439,7.0,126.0,True,True,True,10.0,7.8435616,2.8236823,False,False,False,True,Prishtine,1023_9444,2023-07-04,6,False,False,,False
@@ -20940,7 +20831,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 117,125546,2023-06-30 14:13:49+00:00,2023-06-30 16:13:49+02:00,True,21.178288,42.668712,18.0,49.0,True,False,False,2.0,14.311172,25.760109,False,False,False,True,Prishtine,1029_9448,2023-06-30,16,False,False,,False
 117,126372,2023-06-30 16:53:08+00:00,2023-06-30 18:53:08+02:00,True,21.187837,42.667908,0.0,110.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1030_9447,2023-06-30,18,False,False,,False
 117,128066,2023-06-30 21:42:37+00:00,2023-06-30 23:42:37+02:00,True,21.183862,42.646328,7.0,216.0,True,True,True,6.0,12.834735,7.700841,False,False,False,True,Prishtine,1030_9443,2023-06-30,23,False,False,,False
-117,128905,2023-07-01 06:36:40+00:00,2023-07-01 08:36:40+02:00,True,21.152333,42.630865,24.0,194.0,True,False,False,10.0,17.13517,6.168661,False,False,False,True,Prishtine,1024_9439,2023-07-01,8,True,False,,False
 117,129391,2023-07-01 08:28:46+00:00,2023-07-01 10:28:46+02:00,True,21.166002,42.65699,8.0,94.0,True,False,False,10.0,71.698685,25.811527,False,False,False,True,Prishtine,1027_9445,2023-07-01,10,True,False,,False
 117,129751,2023-07-01 09:38:18+00:00,2023-07-01 11:38:18+02:00,True,21.179762,42.6498,28.0,305.0,True,True,True,9.0,81.24438,32.49775,False,False,False,True,Prishtine,1029_9443,2023-07-01,11,True,False,,False
 117,132958,2023-07-01 19:45:20+00:00,2023-07-01 21:45:20+02:00,True,21.147795,42.652928,82.0,72.0,True,False,False,10.0,193.92285,69.812225,False,False,False,True,Prishtine,1024_9444,2023-07-01,21,True,False,,False
@@ -21325,7 +21215,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 118,321454,2023-08-14 10:11:57+00:00,2023-08-14 12:11:57+02:00,True,21.173505,42.649875,25.0,216.0,True,True,False,10.0,25.572014,9.205925,False,False,False,True,Prishtine,1028_9443,2023-08-14,12,False,False,,False
 118,321892,2023-08-14 11:18:45+00:00,2023-08-14 13:18:45+02:00,True,21.16128,42.62647,11.0,183.0,True,False,False,10.0,51.40713,18.506567,False,False,False,True,Prishtine,1026_9438,2023-08-14,13,False,False,,False
 118,323014,2023-08-14 14:14:12+00:00,2023-08-14 16:14:12+02:00,True,21.173107,42.652545,40.0,77.0,True,False,False,10.0,89.78334,32.322002,False,False,False,True,Prishtine,1028_9444,2023-08-14,16,False,False,,False
-118,326736,2023-08-16 00:13:44+00:00,2023-08-16 02:13:44+02:00,True,21.125018,42.651613,0.0,219.0,True,False,False,10.0,12.165788,4.3796835,False,False,False,True,Prishtine,1020_9444,2023-08-16,2,False,False,,False
 118,329003,2023-08-16 08:57:32+00:00,2023-08-16 10:57:32+02:00,True,21.155858,42.64489,15.0,237.0,True,False,False,9.0,34.164787,13.665915,False,False,False,True,Prishtine,1025_9442,2023-08-16,10,False,False,,False
 118,329577,2023-08-16 10:27:25+00:00,2023-08-16 12:27:25+02:00,True,21.165198,42.619902,0.0,173.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1027_9437,2023-08-16,12,False,False,,False
 118,330573,2023-08-16 15:33:29+00:00,2023-08-16 17:33:29+02:00,True,21.154947,42.65638,16.0,164.0,True,False,False,10.0,71.178116,25.624123,False,False,False,True,Prishtine,1025_9445,2023-08-16,17,False,False,,False
@@ -21409,7 +21298,6 @@ vehicle_id,source_row,ts_utc,ts_local,ts_has_seconds,lon,lat,speed_kmh,heading_d
 119,31028,2023-06-07 07:42:36+00:00,2023-06-07 09:42:36+02:00,True,21.157377,42.659013,0.0,39.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1025_9445,2023-06-07,9,False,False,,False
 119,32992,2023-06-07 12:58:26+00:00,2023-06-07 14:58:26+02:00,True,21.14779,42.651448,19.0,60.0,True,False,False,8.0,76.24598,34.31069,False,False,False,True,Prishtine,1024_9444,2023-06-07,14,False,False,,False
 119,34238,2023-06-07 23:00:21+00:00,2023-06-08 01:00:21+02:00,True,21.13859,42.673787,0.0,286.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1022_9449,2023-06-08,1,False,False,,False
-119,35088,2023-06-08 05:43:18+00:00,2023-06-08 07:43:18+02:00,True,21.153458,42.634393,0.0,300.0,False,False,False,191.0,0.0,0.0,False,False,False,True,Prishtine,1025_9440,2023-06-08,7,False,False,,False
 119,35618,2023-06-08 07:29:34+00:00,2023-06-08 09:29:34+02:00,True,21.148795,42.652267,0.0,247.0,True,False,False,11.0,10.279956,3.3643491,False,False,False,True,Prishtine,1024_9444,2023-06-08,9,False,False,,False
 119,35709,2023-06-08 08:01:59+00:00,2023-06-08 10:01:59+02:00,True,21.144333,42.642717,0.0,114.0,True,False,False,10.0,0.0,0.0,False,False,False,True,Prishtine,1023_9442,2023-06-08,10,False,False,,False
 119,36904,2023-06-08 11:17:28+00:00,2023-06-08 13:17:28+02:00,True,21.157508,42.655582,15.0,73.0,True,True,True,10.0,32.655876,11.756115,False,False,False,True,Prishtine,1025_9445,2023-06-08,13,False,False,,False
