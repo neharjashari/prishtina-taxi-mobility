@@ -177,6 +177,15 @@ DAY_HIGH_KM = 600
 # ends, under DRIFT_MIN_M, and a duration in this range (the timer gives 3,500-3,507 s).
 PARKED_REPORT_S = (3440, 3560)
 
+# --- Visualization (Phase III) --------------------------------------------------------
+
+# Rows in bi_point_sample.csv, the point extract the dashboards draw on a map. The tool
+# handles far more; the file stays small enough to upload and to check by eye.
+BI_POINT_SAMPLE_N = 200_000
+# A grid cell appears on a map only with at least this many points, so no map ever shows
+# a single stray position.
+BI_MIN_CELL_POINTS = 50
+
 # --- Paths ----------------------------------------------------------------------------
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -238,6 +247,11 @@ def samples_dir() -> Path:
 
 def model_dir() -> Path:
     return processed_dir() / "model"
+
+
+def bi_dir() -> Path:
+    """Where the visualize stage writes the dashboard extracts; export copies them."""
+    return processed_dir() / "bi"
 
 
 def sample_csv() -> Path:
