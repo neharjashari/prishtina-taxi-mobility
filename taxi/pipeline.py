@@ -40,6 +40,7 @@ STAGES: dict[str, tuple[str, str]] = {
     "explore-points": ("taxi.explore_points", "run"),
     "explore-aggregates": ("taxi.explore_aggregates", "run"),
     "explore-trips": ("taxi.explore_trips", "run"),
+    "visualize": ("taxi.visualize", "run"),
     "export": ("taxi.export", "run"),
 }
 
@@ -64,7 +65,8 @@ RUN_LOG_COLUMNS = [
 ]
 
 # Tables and figures of the reports: T1-T12 and F1-F12 from Phase I, T13-T24 and F13-F21
-# from Phase II. File names are fixed here so check can find them.
+# from Phase II, T25-T26 and F22-F28 from Phase III. File names are fixed here so check
+# can find them.
 TABLES = [
     ("T2", "data_dictionary.csv"),
     ("T3", "quality_before.csv"),
@@ -95,6 +97,8 @@ TABLES = [
     ("T23", "summary_trips.csv"),
     ("T24", "multivariate_summary.csv"),
     ("T24", "od_matrix.csv"),
+    ("T25", "viz_catalog.csv"),
+    ("T26", "bi_extracts.csv"),
 ]
 FIGURES = [
     ("F1", "f01_rows_per_vehicle.png"),
@@ -118,6 +122,28 @@ FIGURES = [
     ("F19", "f19_trip_classes.png"),
     ("F20", "f20_multivariate_outliers.png"),
     ("F21", "f21_correlation_od_matrix.png"),
+    ("F22", "f22_distributions_by_type.png"),
+    ("F23", "f23_time_series.png"),
+    ("F24", "f24_spatial_activity.png"),
+    ("F25", "f25_olap_views.png"),
+    ("F26", "f26_trip_relationships.png"),
+    ("F27", "f27_parallel_coordinates.png"),
+    ("F28", "f28_star_matrix.png"),
+]
+# Dashboard extracts written by visualize into config.bi_dir(). export copies them into
+# the package; they are planned outputs of their own so check names the missing one.
+BI_EXTRACTS = [
+    "bi_vehicle_day",
+    "bi_fleet_hour",
+    "bi_calendar",
+    "bi_point_sample",
+    "bi_cells",
+    "bi_cell_profile",
+    "bi_olap_cube",
+    "bi_municipality",
+    "bi_trips",
+    "bi_od_matrix",
+    "bi_outliers",
 ]
 EXPORT_FILES = [
     "points",
@@ -322,6 +348,7 @@ def planned_outputs() -> list[tuple[str, str, Path]]:
         for name in ("trips_model", "vehicle_day_model")
     ]
     out.append(("datasets", "points_sample", config.sample_csv()))
+    out += [("extracts", name, config.bi_dir() / f"{name}.csv") for name in BI_EXTRACTS]
     out += [("export", "export", config.export_dir() / name) for name in EXPORT_FILES]
     return out
 
@@ -356,6 +383,8 @@ def dataset_files() -> dict[str, list[Path]]:
     ]:
         files[f"processed/{name}"] = [io.table_path(name)]
     files["sample/points_sample"] = [config.sample_csv()]
+    for name in BI_EXTRACTS:
+        files[f"processed/bi/{name}"] = [config.bi_dir() / f"{name}.csv"]
 
     exp = config.export_dir()
     files["processed/points"] += sorted((exp / "points").glob("*.parquet"))
