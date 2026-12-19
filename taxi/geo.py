@@ -9,6 +9,7 @@ from taxi import config
 EARTH_RADIUS_M = 6_371_008.8
 
 _TO_METRIC = Transformer.from_crs("EPSG:4326", config.CRS_METRIC, always_xy=True)
+_TO_LONLAT = Transformer.from_crs(config.CRS_METRIC, "EPSG:4326", always_xy=True)
 
 
 def _as_float(values: ArrayLike) -> np.ndarray:
@@ -35,6 +36,11 @@ def to_metric(lon: ArrayLike, lat: ArrayLike) -> tuple[np.ndarray, np.ndarray]:
     x_m[missing] = np.nan
     y_m[missing] = np.nan
     return x_m, y_m
+
+
+def to_lonlat(x_m: ArrayLike, y_m: ArrayLike) -> tuple[np.ndarray, np.ndarray]:
+    lon, lat = _TO_LONLAT.transform(_as_float(x_m), _as_float(y_m))
+    return np.asarray(lon, dtype=np.float64), np.asarray(lat, dtype=np.float64)
 
 
 def cell_id(
