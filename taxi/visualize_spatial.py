@@ -32,6 +32,10 @@ from taxi import config, explore_aggregates, figures, geo, io, visualize
 EXTENT_M = 15_000
 TOP_MUNICIPALITIES = 8
 CUBE_DIMENSIONS = ["municipality", "tod_bucket", "day_type"]
+TABLEAU_URL = (
+    "https://public.tableau.com/app/profile/ora.osmani/viz/"
+    "Prishtinataxiswherethetaxisareandthecube/Wherethetaxisare"
+)
 BLUE = mcolors.LinearSegmentedColormap.from_list("blue", figures.SEQUENTIAL_BLUE)
 
 CATALOG = [
@@ -84,6 +88,46 @@ CATALOG = [
         "measure": "average moving speed (km/h)",
         "what_it_shows": "the busiest municipality opened by day type and time of day",
         "where": "f25_olap_views.png",
+    },
+    {
+        "viz_id": "T-cells",
+        "data_type": "spatial",
+        "technique": "grid map of 500 m cells, filtered by time of day and day type",
+        "static_or_interactive": "interactive",
+        "source": "processed/bi/bi_cells.csv, processed/bi/bi_cell_profile.csv",
+        "measure": "observed hours per cell (log scale)",
+        "what_it_shows": "where the fleet spends its observed time, for any time of day and day type",
+        "where": f"{TABLEAU_URL} (sheet Cell map)",
+    },
+    {
+        "viz_id": "T-rollup",
+        "data_type": "multidimensional (OLAP cube)",
+        "technique": "roll-up as a sorted bar chart, filtered by time of day and day type",
+        "static_or_interactive": "interactive",
+        "source": "processed/bi/bi_municipality.csv",
+        "measure": "observed hours per municipality",
+        "what_it_shows": "how the observed time splits across municipalities",
+        "where": f"{TABLEAU_URL} (sheet Municipality roll-up)",
+    },
+    {
+        "viz_id": "T-cube",
+        "data_type": "multidimensional (OLAP cube)",
+        "technique": "pivot heatmap with a municipality to time-of-day drill-down",
+        "static_or_interactive": "interactive",
+        "source": "processed/bi/bi_olap_cube.csv",
+        "measure": "average moving speed (km/h)",
+        "what_it_shows": "every cell of the cube with its roll-up margins, opened and closed by drilling",
+        "where": f"{TABLEAU_URL} (sheet Cube)",
+    },
+    {
+        "viz_id": "T-dashboard",
+        "data_type": "spatial and multidimensional",
+        "technique": "dashboard with parameters and a filter action from the roll-up",
+        "static_or_interactive": "interactive",
+        "source": "the four extracts above",
+        "measure": "observed hours and average moving speed",
+        "what_it_shows": "picking a municipality filters the map and drills the cube into it",
+        "where": f"{TABLEAU_URL} (dashboard Where the taxis are)",
     },
 ]
 
