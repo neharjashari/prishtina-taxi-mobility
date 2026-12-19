@@ -112,7 +112,7 @@ CATALOG = [
     {
         "viz_id": "T-cube",
         "data_type": "multidimensional (OLAP cube)",
-        "technique": "pivot heatmap with a municipality to time-of-day drill-down",
+        "technique": "pivot heatmap with a municipality to time-of-day drill-down and a day-type slicer",
         "static_or_interactive": "interactive",
         "source": "processed/bi/bi_olap_cube.csv",
         "measure": "average moving speed (km/h)",
