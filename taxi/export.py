@@ -148,6 +148,16 @@ def check_dictionary(src: dict[str, list[Path]]) -> pd.DataFrame:
     documented = dictionary.groupby("dataset")["column"].apply(set).to_dict()
     problems = []
     for target, dataset, _ in CONTENTS:
+        if target == "bi/":
+            for path in src[target]:
+                bi_dataset = f"processed/bi/{path.stem}"
+                columns = set(pipeline.file_columns(path))
+                undocumented = sorted(columns - documented.get(bi_dataset, set()))
+                if undocumented:
+                    problems.append(
+                        f"{path.name} ({bi_dataset}): {', '.join(undocumented)}"
+                    )
+            continue
         columns = {c for p in src[target] for c in pipeline.file_columns(p)}
         undocumented = sorted(columns - documented.get(dataset, set()))
         if undocumented:
@@ -158,6 +168,7 @@ def check_dictionary(src: dict[str, list[Path]]) -> pd.DataFrame:
             + "\n  ".join(problems)
         )
     datasets = {d for _, d, _ in CONTENTS}
+    datasets.update(f"processed/bi/{name}" for name in BI_EXTRACTS)
     return dictionary[dictionary["dataset"].isin(datasets)]
 
 
