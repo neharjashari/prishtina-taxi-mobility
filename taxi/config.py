@@ -259,7 +259,7 @@ def sample_csv() -> Path:
 
 
 def export_dir() -> Path:
-    return data_dir() / "export" / "phase-2"
+    return data_dir() / "export" / "phase-3"
 
 
 def tables_dir() -> Path:
