@@ -8,8 +8,43 @@ Team: Nehar Jashari, Ora Osmani, Erëza Ismajli.
 
 The project runs in three phases on the same code base: data preparation (Phase I),
 outlier detection and exploration (Phase II), and visualization (Phase III).
-Current phase: **III**. The code and outputs submitted for Phase I are at the tag `phase-1`,
-and the Phase III visualization package is produced by the `visualize` and `export` stages.
+Current phase: **III**. The code and outputs submitted for the earlier phases are at the tags
+`phase-1` and `phase-2`.
+
+## Visualization (Phase III)
+
+The `visualize` stage draws the data by type from the tables the earlier stages wrote, and
+writes the extracts the dashboards read. `reports/tables/viz_catalog.csv` lists every
+visualization, static or interactive, with its data type, technique, and source, and
+`notebooks/07_visualization.ipynb` walks through them.
+
+Static figures (matplotlib, in `reports/figures/`):
+
+| Figure | Data type | Technique |
+|---|---|---|
+| `f22_distributions_by_type.png` | one variable | histogram and box plot, weighted by points and by time |
+| `f23_time_series.png` | time | line over the 92 days; hour of day against day of week as a heatmap |
+| `f24_spatial_activity.png` | spatial | map of the 500 m grid cells; smoothed density surface |
+| `f25_olap_views.png` | multidimensional (OLAP cube) | pivot, roll-up, and drill-down |
+| `f26_trip_relationships.png` | two variables | scatter plot and hexbin |
+| `f27_parallel_coordinates.png` | higher-dimensional | parallel coordinates |
+| `f28_star_matrix.png` | higher-dimensional | star plot and matrix plot |
+
+Interactive dashboards (Tableau Public):
+
+- [Prishtina taxis: where the taxis are, and the cube](https://public.tableau.com/app/profile/ora.osmani/viz/Prishtinataxiswherethetaxisareandthecube/Wherethetaxisare):
+  the grid map, the roll-up to municipality, and the cube, with time-of-day and day-type
+  parameters and a filter action from the roll-up to the map and the cube.
+- [Prishtina Taxi Mobility](https://public.tableau.com/app/profile/ereza.ismajli/viz/PrishtinaTaxiMobility/PrishtinaTaxiMobility):
+  trip distance against duration, the origin-destination matrix, the vehicle-day profiles,
+  and the objects flagged by the outlier rules over the window.
+
+Both are built on the CSV extracts in `data/export/phase-3/bi/`, listed with their grain,
+size, and source in `reports/tables/bi_extracts.csv`. The extracts are public, so none of
+them shows where a single taxi stands at night: the point sample withholds the night-time
+positions of parked taxis (S01), the trip extract withholds the cells of trips that start or
+end at night, the cell extracts keep only cells with at least 50 points and more than one
+vehicle, and the outlier extract has no positions.
 
 ## Data
 
@@ -105,17 +140,10 @@ Stages, in order:
 - Phase III, visualization and delivery: `visualize`, followed by `export`, which writes
   the dataset package to `data/export/phase-3/`.
 
-### Interactive dashboard
-
-The multidimensional dashboard uses the trip, origin-destination, vehicle-day, and
-outlier extracts from `data/export/phase-3/bi/`:
-
-[Prishtina Taxi Mobility on Tableau Public](https://public.tableau.com/app/profile/ereza.ismajli/viz/PrishtinaTaxiMobility/PrishtinaTaxiMobility)
-
 Self-checks of the shared functions: `python -m taxi.geo`, `python -m taxi.stats`,
 `python -m taxi.outliers`.
 
-Lint and format: `ruff check . && ruff format .`
+Lint and format: `ruff check . && ruff format taxi notebooks`
 
 ### Reviewing the outlier rules
 
@@ -145,6 +173,6 @@ seconds relative to it, with no map, and never leave the machine they were drawn
 | `notebooks/archived-phase-1/` | notebooks 01-03 as submitted for Phase I (tag `phase-1`), with the outputs of that run; kept as they are, never re-executed |
 | `data/raw/` | the Kaggle CSVs, untouched (not in git) |
 | `data/external/` | boundaries (not in git), `calendar_2023.csv`, and the team's review labels in `outlier_review_labels/team.csv` |
-| `data/interim/`, `data/processed/`, `data/export/` | pipeline outputs (not in git) |
+| `data/interim/`, `data/processed/`, `data/export/` | pipeline outputs (not in git); the dashboard extracts are in `data/processed/bi/` and in `bi/` of the export package |
 | `data/sample/points_sample.csv` | small stratified sample for reviewers |
 | `reports/tables/`, `reports/figures/` | tables and figures used in the report |
