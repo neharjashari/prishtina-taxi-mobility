@@ -35,10 +35,6 @@ import pandas as pd
 
 from taxi import PipelineError, config, figures, io, visualize
 
-TABLEAU_URL = (
-    "https://public.tableau.com/app/profile/ereza.ismajli/viz/"
-    "PrishtinaTaxiMobility/PrishtinaTaxiMobility"
-)
 BLUE = mcolors.LinearSegmentedColormap.from_list("blue", figures.SEQUENTIAL_BLUE)
 DIVERGING = mcolors.LinearSegmentedColormap.from_list("diverging", figures.DIVERGING)
 DAY_COLORS = dict(zip(visualize.DAY_TYPES, figures.SERIES[:3], strict=True))
@@ -121,7 +117,7 @@ CATALOG = [
         "source": "processed/bi/bi_trips.csv",
         "measure": "trip distance (km) and duration (min)",
         "what_it_shows": "every trip, with its own values on hover",
-        "where": f"{TABLEAU_URL} (sheet Trip distance vs duration)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Trip distance vs duration)",
     },
     {
         "viz_id": "T-od",
@@ -131,7 +127,7 @@ CATALOG = [
         "source": "processed/bi/bi_od_matrix.csv",
         "measure": "rides per origin and destination municipality",
         "what_it_shows": "where rides start and end, by municipality",
-        "where": f"{TABLEAU_URL} (sheet Origin destination matrix)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Origin destination matrix)",
     },
     {
         "viz_id": "T-profiles",
@@ -141,7 +137,7 @@ CATALOG = [
         "source": "processed/bi/bi_vehicle_day.csv",
         "measure": "kilometres per vehicle-day",
         "what_it_shows": "every vehicle-day of the window, and the spread of each day",
-        "where": f"{TABLEAU_URL} (sheet Vehicle-day profiles)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Vehicle-day profiles)",
     },
     {
         "viz_id": "T-outliers",
@@ -151,7 +147,7 @@ CATALOG = [
         "source": "processed/bi/bi_outliers.csv",
         "measure": "flagged objects and their scores",
         "what_it_shows": "when the flagged points, trips, days, and hours fall in the window",
-        "where": f"{TABLEAU_URL} (sheet Outlier layer)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Outlier layer)",
     },
     {
         "viz_id": "T-mobility",
@@ -161,7 +157,7 @@ CATALOG = [
         "source": "the four extracts above",
         "measure": "trips, vehicle-days, and flagged objects",
         "what_it_shows": "the trip, origin-destination, daily, and outlier views side by side",
-        "where": f"{TABLEAU_URL} (dashboard Prishtina Taxi Mobility)",
+        "where": f"{visualize.TABLEAU_URL} (dashboard Prishtina Taxi Mobility: trip, origin-destination, vehicle-day, and outlier sheets)",
     },
 ]
 

@@ -30,16 +30,16 @@ Static figures (matplotlib, in `reports/figures/`):
 | `f27_parallel_coordinates.png` | higher-dimensional | parallel coordinates |
 | `f28_star_matrix.png` | higher-dimensional | star plot and matrix plot |
 
-Interactive dashboards (Tableau Public):
+Interactive dashboard (Tableau Public):
+[Prishtina Taxi Mobility](https://public.tableau.com/app/profile/nehar.jashari/viz/PrishtinaTaxiMobility_all/PrishtinaTaxiMobility).
+It holds all seven interactive views, each sheet with a line on what it shows:
 
-- [Prishtina taxis: where the taxis are, and the cube](https://public.tableau.com/app/profile/ora.osmani/viz/Prishtinataxiswherethetaxisareandthecube/Wherethetaxisare):
-  the grid map, the roll-up to municipality, and the cube, with time-of-day and day-type
-  parameters and a filter action from the roll-up to the map and the cube.
-- [Prishtina Taxi Mobility](https://public.tableau.com/app/profile/ereza.ismajli/viz/PrishtinaTaxiMobility/PrishtinaTaxiMobility):
-  trip distance against duration, the origin-destination matrix, the vehicle-day profiles,
-  and the objects flagged by the outlier rules over the window.
+- the grid map, the roll-up to municipality, and the cube, with time-of-day and day-type
+  parameters and a filter action from the roll-up to the map and the cube (views by Ora Osmani);
+- trip distance against duration, the origin-destination matrix, the vehicle-day profiles,
+  and the objects flagged by the outlier rules over the window (views by Erëza Ismajli).
 
-Both are built on the CSV extracts in `data/export/phase-3/bi/`, listed with their grain,
+It is built on the extracts in `data/export/phase-3/bi/`, listed with their grain,
 size, and source in `reports/tables/bi_extracts.csv`. The extracts are public, so none of
 them shows where a single taxi stands at night: the point sample withholds the night-time
 positions of parked taxis (S01), the trip extract withholds the cells of trips that start or

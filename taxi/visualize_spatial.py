@@ -32,10 +32,6 @@ from taxi import config, explore_aggregates, figures, geo, io, visualize
 EXTENT_M = 15_000
 TOP_MUNICIPALITIES = 8
 CUBE_DIMENSIONS = ["municipality", "tod_bucket", "day_type"]
-TABLEAU_URL = (
-    "https://public.tableau.com/app/profile/ora.osmani/viz/"
-    "Prishtinataxiswherethetaxisareandthecube/Wherethetaxisare"
-)
 BLUE = mcolors.LinearSegmentedColormap.from_list("blue", figures.SEQUENTIAL_BLUE)
 
 CATALOG = [
@@ -97,7 +93,7 @@ CATALOG = [
         "source": "processed/bi/bi_cells.csv, processed/bi/bi_cell_profile.csv",
         "measure": "observed hours per cell (log scale)",
         "what_it_shows": "where the fleet spends its observed time, for any time of day and day type",
-        "where": f"{TABLEAU_URL} (sheet Cell map)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Cell map)",
     },
     {
         "viz_id": "T-rollup",
@@ -107,7 +103,7 @@ CATALOG = [
         "source": "processed/bi/bi_municipality.csv",
         "measure": "observed hours per municipality",
         "what_it_shows": "how the observed time splits across municipalities",
-        "where": f"{TABLEAU_URL} (sheet Municipality roll-up)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Municipality roll-up)",
     },
     {
         "viz_id": "T-cube",
@@ -117,7 +113,7 @@ CATALOG = [
         "source": "processed/bi/bi_olap_cube.csv",
         "measure": "average moving speed (km/h)",
         "what_it_shows": "every cell of the cube with its roll-up margins, opened and closed by drilling",
-        "where": f"{TABLEAU_URL} (sheet Cube)",
+        "where": f"{visualize.TABLEAU_URL} (sheet Cube)",
     },
     {
         "viz_id": "T-dashboard",
@@ -127,7 +123,7 @@ CATALOG = [
         "source": "the four extracts above",
         "measure": "observed hours and average moving speed",
         "what_it_shows": "picking a municipality filters the map and drills the cube into it",
-        "where": f"{TABLEAU_URL} (dashboard Where the taxis are)",
+        "where": f"{visualize.TABLEAU_URL} (dashboard Prishtina Taxi Mobility: map, roll-up, and cube)",
     },
 ]
 
@@ -375,7 +371,7 @@ def figure_spatial(cells: pd.DataFrame, totals: pd.DataFrame) -> dict:
         ax.set(xlabel="km east of the city centre", aspect="equal")
     axes[0].set_ylabel("km north of the city centre")
     fig.suptitle(
-        f"Where the taxis are: {len(cells):,} cells with at least {config.BI_MIN_CELL_POINTS} points "
+        f"Where the taxis spend their time: {len(cells):,} cells with at least {config.BI_MIN_CELL_POINTS} points "
         f"and more than one vehicle; the {2 * EXTENT_M // 1000} km square shown holds {drawn:.1%} "
         f"of the observed time",
         x=0.01,

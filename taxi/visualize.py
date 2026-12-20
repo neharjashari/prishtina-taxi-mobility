@@ -34,6 +34,13 @@ import pyarrow.parquet as pq
 
 from taxi import PipelineError, config, figures, io, sample, stats
 
+# The published dashboard with every interactive view (Tableau Public). Its sheets keep the
+# names the catalogue rows refer to.
+TABLEAU_URL = (
+    "https://public.tableau.com/app/profile/nehar.jashari/viz/"
+    "PrishtinaTaxiMobility_all/PrishtinaTaxiMobility"
+)
+
 # Time weight of a point: the duration of the step that starts at it, 0 across a gap.
 # The same expression explore_points uses, so the two figures weight time identically.
 TIME_WEIGHT = "CASE WHEN NOT gap_after AND dt_s IS NOT NULL THEN dt_s ELSE 0 END"
