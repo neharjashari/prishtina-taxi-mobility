@@ -44,6 +44,9 @@ SEQUENTIAL_BLUE = [
     "#184f95",
     "#0d366b",
 ]
+# Diverging blue <-> red with a neutral grey midpoint, for signed values such as
+# correlations: blue is negative, red positive, grey is zero.
+DIVERGING = ["#184f95", "#6da7ec", "#efefef", "#f0908f", "#b8302f"]
 
 
 def apply_style() -> None:
