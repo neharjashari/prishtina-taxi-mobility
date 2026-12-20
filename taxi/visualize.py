@@ -23,7 +23,6 @@ Outputs:
 - the extracts bi_calendar, bi_vehicle_day, bi_fleet_hour, bi_point_sample.
 """
 
-import importlib
 from pathlib import Path
 
 import duckdb
@@ -50,10 +49,6 @@ WEEKDAYS = [
 ]
 # A day is one of these three, so a dashboard filters on one field instead of two flags.
 DAY_TYPES = ["working day", "weekend", "holiday"]
-
-# Modules that draw the other data types. They are called through importlib so this
-# stage still runs while one of them is being written; the run says which are missing.
-MODULES = ("taxi.visualize_spatial", "taxi.visualize_multidim")
 
 # T25 rows for the figures of this module. Every module declares its own, including one
 # row per dashboard sheet once the workbook exists.
@@ -709,23 +704,15 @@ def figure_time_series(cal: pd.DataFrame) -> dict[str, float]:
 # --- Stage -----------------------------------------------------------------------------
 
 
-def _call_modules(dev: bool) -> list[str]:
-    """Run the other visualization modules. Returns the names of the ones not written yet."""
-    missing = []
-    for name in MODULES:
-        try:
-            module = importlib.import_module(name)
-        except ModuleNotFoundError as exc:
-            if exc.name != name:
-                raise
-            missing.append(name)
-            continue
-        run_fn = getattr(module, "run", None)
-        if run_fn is None:
-            missing.append(name)
-            continue
-        run_fn(dev)
-    return missing
+def _call_modules(dev: bool) -> None:
+    """Run the modules that draw the spatial and the higher-dimensional data types.
+
+    Imported here, not at the top: both import this module for write_extract and add_catalog.
+    """
+    from taxi import visualize_multidim, visualize_spatial
+
+    visualize_spatial.run(dev)
+    visualize_multidim.run(dev)
 
 
 def run(dev: bool) -> None:
@@ -751,7 +738,7 @@ def run(dev: bool) -> None:
     span = figure_time_series(cal)
     con.close()
 
-    missing = _call_modules(dev)
+    _call_modules(dev)
 
     catalog = pd.DataFrame(_catalog)
     manifest = pd.DataFrame(_manifest).sort_values("file")
@@ -768,7 +755,3 @@ def run(dev: bool) -> None:
     print(
         f"daily kilometres from {span['quietest day km']:,.0f} to {span['busiest day km']:,.0f}"
     )
-    if missing:
-        print(
-            f"not written yet, their figures and extracts are missing: {', '.join(missing)}"
-        )

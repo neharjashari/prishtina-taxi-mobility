@@ -162,6 +162,7 @@ EXPORT_FILES = [
     "points_sample.csv",
     "data_dictionary.csv",
     "README_data.md",
+    *[f"bi/{name}.csv" for name in BI_EXTRACTS],
 ]
 
 
@@ -192,7 +193,7 @@ def stage_function(name: str) -> Callable[[bool], None] | None:
 
 
 def run(stage: str | None, dev: bool) -> None:
-    """Run one stage, or every stage in order (Phase I and Phase II).
+    """Run one stage, or every stage in order (all three phases).
 
     A full run rewrites cleaning_log.csv and run_log.csv from scratch, so both describe one run.
     """
