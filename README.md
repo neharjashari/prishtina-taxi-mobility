@@ -8,7 +8,8 @@ Team: Nehar Jashari, Ora Osmani, Erëza Ismajli.
 
 The project runs in three phases on the same code base: data preparation (Phase I),
 outlier detection and exploration (Phase II), and visualization (Phase III).
-Current phase: **II**. The code and outputs submitted for Phase I are at the tag `phase-1`.
+Current phase: **III**. The code and outputs submitted for Phase I are at the tag `phase-1`,
+and the Phase III visualization package is produced by the `visualize` and `export` stages.
 
 ## Data
 
@@ -101,7 +102,15 @@ Stages, in order:
 - Phase I, preparation, now on the screened points: `aggregate`, `sample`, `features`,
   `trips`, `transform`, `reduce`.
 - Phase II, exploration: `explore-points`, `explore-aggregates`, `explore-trips`.
-- `export` writes the dataset package to `data/export/phase-2/`.
+- Phase III, visualization and delivery: `visualize`, followed by `export`, which writes
+  the dataset package to `data/export/phase-3/`.
+
+### Interactive dashboard
+
+The multidimensional dashboard uses the trip, origin-destination, vehicle-day, and
+outlier extracts from `data/export/phase-3/bi/`:
+
+[Prishtina Taxi Mobility on Tableau Public](https://public.tableau.com/app/profile/ereza.ismajli/viz/PrishtinaTaxiMobility/PrishtinaTaxiMobility)
 
 Self-checks of the shared functions: `python -m taxi.geo`, `python -m taxi.stats`,
 `python -m taxi.outliers`.
