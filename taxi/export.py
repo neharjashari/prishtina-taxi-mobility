@@ -149,7 +149,8 @@ def check_dictionary(src: dict[str, list[Path]]) -> pd.DataFrame:
     problems = []
     for target, dataset, _ in CONTENTS:
         if target == "bi/":
-            for path in src[target]:
+            for name in BI_EXTRACTS:
+                path = src[f"bi/{name}.csv"][0]
                 bi_dataset = f"processed/bi/{path.stem}"
                 columns = set(pipeline.file_columns(path))
                 undocumented = sorted(columns - documented.get(bi_dataset, set()))
