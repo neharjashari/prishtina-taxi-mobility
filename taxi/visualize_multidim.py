@@ -32,6 +32,36 @@ CATALOG = [
         "what_it_shows": "the dense relationship without scatter overplotting",
         "where": "f26_trip_relationships.png",
     },
+    {
+        "viz_id": "F27",
+        "data_type": "many variables",
+        "technique": "parallel coordinates",
+        "static_or_interactive": "static",
+        "source": "processed/model/vehicle_day_model.parquet",
+        "measure": "standardized vehicle-day features",
+        "what_it_shows": "profiles grouped by day type",
+        "where": "f27_parallel_coordinates.png",
+    },
+    {
+        "viz_id": "F28a",
+        "data_type": "many variables",
+        "technique": "star plot",
+        "static_or_interactive": "static",
+        "source": "processed/model/vehicle_day_model.parquet",
+        "measure": "standardized vehicle-day features",
+        "what_it_shows": "comparable profiles for typical day types",
+        "where": "f28_star_matrix.png",
+    },
+    {
+        "viz_id": "F28b",
+        "data_type": "many variables",
+        "technique": "matrix plot",
+        "static_or_interactive": "static",
+        "source": "processed/model/vehicle_day_model.parquet",
+        "measure": "feature correlations",
+        "what_it_shows": "pairwise association among the selected features",
+        "where": "f28_star_matrix.png",
+    },
 ]
 
 
@@ -112,6 +142,74 @@ def _figure_relationships(trips: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+MODEL_FEATURES = [
+    "km", "moving_h", "moving_share", "n_trips", "trip_median_distance_m",
+    "trip_median_duration_s", "avg_speed_moving_kmh", "max_speed_kmh",
+]
+
+
+def _model_frame() -> tuple[pd.DataFrame, list[str]]:
+    model = io.read_table("model/vehicle_day_model")
+    columns = [f"{name}_z" for name in MODEL_FEATURES if f"{name}_z" in model]
+    if len(columns) < 4:
+        raise ValueError("vehicle_day_model needs at least four standardized features")
+    out = model[["vehicle_id", "date_local", "is_weekend", "is_holiday", *columns]].copy()
+    out["day_type"] = visualize.day_type(
+        out["is_weekend"].astype(bool), out["is_holiday"].astype(bool)
+    )
+    return out, columns
+
+
+def _figure_parallel(model: pd.DataFrame, columns: list[str]) -> None:
+    sample = model.sample(min(350, len(model)), random_state=config.SEED)
+    labels = [c.removesuffix("_z") for c in columns]
+    x = np.arange(len(columns))
+    fig, ax = figures.subplots(14, 7, nrows=1, ncols=1)
+    palette = {"working day": "#2878b5", "weekend": "#e07a5f", "holiday": "#59a14f"}
+    for _, row in sample.iterrows():
+        ax.plot(x, row[columns].to_numpy(float), color=palette[str(row["day_type"])], alpha=0.06, lw=0.6)
+    medians = model.groupby("day_type", observed=False)[columns].median()
+    for day_type, row in medians.iterrows():
+        ax.plot(x, row.to_numpy(float), color=palette[str(day_type)], lw=2.5, label=str(day_type))
+    ax.axhline(0, color="black", lw=0.6)
+    ax.set_xticks(x, labels, rotation=35, ha="right")
+    ax.set_ylabel("standardized value (z)")
+    ax.set_title(f"Vehicle-day profiles (sample n={len(sample):,}; medians highlighted)")
+    ax.legend()
+    figures.save_figure(fig, "f27_parallel_coordinates")
+    plt.close(fig)
+
+
+def _figure_star_matrix(model: pd.DataFrame, columns: list[str]) -> None:
+    labels = [c.removesuffix("_z") for c in columns]
+    medians = model.groupby("day_type", observed=False)[columns].median().reindex(
+        ["working day", "weekend", "holiday"]
+    ).dropna(how="all")
+    angles = np.linspace(0, 2 * np.pi, len(columns), endpoint=False)
+    angles = np.r_[angles, angles[0]]
+    fig = plt.figure(figsize=(14, 7))
+    grid = fig.add_gridspec(1, 2, width_ratios=[1, 1.25])
+    ax = fig.add_subplot(grid[0, 0], polar=True)
+    palette = {"working day": "#2878b5", "weekend": "#e07a5f", "holiday": "#59a14f"}
+    for day_type, row in medians.iterrows():
+        values = np.r_[row.to_numpy(float), row.iloc[0]]
+        ax.plot(angles, values, lw=2, label=str(day_type), color=palette[str(day_type)])
+        ax.fill(angles, values, alpha=0.08, color=palette[str(day_type)])
+    ax.set_xticks(angles[:-1], labels, fontsize=8)
+    ax.set_title("Standardized day profiles")
+    ax.legend(loc="upper right", bbox_to_anchor=(1.35, 1.15), fontsize=8)
+    ax2 = fig.add_subplot(grid[0, 1])
+    corr = model[columns].corr()
+    image = ax2.imshow(corr, vmin=-1, vmax=1, cmap="coolwarm")
+    ax2.set_xticks(range(len(labels)), labels, rotation=45, ha="right")
+    ax2.set_yticks(range(len(labels)), labels)
+    ax2.set_title("Feature correlation matrix")
+    fig.colorbar(image, ax=ax2, fraction=0.046, label="correlation")
+    fig.suptitle("Star profiles and matrix plot")
+    figures.save_figure(fig, "f28_star_matrix")
+    plt.close(fig)
+
+
 def run(dev: bool) -> None:
     del dev
     trips = io.read_table("trips")
@@ -121,5 +219,8 @@ def run(dev: bool) -> None:
         _trip_dictionary(), "trip fields used by the trip and multidimensional workbook",
     )
     _figure_relationships(extract)
+    model, columns = _model_frame()
+    _figure_parallel(model, columns)
+    _figure_star_matrix(model, columns)
     visualize.add_catalog(CATALOG)
 
