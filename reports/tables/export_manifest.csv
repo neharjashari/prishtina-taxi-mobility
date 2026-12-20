@@ -6,7 +6,7 @@ bi/bi_fleet_hour.csv,processed/bi,csv,2208,12,220058,5f36d4487c86d43ecccceb082e0
 bi/bi_municipality.csv,processed/bi,csv,370,10,47042,e13da706936db627f9d5b0305eb3f5786336dbfb172d20f8fe4d86ac329a698f
 bi/bi_od_matrix.csv,processed/bi,csv,36,5,2198,a2fa195d57c2d68a06c36bfdb760c1cc4dce10267d4b8d802698fd42c0ce8263
 bi/bi_olap_cube.csv,processed/bi,csv,700,11,78873,5a64a9ceeac2d5ecb63c60d7e8ee8f42538e178cded7bcb3305842cfd12a5c13
-bi/bi_outliers.csv,processed/bi,csv,8088,13,1220465,28dc9431986c17129868cae6b1ee99915ecd3419d4a4fe0d445dda93ca6b51e6
+bi/bi_outliers.csv,processed/bi,csv,8088,13,1220465,f6bace50415d2424ddfb3cca084b45675d17f628a8778a0c81c6bdafaff7a82e
 bi/bi_point_sample.csv,processed/bi,csv,199991,20,31315082,59d058b78fd06cf66a63d500d8441cd918939767a742bb28fc9667a0840b1266
 bi/bi_trips.csv,processed/bi,csv,179923,18,33436379,b6f167125b06dcbf55727aee6d7cac06047956df5ad64e551b80be11d27c1deb
 bi/bi_vehicle_day.csv,processed/bi,csv,6519,20,1201903,d853214c535b191db57a8774640613d5c8a92730e82628c33edf3eecb4f16515
