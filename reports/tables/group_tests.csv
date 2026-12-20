@@ -11,6 +11,6 @@ vehicle (paired medians),night_trip_share,vehicle,75,Wilcoxon signed-rank,684.0,
 "vehicle-day (pooled, wrong unit)",avg_speed_moving_kmh,vehicle-day,5900,Mann-Whitney U,4553886.0,0.0,,median weekend - median working day,3.4580459594726562,,,,0.0,0.0,True
 "vehicle-day (pooled, wrong unit)",n_trips,vehicle-day,6048,Mann-Whitney U,2256721.5,2.3192828669674167e-128,,median weekend - median working day,-12.0,,,,2.7831394403609e-128,1.39156972018045e-127,True
 "vehicle-day (pooled, wrong unit)",night_trip_share,vehicle-day,5286,Mann-Whitney U,2663056.0,0.7465919529174647,,median weekend - median working day,-0.009868421052631582,,,,0.7465919529174647,1.0,False
-point (wrong unit),avg_speed_moving_kmh,point,17559901,Welch t (moving points),287.6686744280907,0.0,,"mean speed of moving points, weekend - working day",3.5684132051815034,,,,0.0,0.0,True
+point (wrong unit),avg_speed_moving_kmh,point,17559901,Welch t (moving points),287.6686744280898,0.0,,"mean speed of moving points, weekend - working day",3.5684132051815034,,,,0.0,0.0,True
 point (wrong unit),moving_share,point,28345379,chi-square (points),1277.7376447163465,7.783515155519387e-280,,"share of points, weekend - working day",0.008010696288461627,,,,7.783515155519387e-280,2.335054546655816e-279,True
 point (wrong unit),di2_share,point,28345375,chi-square (points),20592.07795054762,0.0,,"share of points, weekend - working day",-0.03185975362498733,,,,0.0,0.0,True

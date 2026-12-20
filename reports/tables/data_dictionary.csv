@@ -11,6 +11,139 @@ interim/points,heading_deg,float32,degrees,"interval, circular",0 to 360,"Direct
 interim/points,di1,boolean,,nominal,true / false / NA,"Digital input 1, binary: the ignition is on (dataset author).",Di1,ingest
 interim/points,di2,boolean,,nominal,true / false / NA,"Digital input 2, binary: the taximeter is on (dataset author, from memory; the data agrees). The signal drops out for a few seconds at a time.",Di2,ingest
 interim/points,di3,boolean,,nominal,true / false / NA,"Digital input 3, binary: a passenger is in the vehicle (dataset author, from memory). Stuck true most of the time in 25 of the 83 vehicles.",Di3,ingest
+processed/bi/bi_calendar,date_local,object,date,interval,2023-06-01 to 2023-08-31,Calendar day in Europe/Skopje. The key every daily extract joins on.,calendar_2023.csv,visualize
+processed/bi/bi_calendar,dow,int8,,ordinal,0 Monday to 6 Sunday,"Day of the week as a number, for sorting.",calendar_2023.csv,visualize
+processed/bi/bi_calendar,weekday,object,,nominal,"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday","Name of the day of the week, from ts_local.",calendar_2023.csv,visualize
+processed/bi/bi_calendar,week,int16,,ordinal,ISO week number,"ISO week of the date, so a dashboard can group the window by week.",calendar_2023.csv,visualize
+processed/bi/bi_calendar,month,object,,nominal,"June, July, August",Name of the month of the date.,calendar_2023.csv,visualize
+processed/bi/bi_calendar,is_weekend,bool,,binary,"true, false",Saturday or Sunday.,calendar_2023.csv,visualize
+processed/bi/bi_calendar,is_holiday,bool,,binary,"true, false","An official holiday. Only Kurban Bajram, Wed June 28 2023, falls in the window.",Ministry of Internal Affairs 2023 holiday list,visualize
+processed/bi/bi_calendar,holiday_name,object,,nominal,"empty, or the name of the holiday","Name of the holiday, empty on every other day.",Ministry of Internal Affairs 2023 holiday list,visualize
+processed/bi/bi_calendar,day_type,string,,nominal,"working day, weekend, holiday","The two day flags as one field, so a dashboard filters on one. A holiday counts as a holiday whatever day of the week it falls on.",derived from is_weekend and is_holiday,visualize
+processed/bi/bi_cell_profile,cell_id,object,,nominal,<xi>_<yi>,Grid cell of GRID_SIZE_M (500 m) in EPSG:32634.,processed/points,visualize
+processed/bi/bi_cell_profile,tod_bucket,object,,ordinal,"night, morning, midday, afternoon, evening",Time of day of the point a step starts at.,processed/points,visualize
+processed/bi/bi_cell_profile,day_type,object,,nominal,"working day, weekend, holiday",Day type of the point a step starts at.,processed/points,visualize
+processed/bi/bi_cell_profile,n_points,int64,,ratio,,Points in the row.,processed/points,visualize
+processed/bi/bi_cell_profile,n_vehicles,int64,,ratio,,Distinct vehicles in the row; never summed across rows.,processed/points,visualize
+processed/bi/bi_cell_profile,observed_min,float64,min,ratio,,Sum of dt_s over steps without a gap.,processed/points,visualize
+processed/bi/bi_cell_profile,moving_min,float64,min,ratio,,The same over moving steps (speed_kmh at least V_MOVE_KMH).,processed/points,visualize
+processed/bi/bi_cell_profile,avg_speed_moving_kmh,float64,km/h,ratio,,"Distance over time of the moving steps with seconds at both ends, recomputed in the row.",processed/points,visualize
+processed/bi/bi_cells,cell_id,object,,nominal,<xi>_<yi>,Grid cell of GRID_SIZE_M (500 m) in EPSG:32634.,processed/points,visualize
+processed/bi/bi_cells,lon,float64,deg,interval,,Longitude of the cell centre (WGS84).,processed/points,visualize
+processed/bi/bi_cells,lat,float64,deg,interval,,Latitude of the cell centre (WGS84).,processed/points,visualize
+processed/bi/bi_cells,municipality,string,,nominal,"municipality name, or outside Kosovo",Municipality with the most points of the cell.,processed/points,visualize
+processed/bi/bi_cells,n_points,int64,,ratio,,Points in the row.,processed/points,visualize
+processed/bi/bi_cells,n_vehicles,int64,,ratio,,Distinct vehicles in the row; never summed across rows.,processed/points,visualize
+processed/bi/bi_cells,observed_min,float64,min,ratio,,Sum of dt_s over steps without a gap.,processed/points,visualize
+processed/bi/bi_fleet_hour,hour_start_local,"datetime64[ns, Europe/Skopje]",,interval,,Start of the local hour; every hour of the study window.,,visualize
+processed/bi/bi_fleet_hour,n_vehicles_active,int16,,ratio,,Vehicles with at least one point in the hour.,,visualize
+processed/bi/bi_fleet_hour,n_vehicles_moving,int16,,ratio,,Vehicles with at least one moving step without a gap in the hour.,,visualize
+processed/bi/bi_fleet_hour,n_points,int32,,ratio,,Points in the hour.,,visualize
+processed/bi/bi_fleet_hour,avg_speed_moving_kmh,float32,km/h,ratio,,Distance over time of the moving steps with seconds at both ends and a known dist_m. NA without such steps.,,visualize
+processed/bi/bi_fleet_hour,di2_share,float32,,ratio,0 to 1,Share of observed time with di2 (taximeter) true; steps with di2 NA left out. NA without observed time.,,visualize
+processed/bi/bi_fleet_hour,date_local,object,,interval,2023-06-01 to 2023-08-31,Local date of the point.,ts_local,visualize
+processed/bi/bi_fleet_hour,hour,int8,h,"interval, circular",0 to 23,Local hour of the point.,ts_local,visualize
+processed/bi/bi_fleet_hour,weekday,object,,nominal,"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday","Name of the day of the week, from ts_local.",calendar_2023.csv,visualize
+processed/bi/bi_fleet_hour,week,int16,,ordinal,ISO week number,"ISO week of the date, so a dashboard can group the window by week.",calendar_2023.csv,visualize
+processed/bi/bi_fleet_hour,month,object,,nominal,"June, July, August",Name of the month of the date.,calendar_2023.csv,visualize
+processed/bi/bi_fleet_hour,day_type,string,,nominal,"working day, weekend, holiday","The two day flags as one field, so a dashboard filters on one. A holiday counts as a holiday whatever day of the week it falls on.",derived from is_weekend and is_holiday,visualize
+processed/bi/bi_municipality,municipality,object,,nominal,"municipality name, or outside Kosovo",Municipality with the most points of the cell.,olap_cube.csv,visualize
+processed/bi/bi_municipality,tod_bucket,object,,ordinal,"night, morning, midday, afternoon, evening",Time of day of the point a step starts at.,olap_cube.csv,visualize
+processed/bi/bi_municipality,day_type,object,,nominal,"working day, weekend, holiday",Day type of the point a step starts at.,olap_cube.csv,visualize
+processed/bi/bi_municipality,points,int64,,ratio,,Points in the row.,olap_cube.csv,visualize
+processed/bi/bi_municipality,observed_h,float64,h,ratio,,Sum of dt_s over steps without a gap.,olap_cube.csv,visualize
+processed/bi/bi_municipality,moving_h,float64,h,ratio,,The same over moving steps (speed_kmh at least V_MOVE_KMH).,olap_cube.csv,visualize
+processed/bi/bi_municipality,km,float64,km,ratio,,Sum of dist_m over steps without a gap.,olap_cube.csv,visualize
+processed/bi/bi_municipality,avg_speed_moving_kmh,float64,km/h,ratio,,"Distance over time of the moving steps with seconds at both ends, recomputed in the row.",olap_cube.csv,visualize
+processed/bi/bi_municipality,n_vehicles,int64,,ratio,,Distinct vehicles in the row; never summed across rows.,olap_cube.csv,visualize
+processed/bi/bi_municipality,observed_share,float64,,ratio,0 to 1,Share of the observed time of the same time of day and day type.,olap_cube.csv,visualize
+processed/bi/bi_od_matrix,origin_municipality,object,,nominal,"the five busiest start municipalities of the rides, then other","Municipality of the ride's first point, as grouped in od_matrix.csv.",reports/tables/od_matrix.csv,visualize
+processed/bi/bi_od_matrix,destination_municipality,object,,nominal,the same groups as origin_municipality,"Municipality of the ride's last point, as grouped in od_matrix.csv.",reports/tables/od_matrix.csv,visualize
+processed/bi/bi_od_matrix,count,int64,rides,ratio,0 or more,Rides from the origin to the destination (stationary trips are left out).,reports/tables/od_matrix.csv,visualize
+processed/bi/bi_od_matrix,median_distance_km,float64,km,ratio,0 or more; NA when the pair has no ride,Median distance of the rides of the pair.,processed/trips.parquet,visualize
+processed/bi/bi_od_matrix,share,float64,share,ratio,0 to 1,count over the rides of all pairs.,derived from count,visualize
+processed/bi/bi_olap_cube,municipality,object,,nominal,"municipality name, or outside Kosovo",Municipality with the most points of the cell.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,tod_bucket,object,,ordinal,"night, morning, midday, afternoon, evening",Time of day of the point a step starts at.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,day_type,object,,nominal,"working day, weekend, holiday",Day type of the point a step starts at.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,grouping_id,int64,,ordinal,0 to 7,"GROUPING(municipality, tod_bucket, day_type): one bit per rolled-up dimension.",olap_cube.csv,visualize
+processed/bi/bi_olap_cube,points,int64,,ratio,,Points in the row.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,observed_h,float64,h,ratio,,Sum of dt_s over steps without a gap.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,moving_h,float64,h,ratio,,The same over moving steps (speed_kmh at least V_MOVE_KMH).,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,km,float64,km,ratio,,Sum of dist_m over steps without a gap.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,avg_speed_moving_kmh,float64,km/h,ratio,,"Distance over time of the moving steps with seconds at both ends, recomputed in the row.",olap_cube.csv,visualize
+processed/bi/bi_olap_cube,n_vehicles,int64,,ratio,,Distinct vehicles in the row; never summed across rows.,olap_cube.csv,visualize
+processed/bi/bi_olap_cube,rolled_up,object,,nominal,"none, or the rolled-up dimensions",The dimensions this row sums over; their value is all.,olap_cube.csv,visualize
+processed/bi/bi_outliers,level,object,,nominal,"point, trip, vehicle_day, fleet_hour, vehicle_day_model, trips_model",The unit the detector looks at.,outlier phase tables,visualize
+processed/bi/bi_outliers,rule_id,object,,nominal,"O01-O04, too_fast, over_100_km, over_3_hours, O11-O13, multivariate",The rule or check that flagged the object.,"point_flags, outliers_trips.csv, outliers_aggregates.csv, outliers_multivariate.csv",visualize
+processed/bi/bi_outliers,method,object,,nominal,"rule description, threshold, robust_z, tukey, or the multivariate methods",How the rule decides.,outlier phase tables,visualize
+processed/bi/bi_outliers,variable,object,,nominal,"column name, position, or all model features",The variable the rule tests.,outlier phase tables,visualize
+processed/bi/bi_outliers,value,float64,see unit,ratio,NA for the multivariate rows,"The measured value of the variable, in unit.",outlier phase tables,visualize
+processed/bi/bi_outliers,unit,object,,nominal,"km/h, m/s², m, km, h, share, vehicles, or empty",Unit of value.,derived,visualize
+processed/bi/bi_outliers,score,float64,see score_measure,interval,on the scale named in score_measure,The detector's score. Scores of different measures are not comparable: filter or split by score_measure before plotting them on one axis.,outlier phase tables,visualize
+processed/bi/bi_outliers,score_measure,object,,nominal,"the measured value, robust z-score, value on the Tukey scale, methods flagging","What score measures, with its unit.",derived,visualize
+processed/bi/bi_outliers,class,object,,nominal,"error, flag, real, low_support, review_required, descriptive, unreviewed","error: removed or blanked by screen (point rule with reviewed precision of at least REVIEW_MIN_PRECISION), or a vehicle-day explained by error steps; flag: a point rule kept as a flag; real: unusual but possible, kept; low_support: too little data to judge; review_required: a trip faster than TRIP_MAX_AVG_KMH; descriptive: a long trip, kept and described; unreviewed: not labelled.","outlier phase tables, config.OUTLIER_ACTIONS",visualize
+processed/bi/bi_outliers,vehicle_id,Int16,,nominal,"ids between 1 and 119, with gaps; NA for fleet hours","Vehicle id, the raw file name.",outlier phase tables,visualize
+processed/bi/bi_outliers,trip_id,string,,nominal,<vehicle_id>-<YYYYMMDD>-<seq>; NA below trip level,"Trip id, for trip and trips_model rows.",processed/trips,visualize
+processed/bi/bi_outliers,date_local,object,date,interval,"June 1 to August 31, 2023",Local day of the object; a trip's start day.,"date_local, start_ts_local",visualize
+processed/bi/bi_outliers,hour,Int8,h,"interval, circular",0 to 23; NA for vehicle-days,"Local hour of the point, the trip start, or the fleet hour.","hour, start_ts_local",visualize
+processed/bi/bi_point_sample,vehicle_id,int16,,nominal,"ids between 1 and 119, with gaps","Taxi id, from the raw file name. Stored as a number, but only a label.",file name,visualize
+processed/bi/bi_point_sample,ts_local,"datetime64[ns, Europe/Skopje]",,interval,"June 1 to August 31, 2023, UTC+2","The same instant in Kosovo local time, used for everything calendar-related (date, hour, weekday).",ts_utc,visualize
+processed/bi/bi_point_sample,date_local,object,,interval,2023-06-01 to 2023-08-31,Local date of the point.,ts_local,visualize
+processed/bi/bi_point_sample,hour,int8,h,"interval, circular",0 to 23,Local hour of the point.,ts_local,visualize
+processed/bi/bi_point_sample,tod_bucket,category,,"ordinal, circular","night [0, 6), morning [6, 10), midday [10, 15), afternoon [15, 19), evening [19, 24) local hours","Time of day bucket of the local hour (TOD_BUCKETS, left-closed).",hour,visualize
+processed/bi/bi_point_sample,lat,float64,degrees (WGS 84),interval,-90 to 90,Latitude.,Latitude,visualize
+processed/bi/bi_point_sample,lon,float64,degrees (WGS 84),interval,-180 to 180,Longitude.,Longitute (sic),visualize
+processed/bi/bi_point_sample,cell_id,string,,nominal,<col>_<row>,"Square grid cell of GRID_SIZE_M (500 m) in EPSG:32634: col = floor(x / 500), row = floor(y / 500).","lat, lon",visualize
+processed/bi/bi_point_sample,municipality,category,,nominal,38 municipality names; NA outside Kosovo,"Municipality the point lies in, labelled by WOF id: polygon 1108809573, named 'Fushe Kosova' in WOF, is labelled 'Mitrovice e Veriut' (North Mitrovica); every other polygon keeps its WOF name.","WOF localadmin polygons (HDX, CC BY)",visualize
+processed/bi/bi_point_sample,in_kosovo,bool,,nominal,true / false,The point lies inside the Kosovo boundary (R05). Points outside can be real trips abroad; they are kept.,"WOF country polygon (HDX, CC BY)",visualize
+processed/bi/bi_point_sample,speed_kmh,float32,km/h,ratio,0 or more,"Speed reported by the device. 0 means standing still and 60 km/h is twice 30 km/h, so ratios make sense.",Speed,visualize
+processed/bi/bi_point_sample,is_moving,bool,,nominal,true / false,speed_kmh >= V_MOVE_KMH (5 km/h). False when speed_kmh is NA. The step that starts at the point counts as moving time when this is true.,speed_kmh,visualize
+processed/bi/bi_point_sample,di1,boolean,,nominal,true / false / NA,"Digital input 1, binary: the ignition is on (dataset author).",Di1,visualize
+processed/bi/bi_point_sample,di2,boolean,,nominal,true / false / NA,"Digital input 2, binary: the taximeter is on (dataset author, from memory; the data agrees). The signal drops out for a few seconds at a time.",Di2,visualize
+processed/bi/bi_point_sample,trip_id,string,,nominal,"<vehicle_id>-<YYYYMMDD>-<seq>, NA when not in a trip","Trip the point belongs to, by the rule TRIP_RULE (see processed/trips, column rule). Local date of the trip start. Under stop_gap, a trip's first and last points are the last point of the stop before and the first point of the stop after, so they also have a stop_id.","stop_id, gap_after (stop_gap) or di2, gap_after (di2)",visualize
+processed/bi/bi_point_sample,coords_withheld,bool,,nominal,true / false,"lat, lon, and cell_id are withheld (NA): the row is at night (00:00 to 06:00 local) with the ignition off, so it would show where the taxi parks overnight (rule S01). Only in this public file.","hour, di1",visualize
+processed/bi/bi_point_sample,weekday,object,,nominal,"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday","Name of the day of the week, from ts_local.",calendar_2023.csv,visualize
+processed/bi/bi_point_sample,week,int16,,ordinal,ISO week number,"ISO week of the date, so a dashboard can group the window by week.",calendar_2023.csv,visualize
+processed/bi/bi_point_sample,month,object,,nominal,"June, July, August",Name of the month of the date.,calendar_2023.csv,visualize
+processed/bi/bi_point_sample,day_type,string,,nominal,"working day, weekend, holiday","The two day flags as one field, so a dashboard filters on one. A holiday counts as a holiday whatever day of the week it falls on.",derived from is_weekend and is_holiday,visualize
+processed/bi/bi_trips,trip_id,string,,nominal,<vehicle_id>-<YYYYMMDD>-<seq>,"Trip id: vehicle, local date of the trip start (a trip that crosses midnight belongs to the day it starts), and a sequence number from 001.",trips stage,visualize
+processed/bi/bi_trips,vehicle_id,int16,,nominal,"ids between 1 and 119, with gaps",Taxi id.,points,visualize
+processed/bi/bi_trips,start_ts_local,"datetime64[ns, Europe/Skopje]",,interval,"June 1 to August 31, 2023",Local time of the trip's first point.,ts_local,visualize
+processed/bi/bi_trips,end_ts_local,"datetime64[ns, Europe/Skopje]",,interval,"June 1 to September 1, 2023",Local time of the trip's last point.,ts_local,visualize
+processed/bi/bi_trips,duration_min,float32,min,ratio,more than 0,Trip duration in minutes (duration_s / 60).,duration_s,visualize
+processed/bi/bi_trips,distance_km,float32,km,ratio,0 or more,Trip distance in kilometres (distance_m / 1000).,distance_m,visualize
+processed/bi/bi_trips,straightness,float32,,ratio,"0 to 1, NA when distance_m = 0","straight_m / distance_m: 1 for a straight trip, near 0 for a round trip.","straight_m, distance_m",visualize
+processed/bi/bi_trips,avg_speed_kmh,float32,km/h,ratio,0 or more,"distance_m / duration_s * 3.6 (distance over time, not a mean of points).","distance_m, duration_s",visualize
+processed/bi/bi_trips,max_speed_kmh,float32,km/h,ratio,"0 to 200, NA",Highest reported speed_kmh among the trip's points.,speed_kmh,visualize
+processed/bi/bi_trips,trip_class,category,,nominal,stationary / ride,Meter-on episode with distance below STATIONARY_MAX_M is stationary; all other trips are rides.,"distance_m, config.STATIONARY_MAX_M",visualize
+processed/bi/bi_trips,rule,category,,nominal,stop_gap / di2,Segmentation rule that produced the trip (TRIP_RULE).,config.TRIP_RULE,visualize
+processed/bi/bi_trips,start_cell,string,,nominal,<col>_<row>; NA when withheld,Grid cell (500 m) of the first point. Withheld when the trip starts in NIGHT_HOURS (S01 applied to trip ends).,cell_id,visualize
+processed/bi/bi_trips,end_cell,string,,nominal,<col>_<row>; NA when withheld,Grid cell (500 m) of the last point. Withheld when the trip ends in NIGHT_HOURS (S01 applied to trip ends): the last trip of a night ends where the taxi parks.,cell_id,visualize
+processed/bi/bi_trips,cells_withheld,bool,,"nominal (binary, asymmetric)","true, false",True when the start or the end cell is withheld.,derived from start_ts_local and end_ts_local,visualize
+processed/bi/bi_trips,start_municipality,category,,nominal,municipality names; NA outside Kosovo,Municipality of the first point.,municipality,visualize
+processed/bi/bi_trips,end_municipality,category,,nominal,municipality names; NA outside Kosovo,Municipality of the last point.,municipality,visualize
+processed/bi/bi_trips,tod_bucket,category,,"ordinal, circular","night, morning, midday, afternoon, evening",Time-of-day bucket of the local start hour.,hour,visualize
+processed/bi/bi_trips,day_type,string,,nominal,"working day, weekend, holiday","The two day flags as one field, so a dashboard filters on one. A holiday counts as a holiday whatever day of the week it falls on.",derived from is_weekend and is_holiday,visualize
+processed/bi/bi_vehicle_day,vehicle_id,int16,,nominal,,Vehicle.,,visualize
+processed/bi/bi_vehicle_day,date_local,object,,interval,,Local date. Days without data have no row (M6).,,visualize
+processed/bi/bi_vehicle_day,n_points,int32,,ratio,,Points of the vehicle on the day.,,visualize
+processed/bi/bi_vehicle_day,first_ts_local,"datetime64[ns, Europe/Skopje]",,interval,,First point of the day.,,visualize
+processed/bi/bi_vehicle_day,last_ts_local,"datetime64[ns, Europe/Skopje]",,interval,,Last point of the day.,,visualize
+processed/bi/bi_vehicle_day,observed_h,float32,h,ratio,,Sum of dt_s over the day's steps without a gap.,,visualize
+processed/bi/bi_vehicle_day,moving_h,float32,h,ratio,,Sum of dt_s over the day's moving steps (speed_kmh >= V_MOVE_KMH) without a gap.,,visualize
+processed/bi/bi_vehicle_day,km,float32,km,ratio,,"Sum of dist_m over the day's steps without a gap and with a known dist_m, in km.",,visualize
+processed/bi/bi_vehicle_day,avg_speed_moving_kmh,float32,km/h,ratio,,Distance over time of the moving steps with seconds at both ends and a known dist_m. NA without such steps.,,visualize
+processed/bi/bi_vehicle_day,max_speed_kmh,float32,km/h,ratio,,Highest speed_kmh of the day.,,visualize
+processed/bi/bi_vehicle_day,di1_share,float32,,ratio,0 to 1,Share of observed time with di1 (ignition) true; steps with di1 NA left out.,,visualize
+processed/bi/bi_vehicle_day,di2_share,float32,,ratio,0 to 1,Share of observed time with di2 (taximeter) true; steps with di2 NA left out.,,visualize
+processed/bi/bi_vehicle_day,di3_share,float32,,ratio,0 to 1,Share of observed time with di3 (passenger) true; steps with di3 NA left out.,,visualize
+processed/bi/bi_vehicle_day,n_gaps,int16,,ratio,,Steps of the day with gap_after true.,,visualize
+processed/bi/bi_vehicle_day,is_weekend,bool,,nominal,true / false,Saturday or Sunday.,,visualize
+processed/bi/bi_vehicle_day,is_holiday,bool,,nominal,true / false,Official holiday (calendar_2023.csv).,,visualize
+processed/bi/bi_vehicle_day,weekday,object,,nominal,"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday","Name of the day of the week, from ts_local.",calendar_2023.csv,visualize
+processed/bi/bi_vehicle_day,week,int16,,ordinal,ISO week number,"ISO week of the date, so a dashboard can group the window by week.",calendar_2023.csv,visualize
+processed/bi/bi_vehicle_day,month,object,,nominal,"June, July, August",Name of the month of the date.,calendar_2023.csv,visualize
+processed/bi/bi_vehicle_day,day_type,string,,nominal,"working day, weekend, holiday","The two day flags as one field, so a dashboard filters on one. A holiday counts as a holiday whatever day of the week it falls on.",derived from is_weekend and is_holiday,visualize
 processed/cell_hour,cell_id,string,,nominal,<col>_<row>,Grid cell of GRID_SIZE_M (500 m) in EPSG:32634.,,aggregate
 processed/cell_hour,date_local,object,,interval,,Local date.,,aggregate
 processed/cell_hour,hour,int8,h,"interval, circular",0 to 23,Local hour.,,aggregate
