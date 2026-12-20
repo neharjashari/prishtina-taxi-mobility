@@ -210,6 +210,96 @@ def _figure_star_matrix(model: pd.DataFrame, columns: list[str]) -> None:
     plt.close(fig)
 
 
+def _dictionary(columns: list[str], descriptions: dict[str, str]) -> list[dict]:
+    return [
+        {
+            "column": column,
+            "unit": "",
+            "attribute_type": "nominal" if column not in {"count", "median_distance_km", "share", "score"} else "measure",
+            "values": "",
+            "description": descriptions.get(column, "Dashboard field derived from screened analysis tables."),
+            "source": "reports/tables and processed tables",
+        }
+        for column in columns
+    ]
+
+
+def _od_extract(trips: pd.DataFrame) -> pd.DataFrame:
+    od_path = config.tables_dir() / "od_matrix.csv"
+    if not od_path.exists():
+        raise FileNotFoundError(f"Missing {od_path}")
+    od = pd.read_csv(od_path)
+    od = od[od["matrix"].eq("origin_destination")].copy()
+    rides = trips[trips["trip_class"].eq("ride")].copy()
+    medians = rides.groupby(["start_municipality", "end_municipality"], dropna=False)["distance_m"].median()
+    od["median_distance_km"] = [
+        medians.get((row.origin, row.destination), np.nan) / 1000.0
+        for row in od.itertuples()
+    ]
+    od["share"] = od["count"] / od["count"].sum()
+    return od.rename(columns={"origin": "origin_municipality", "destination": "destination_municipality"})[
+        ["origin_municipality", "destination_municipality", "count", "median_distance_km", "share"]
+    ]
+
+
+def _outlier_extract(trips: pd.DataFrame) -> pd.DataFrame:
+    rows: list[pd.DataFrame] = []
+    fast = trips[(trips["trip_class"].eq("ride")) & (trips["avg_speed_kmh"] > config.TRIP_MAX_AVG_KMH)].copy()
+    if not fast.empty:
+        rows.append(pd.DataFrame({
+            "level": "trip", "rule_id": "too_fast", "class": "review required",
+            "ts_local": fast["start_ts_local"], "date_local": fast["start_ts_local"].dt.date.astype(str),
+            "cell_id": fast["start_cell"], "municipality": fast["start_municipality"],
+            "score": fast["avg_speed_kmh"],
+        }))
+    for name, level, rule_col in [
+        ("outliers_aggregates.csv", "aggregate", "rule_id"),
+        ("outliers_multivariate.csv", "multivariate", "method"),
+    ]:
+        path = config.tables_dir() / name
+        if not path.exists():
+            continue
+        table = pd.read_csv(path)
+        if name.startswith("outliers_aggregates"):
+            part = table.rename(columns={"date_local": "date_local", "class": "class"})
+            part["ts_local"] = pd.NA
+            part["level"] = part["table"].fillna(level)
+            part["rule_id"] = part[rule_col]
+            part["municipality"] = pd.NA
+            part["score"] = pd.to_numeric(part.get("score"), errors="coerce")
+            rows.append(part[["level", "rule_id", "class", "ts_local", "date_local", "cell_id", "municipality", "score"]])
+        else:
+            part = table[table["row_type"].eq("case")].copy() if "row_type" in table else table.iloc[0:0].copy()
+            if part.empty:
+                continue
+            part["level"] = level
+            part["rule_id"] = part[rule_col].fillna("multivariate")
+            part["class"] = part.get("class", "unreviewed").fillna("unreviewed")
+            part["ts_local"] = pd.NA
+            part["cell_id"] = pd.NA
+            part["municipality"] = pd.NA
+            part["score"] = pd.to_numeric(part.get("lof"), errors="coerce")
+            rows.append(part[["level", "rule_id", "class", "ts_local", "date_local", "cell_id", "municipality", "score"]])
+    if not rows:
+        return pd.DataFrame(columns=["level", "rule_id", "class", "ts_local", "date_local", "cell_id", "municipality", "score"])
+    return pd.concat(rows, ignore_index=True)
+
+
+def _write_extra_extracts(trips: pd.DataFrame) -> None:
+    od = _od_extract(trips)
+    visualize.write_extract(
+        od, "bi_od_matrix", "origin and destination municipality pair", "reports/tables/od_matrix.csv",
+        _dictionary(list(od.columns), {"count": "Number of trips in the pair.", "median_distance_km": "Median trip distance in kilometres.", "share": "Share of all origin-destination trips."}),
+        "origin-destination dashboard extract",
+    )
+    outliers = _outlier_extract(trips)
+    visualize.write_extract(
+        outliers, "bi_outliers", "one row per flagged object", "reports/tables/outliers_*.csv and processed trips",
+        _dictionary(list(outliers.columns), {"level": "Analysis level of the flagged object.", "rule_id": "Detector or method identifier.", "class": "Recorded anomaly class.", "score": "Detector score or measured value."}),
+        "outlier layer for filtering by level, time, cell, and class",
+    )
+
+
 def run(dev: bool) -> None:
     del dev
     trips = io.read_table("trips")
@@ -222,5 +312,6 @@ def run(dev: bool) -> None:
     model, columns = _model_frame()
     _figure_parallel(model, columns)
     _figure_star_matrix(model, columns)
+    _write_extra_extracts(trips)
     visualize.add_catalog(CATALOG)
 
